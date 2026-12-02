@@ -21,6 +21,16 @@ This should be used ot identify the book later incase we need to go back for inf
 # Cover Type:
 This data column was added a little bit later, as I was going through covers I realized the same author could have different covers based between Paperback and Hardcover books. I also am considering adding in Ebook covers but I want the primary emphasis to be on physical books.
 
+# Source:
+This is to document the sources in which I got the books, the covers, and basic information about each
+
+# Theme:
+A list of three word that I think best describeteh title, to be sorted through later to create a list of 'hit words' that can be used to help classify the cover
+Here is a list of all theme words used:
+
+# Observations:
+This is to summarize my overall impression of each book that might not as accurately be presented in the limited number of theme words
+
 ## Questions
 
 # What cultural materials are you working with and why?

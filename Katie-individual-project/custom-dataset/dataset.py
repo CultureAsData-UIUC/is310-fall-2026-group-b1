@@ -15,7 +15,10 @@ book_covers = [
         "publication_year": 2011,
         "publishing_company": "Univeristy of Chicago Press",
         "isbn_13": 9780226470498,
-        "cover_type": "example"
+        "cover_type": "example",
+        "source": ,
+        "theme": ,
+        "observations": ,
     },
     {
         "title": "Iliad",
@@ -24,7 +27,10 @@ book_covers = [
         "publication_year": 1961,
         "publishing_company": "Univeristy of Chicago Press",
         "isbn_13": 0,
-        "cover_type": "example"
+        "cover_type": "example",
+        "source": "https://www.lib.uchicago.edu/collex/exhibits/homer-print-transmission-and-reception-homers-works/richmond-lattimores/",
+        "theme": ,
+        "observations": ,
     },
     {
         "title": "Iliad",
@@ -33,7 +39,10 @@ book_covers = [
         "publication_year": 0,
         "publishing_company": "University of Chicago Press",
         "isbn_13": 0,
-        "cover_type": "example"
+        "cover_type": "example",
+        "source": "https://www.lib.uchicago.edu/collex/exhibits/homer-print-transmission-and-reception-homers-works/richmond-lattimores/",
+        "theme": ,
+        "observations": ,
     },
     {
         "title": "Iliad",
@@ -42,7 +51,10 @@ book_covers = [
         "publication_year": 2013,
         "publishing_company": "Oxford University Press",
         "isbn_13": 9780199326129,
-        "cover_type": "Ebook"
+        "cover_type": "Ebook",
+        "source": "https://isbnsearch.org/isbn/9780199326129",
+        "theme": ,
+        "observations": ,
     },
     {
         "title": "Iliad",
@@ -51,7 +63,10 @@ book_covers = [
         "publication_year": 1997,
         "publishing_company": "Hackett Pub. Co",
         "isbn_13": 9780872203525,
-        "cover_type": "Paperback"
+        "cover_type": "Paperback",
+        "source": "https://isbnsearch.org/isbn/9780872203525",
+        "theme": ,
+        "observations": ,
     },
     {
         "title": "Iliad",
@@ -60,7 +75,10 @@ book_covers = [
         "publication_year": 1992,
         "publishing_company": "Knopf",
         "isbn_13": 9780679410751,
-        "cover_type": "Hardcover"
+        "cover_type": "Hardcover",
+        "source": "https://isbnsearch.org/isbn/9780679410751",
+        "theme": ,
+        "observations": ,
     },    
     {
         "title": "Iliad",
@@ -69,7 +87,10 @@ book_covers = [
         "publication_year": 2004,
         "publishing_company": "Macmillan",
         "isbn_13": 9780374529055,
-        "cover_type": "Paperback"
+        "cover_type": "Paperback",
+        "source": "https://isbnsearch.org/isbn/9780374529055",
+        "theme": ,
+        "observations": ,
     },    
     {
         "title": "Iliad",
@@ -78,7 +99,10 @@ book_covers = [
         "publication_year": 2024,
         "publishing_company": "WW Norton & Co",
         "isbn_13": 9781324076148,
-        "cover_type": "Paperback"
+        "cover_type": "Paperback",
+        "source": "https://www.amazon.sg/Iliad-Homer/dp/1324076143/ref=pd_sbs_d_sccl_2_3/355-5208842-8284110?pd_rd_w=WS4Tv&content-id=amzn1.sym.5b7e2bf9-578e-496a-aa58-316568ee595b&pf_rd_p=5b7e2bf9-578e-496a-aa58-316568ee595b&pf_rd_r=58A167EWTNJ43S3DXYBM&pd_rd_wg=UZ4GH&pd_rd_r=60113f2e-da54-4333-a9a1-a435db45f43f&pd_rd_i=1324076143&psc=1",
+        "theme": ,
+        "observations": ,
     },    
     {
         "title": "Iliad",
@@ -87,7 +111,10 @@ book_covers = [
         "publication_year": 2023,
         "publishing_company": "WW Norton & Co",
         "isbn_13": 9781324001805,
-        "cover_type": "Hardcover"
+        "cover_type": "Hardcover",
+        "source": "https://www.amazon.sg/Iliad-Homer/dp/1324001801/ref=sr_1_2?crid=33R3T2GPG8MDR&dib=eyJ2IjoiMSJ9.6usxE3TGp7Ne-YE_RT7h5mUGFNWfh6farigk5fQ0DBeM6MbVZvn8Uj_PlItxQna-LeXTzRXk1Plh7AJE3p4NtgXudXQNRy-smlCQyZnHHt_CMzUvPlLLrwu9A1ihe1Nw_OrWE8pkRHzbeehOVEzWD24qBqqjCfYzl6-i7yuMGxTyXnASV0FxNBCsDY0jqXbEKvbjbgGnfJ5I2U2wwv5u9cjDgHxH1nm_5Gs35CAzZHk4LqM5pF1AhsEQodYa6N85rAkXv7r1NdM6VRovAC89c82FEJoghjHh9Ux7oID2Qbs.UzN6Na9MJuwTwoozApKOSI3s1fSxlFy-ux4xjT3FgmQ&dib_tag=se&keywords=iliad&qid=1792677155&sprefix=ili%2Caps%2C639&sr=8-2",
+        "theme": ,
+        "observations": ,
     },    
     {
         "title": "Iliad",
@@ -96,7 +123,10 @@ book_covers = [
         "publication_year": 2015,
         "publishing_company": "Ecco",
         "isbn_13": 9780062046277,
-        "cover_type": "Hardcover"
+        "cover_type": "Hardcover",
+        "source": "",
+        "theme": ,
+        "observations": ,
     },    
     {
         "title": "Iliad",
@@ -105,7 +135,10 @@ book_covers = [
         "publication_year": 1991,
         "publishing_company": "Penguin",
         "isbn_13": 9780670835102,
-        "cover_type": "Hardcovers"
+        "cover_type": "Hardcover",
+        "source": "https://isbnsearch.org/isbn/9780670835102",
+        "theme": ,
+        "observations": ,
     },    
     {
         "title": "Iliad",
@@ -114,7 +147,10 @@ book_covers = [
         "publication_year": 1999,
         "publishing_company": "Penguin Classics",
         "isbn_13": 9780140275360,
-        "cover_type": "Paperback"
+        "cover_type": "Paperback",
+        "source": "https://www.goodreads.com/book/show/1371.The_Iliad",
+        "theme": ,
+        "observations": ,
     },    
     {
         "title": "Iliad",
@@ -123,7 +159,10 @@ book_covers = [
         "publication_year": 1991,
         "publishing_company": "Penguin Classics",
         "isbn_13": 9780140445923,
-        "cover_type": "Paperback"
+        "cover_type": "Paperback",
+        "source": "https://www.amazon.sg/Iliad-Homer/dp/0140445927/ref=sr_1_5?crid=33R3T2GPG8MDR&dib=eyJ2IjoiMSJ9.6usxE3TGp7Ne-YE_RT7h5mUGFNWfh6farigk5fQ0DBeM6MbVZvn8Uj_PlItxQna-LeXTzRXk1Plh7AJE3p4NtgXudXQNRy-smlCQyZnHHt_CMzUvPlLLrwu9A1ihe1Nw_OrWE8pkRHzbeehOVEzWD24qBqqjCfYzl6-i7yuMGxTyXnASV0FxNBCsDY0jqXbESVhVivGifYp-qwZuRb2FoAJ_Ux28vHo1nKD-wUY1AUQ4LqM5pF1AhsEQodYa6N85rAkXv7r1NdM6VRovAC89c82FEJoghjHh9Ux7oID2Qbs._PmWTYNMjn68vlqr6w14ZcsYjKxvImwmsCCEXUzNHtc&dib_tag=se&keywords=iliad&qid=1792624688&sprefix=ili%2Caps%2C639&sr=8-5",
+        "theme": ,
+        "observations": ,
     },    
     {
         "title": "Iliad",
@@ -132,7 +171,10 @@ book_covers = [
         "publication_year": 2015,
         "publishing_company": "University of California Press",
         "isbn_13": 9780520281431,
-        "cover_type": "Paperback"
+        "cover_type": "Paperback",
+        "source": "https://isbnsearch.org/isbn/9780520281431",
+        "theme": ,
+        "observations": ,
     },    
     {
         "title": "Iliad",
@@ -141,7 +183,10 @@ book_covers = [
         "publication_year": 2015,
         "publishing_company": "Signet",
         "isbn_13": 9780451474346,
-        "cover_type": "Paperback"
+        "cover_type": "Paperback",
+        "source": "https://isbnsearch.org/isbn/9780451474346",
+        "theme": ,
+        "observations": ,
     },    
     {
         "title": "Iliad",
@@ -150,7 +195,10 @@ book_covers = [
         "publication_year": 2012,
         "publishing_company": "CreateSpace Independent Publishing Platform",
         "isbn_13": 9781480048348,
-        "cover_type": "Paperback"
+        "cover_type": "Paperback",
+        "source": "https://isbnsearch.org/isbn/9781480048348",
+        "theme": ,
+        "observations": ,
     },    
     {
         "title": "Iliad",
@@ -159,7 +207,10 @@ book_covers = [
         "publication_year": 2020,
         "publishing_company": "Independently Published",
         "isbn_13": 9798691347443,
-        "cover_type": "Paperback"
+        "cover_type": "Paperback",
+        "source": "https://isbnsearch.org/isbn/9798691347443",
+        "theme": ,
+        "observations": ,
     },    
     {
         "title": "Iliad",
@@ -168,7 +219,10 @@ book_covers = [
         "publication_year": 1998,
         "publishing_company": "Princeton University Press",
         "isbn_13": 9780691002361,
-        "cover_type": "Paperback"
+        "cover_type": "Paperback",
+        "source": "https://www.amazon.com/dp/0691002363?lv=shuf&channelId=500&plpRedirect=mhFallback",
+        "theme": ,
+        "observations": ,
     },    
     {
         "title": "Iliad",
@@ -177,7 +231,10 @@ book_covers = [
         "publication_year": 2003,
         "publishing_company": "Wordsworth Editions Ltd",
         "isbn_13": 9781853262425,
-        "cover_type": "Paperback"
+        "cover_type": "Paperback",
+        "source": "https://www.amazon.com/dp/1853262420?lv=shuf&channelId=500&plpRedirect=mhFallback",
+        "theme": ,
+        "observations": ,
     },    
     {
         "title": "Iliad",
@@ -186,7 +243,10 @@ book_covers = [
         "publication_year": 1964,
         "publishing_company": "GROSSET UNIVERSAL LIBRARY",
         "isbn_13": 9781448032136,
-        "cover_type": "Paperback"
+        "cover_type": "Paperback",
+        "source": "https://isbnsearch.org/isbn/9781448032136",
+        "theme": ,
+        "observations": ,
     },    
     {
         "title": "Iliad",
@@ -195,7 +255,10 @@ book_covers = [
         "publication_year": 2013,
         "publishing_company": "Weidenfeld & Nicolson",
         "isbn_13": 9780753827772,
-        "cover_type": "Paperback"
+        "cover_type": "Paperback",
+        "source": "https://www.amazon.sg/Iliad-New-Translation-Homer/dp/0753827778/ref=sr_1_19?dib=eyJ2IjoiMSJ9.tbjlcbDe1ccYz7kj7pepABbhwRjZZUs-kosF4aeqgQZ5WbdgFHieqQCxdttrudcjBRupqlYbFInAlWohpWesQmanp9d6gbMJQhfOEZeDIRcxeDrvTm3ybENAQvlJCNDGJ5e-iBTEfuomutb-tkvOfdi28oRbIWMetMKCv-oNG7LpxaPkIGjrNdGTcO4etCTyQxzId9ALFGZ1RV1VAw88MHBHJf81DeIUSK-lPHTYP4u3IZSPt1c4bAHbGpPsU3vwybQDoli8SI_htdJXzRfW9MA5CQz39SaEDhykm45eWuA.-o78sychXdpq34XjaYnMXoi4Oc5952jg-EVlXSvV5A4&dib_tag=se&keywords=iliad&qid=1793686130&sr=8-19",
+        "theme": ,
+        "observations": ,
     },    
     {
         "title": "Iliad",
@@ -204,7 +267,10 @@ book_covers = [
         "publication_year": 2017,
         "publishing_company": "Vintage Classics",
         "isbn_13": 9781784870577,
-        "cover_type": "Paperback"
+        "cover_type": "Paperback",
+        "source": "https://www.amazon.sg/Iliad-Homer/dp/1784870579/ref=sr_1_23?dib=eyJ2IjoiMSJ9.tbjlcbDe1ccYz7kj7pepABbhwRjZZUs-kosF4aeqgQZ5WbdgFHieqQCxdttrudcjBRupqlYbFInAlWohpWesQmanp9d6gbMJQhfOEZeDIRcxeDrvTm3ybENAQvlJCNDGJ5e-iBTEfuomutb-tkvOfdi28oRbIWMetMKCv-oNG7LpxaPkIGjrNdGTcO4etCTyQxzId9ALFGZ1RV1VAw88MHBHJf81DeIUSK-lPHTYP4u3IZSPt1c4bAHbGpPsU3vwybQDoli8SI_htdJXzRfW9MA5CQz39SaEDhykm45eWuA.-o78sychXdpq34XjaYnMXoi4Oc5952jg-EVlXSvV5A4&dib_tag=se&keywords=iliad&qid=1793686130&sr=8-23",
+        "theme": ,
+        "observations": ,
     },    
     {
         "title": "Iliad",
@@ -213,7 +279,10 @@ book_covers = [
         "publication_year": 2012,
         "publishing_company": "Oxford University press",
         "isbn_13": 9780199645213,
-        "cover_type": "Paperback"
+        "cover_type": "Paperback",
+        "source": "https://www.amazon.sg/Iliad-Homer/dp/0199645213/ref=sr_1_24?dib=eyJ2IjoiMSJ9.tbjlcbDe1ccYz7kj7pepABbhwRjZZUs-kosF4aeqgQZ5WbdgFHieqQCxdttrudcjBRupqlYbFInAlWohpWesQmanp9d6gbMJQhfOEZeDIRcxeDrvTm3ybENAQvlJCNDGJ5e-iBTEfuomutb-tkvOfdi28oRbIWMetMKCv-oNG7LpxaPkIGjrNdGTcO4etCTyQxzId9ALFGZ1RV1VAw88MHBHJf81DeIUSK-lPHTYP4u3IZSPt1c4bAHbGpPsU3vwybQDoli8SI_htdJXzRfW9MA5CQz39SaEDhykm45eWuA.-o78sychXdpq34XjaYnMXoi4Oc5952jg-EVlXSvV5A4&dib_tag=se&keywords=iliad&qid=1793686130&sr=8-24",
+        "theme": ,
+        "observations": ,
     },    
     {
         "title": "Iliad",
@@ -222,7 +291,10 @@ book_covers = [
         "publication_year": 2014,
         "publishing_company": "Penguin Classics",
         "isbn_13": 9780141394657,
-        "cover_type": "Hardcover"
+        "cover_type": "Hardcover",
+        "source": "https://www.amazon.sg/Iliad-Homer/dp/014139465X/ref=sr_1_4?dib=eyJ2IjoiMSJ9.tbjlcbDe1ccYz7kj7pepABbhwRjZZUs-kosF4aeqgQZ5WbdgFHieqQCxdttrudcjBRupqlYbFInAlWohpWesQmanp9d6gbMJQhfOEZeDIRcxeDrvTm3ybENAQvlJCNDGJ5e-iBTEfuomutb-tkvOfdi28oRbIWMetMKCv-oNG7LpxaPkIGjrNdGTcO4etCTyQxzId9ALFGZ1RV1VAw88MHBHJf81DeIUSK-lPHTYP4u3IZSPt1c4bAHbGpPsU3vwybQDoli8SI_htdJXzRfW9MA5CQz39SaEDhykm45eWuA.-o78sychXdpq34XjaYnMXoi4Oc5952jg-EVlXSvV5A4&dib_tag=se&keywords=iliad&qid=1793686130&sr=8-4",
+        "theme": ,
+        "observations": ,
     },    
     {
         "title": "Iliad",
@@ -231,7 +303,10 @@ book_covers = [
         "publication_year": 1987,
         "publishing_company": "Penguin Classics",
         "isbn_13": 9780140444445,
-        "cover_type": "Paperback"
+        "cover_type": "Paperback",
+        "source": ,
+        "theme": ,
+        "observations": ,
     },    
     {
         "title": "Odyssey",
@@ -240,7 +315,10 @@ book_covers = [
         "publication_year": 2018,
         "publishing_company": "WW Norton & Co",
         "isbn_13": 9780393356250,
-        "cover_type": "Paperback"
+        "cover_type": "Paperback",
+        "source": "https://www.amazon.sg/Odyssey-Homer/dp/0393356256/ref=sr_1_1?crid=255930X4XJZAP&dib=eyJ2IjoiMSJ9.VSvdahgCg6_Yy4KMrXXSyqI9XuFSQBGTtM0Kzj982VkExcfJZ_GaMI8XCaOOFn8zuUqf6HexDof5Qd3sf7F8RaI8lKdt1GWHUbzWk6UD4Vq4BcvNVAGdsEv4B3RkBDxfStp51BLdYUWp_ipS4c3qEZKF_ipD5k6tEcLpd3jPeDhf-jtKe3_9N05m6ATRhUAqNvxF0C6TIE9igFBUle6D3snXZtOxFm4HQFHG4Vj3c1wVEa_2aA7CZvj-BLeg7k8GluTpcr5WlldB7J41Qj_KQWTusnqLM_Wac8yLik6UovE.eeHv2KX3mBohFEm9G-dB85fC0sbVBqOEjU0cM0Tf-TI&dib_tag=se&keywords=odyssey+book&qid=1793687269&sprefix=odyssey+book%2Caps%2C420&sr=8-1",
+        "theme": ,
+        "observations": ,
     },    
     {
         "title": "Odyssey",
@@ -249,7 +327,10 @@ book_covers = [
         "publication_year": 1997,
         "publishing_company": "Penguin Classics",
         "isbn_13": 9780140268867,
-        "cover_type": "Paperback"
+        "cover_type": "Paperback",
+        "source": "https://www.amazon.sg/Odyssey-Penguin-Classics-Deluxe/dp/0140268863/ref=sr_1_2?crid=255930X4XJZAP&dib=eyJ2IjoiMSJ9.VSvdahgCg6_Yy4KMrXXSyqI9XuFSQBGTtM0Kzj982VkExcfJZ_GaMI8XCaOOFn8zuUqf6HexDof5Qd3sf7F8RaI8lKdt1GWHUbzWk6UD4Vq4BcvNVAGdsEv4B3RkBDxfStp51BLdYUWp_ipS4c3qEZKF_ipD5k6tEcLpd3jPeDhf-jtKe3_9N05m6ATRhUAqNvxF0C6TIE9igFBUle6D3snXZtOxFm4HQFHG4Vj3c1wVEa_2aA7CZvj-BLeg7k8GluTpcr5WlldB7J41Qj_KQWTusnqLM_Wac8yLik6UovE.eeHv2KX3mBohFEm9G-dB85fC0sbVBqOEjU0cM0Tf-TI&dib_tag=se&keywords=odyssey+book&qid=1793687269&sprefix=odyssey+book%2Caps%2C420&sr=8-2",
+        "theme": ,
+        "observations": ,
     },    
     {
         "title": "Odyssey",
@@ -258,7 +339,10 @@ book_covers = [
         "publication_year": 2010,
         "publishing_company": "Penguin UK Classics",
         "isbn_13": 9780141192444,
-        "cover_type": "Hardcover"
+        "cover_type": "Hardcover",
+        "source": "https://www.amazon.sg/Odyssey-Homer/dp/0140449116/ref=sr_1_5?crid=255930X4XJZAP&dib=eyJ2IjoiMSJ9.VSvdahgCg6_Yy4KMrXXSyqI9XuFSQBGTtM0Kzj982VkExcfJZ_GaMI8XCaOOFn8zuUqf6HexDof5Qd3sf7F8RaI8lKdt1GWHUbzWk6UD4Vq4BcvNVAGdsEv4B3RkBDxfStp51BLdYUWp_ipS4c3qEZKF_ipD5k6tEcLpd3jPeDhf-jtKe3_9N05m6ATRhUAqNvxF0C6TIE9igFBUle6D3snXZtOxFm4HQFHG4Vj3c1wVEa_2aA7CZvj-BLeg7k8GluTpcr5WlldB7J41Qj_KQWTusnqLM_Wac8yLik6UovE.eeHv2KX3mBohFEm9G-dB85fC0sbVBqOEjU0cM0Tf-TI&dib_tag=se&keywords=odyssey+book&qid=1793687269&sprefix=odyssey+book%2Caps%2C420&sr=8-5",
+        "theme": ,
+        "observations": ,
     },    
     {
         "title": "Odyssey",
@@ -267,7 +351,10 @@ book_covers = [
         "publication_year": 203,
         "publishing_company": "Penguin Classics",
         "isbn_13": 9780140449112,
-        "cover_type": "Paperback"
+        "cover_type": "Paperback",
+        "source": "",
+        "theme": ,
+        "observations": ,
     },    
     {
         "title": "Odyssey",
@@ -276,7 +363,10 @@ book_covers = [
         "publication_year": 2026,
         "publishing_company": "Picador USA",
         "isbn_13": 9781250375445,
-        "cover_type": "Paperback"
+        "cover_type": "Paperback",
+        "source": "https://www.amazon.sg/Odyssey-Fitzgerald-Translation-Deluxe/dp/1250375444/ref=sr_1_11?crid=255930X4XJZAP&dib=eyJ2IjoiMSJ9.VSvdahgCg6_Yy4KMrXXSyqI9XuFSQBGTtM0Kzj982VkExcfJZ_GaMI8XCaOOFn8zuUqf6HexDof5Qd3sf7F8RaI8lKdt1GWHUbzWk6UD4Vq4BcvNVAGdsEv4B3RkBDxfStp51BLdYUWp_ipS4c3qEZKF_ipD5k6tEcLpd3jPeDhf-jtKe3_9N05m6ATRhUAqNvxF0C6TIE9igFBUle6D3snXZtOxFm4HQFHG4Vj3c1wVEa_2aA7CZvj-BLeg7k8GluTpcr5WlldB7J41Qj_KQWTusnqLM_Wac8yLik6UovE.eeHv2KX3mBohFEm9G-dB85fC0sbVBqOEjU0cM0Tf-TI&dib_tag=se&keywords=odyssey+book&qid=1793687269&sprefix=odyssey+book%2Caps%2C420&sr=8-11",
+        "theme": ,
+        "observations": ,
     },    
     {
         "title": "Odyssey",
@@ -285,7 +375,10 @@ book_covers = [
         "publication_year": 2006,
         "publishing_company": "Penguin Classics",
         "isbn_13": 9780143039952,
-        "cover_type": "Paperback"
+        "cover_type": "Paperback",
+        "source": "https://www.amazon.sg/Odyssey-Homer/dp/0143039954/ref=sr_1_13?crid=255930X4XJZAP&dib=eyJ2IjoiMSJ9.VSvdahgCg6_Yy4KMrXXSyqI9XuFSQBGTtM0Kzj982VkExcfJZ_GaMI8XCaOOFn8zuUqf6HexDof5Qd3sf7F8RaI8lKdt1GWHUbzWk6UD4Vq4BcvNVAGdsEv4B3RkBDxfStp51BLdYUWp_ipS4c3qEZKF_ipD5k6tEcLpd3jPeDhf-jtKe3_9N05m6ATRhUAqNvxF0C6TIE9igFBUle6D3snXZtOxFm4HQFHG4Vj3c1wVEa_2aA7CZvj-BLeg7k8GluTpcr5WlldB7J41Qj_KQWTusnqLM_Wac8yLik6UovE.eeHv2KX3mBohFEm9G-dB85fC0sbVBqOEjU0cM0Tf-TI&dib_tag=se&keywords=odyssey+book&qid=1793687269&sprefix=odyssey+book%2Caps%2C420&sr=8-13",
+        "theme": ,
+        "observations": ,
     },    
     {
         "title": "Odyssey",
@@ -294,7 +387,10 @@ book_covers = [
         "publication_year": 2026,
         "publishing_company": "Thomas Nelson Inc",
         "isbn_13": 9781400356683,
-        "cover_type": "Hardcover"
+        "cover_type": "Hardcover",
+        "source": "https://www.amazon.sg/Odyssey-Deluxe-Painted-Homer/dp/1400356687/ref=sr_1_14?crid=255930X4XJZAP&dib=eyJ2IjoiMSJ9.VSvdahgCg6_Yy4KMrXXSyqI9XuFSQBGTtM0Kzj982VkExcfJZ_GaMI8XCaOOFn8zuUqf6HexDof5Qd3sf7F8RaI8lKdt1GWHUbzWk6UD4Vq4BcvNVAGdsEv4B3RkBDxfStp51BLdYUWp_ipS4c3qEZKF_ipD5k6tEcLpd3jPeDhf-jtKe3_9N05m6ATRhUAqNvxF0C6TIE9igFBUle6D3snXZtOxFm4HQFHG4Vj3c1wVEa_2aA7CZvj-BLeg7k8GluTpcr5WlldB7J41Qj_KQWTusnqLM_Wac8yLik6UovE.eeHv2KX3mBohFEm9G-dB85fC0sbVBqOEjU0cM0Tf-TI&dib_tag=se&keywords=odyssey+book&qid=1793687269&sprefix=odyssey+book%2Caps%2C420&sr=8-14",
+        "theme": ,
+        "observations": ,
     },    
     {
         "title": "Odyssey",
@@ -303,7 +399,10 @@ book_covers = [
         "publication_year": 2025,
         "publishing_company": "Chiltern Publishing",
         "isbn_13": 9781914602726,
-        "cover_type": "Hardcover"
+        "cover_type": "Hardcover",
+        "source": "https://www.amazon.sg/Odyssey-Homer/dp/1914602722/ref=sr_1_17?crid=255930X4XJZAP&dib=eyJ2IjoiMSJ9.VSvdahgCg6_Yy4KMrXXSyqI9XuFSQBGTtM0Kzj982VkExcfJZ_GaMI8XCaOOFn8zuUqf6HexDof5Qd3sf7F8RaI8lKdt1GWHUbzWk6UD4Vq4BcvNVAGdsEv4B3RkBDxfStp51BLdYUWp_ipS4c3qEZKF_ipD5k6tEcLpd3jPeDhf-jtKe3_9N05m6ATRhUAqNvxF0C6TIE9igFBUle6D3snXZtOxFm4HQFHG4Vj3c1wVEa_2aA7CZvj-BLeg7k8GluTpcr5WlldB7J41Qj_KQWTusnqLM_Wac8yLik6UovE.eeHv2KX3mBohFEm9G-dB85fC0sbVBqOEjU0cM0Tf-TI&dib_tag=se&keywords=odyssey+book&qid=1793687269&sprefix=odyssey+book%2Caps%2C420&sr=8-17",
+        "theme": ,
+        "observations": ,
     },    
     {
         "title": "Odyssey",
@@ -312,7 +411,10 @@ book_covers = [
         "publication_year": 2007,
         "publishing_company": "Harper Perennial Modern Classics",
         "isbn_13": 9780061244186,
-        "cover_type": "Paperback"
+        "cover_type": "Paperback",
+        "source": "https://www.amazon.sg/Odyssey-Homer-Richmond-Lattimore/dp/006124418X/ref=sr_1_18?crid=255930X4XJZAP&dib=eyJ2IjoiMSJ9.VSvdahgCg6_Yy4KMrXXSyqI9XuFSQBGTtM0Kzj982VkExcfJZ_GaMI8XCaOOFn8zuUqf6HexDof5Qd3sf7F8RaI8lKdt1GWHUbzWk6UD4Vq4BcvNVAGdsEv4B3RkBDxfStp51BLdYUWp_ipS4c3qEZKF_ipD5k6tEcLpd3jPeDhf-jtKe3_9N05m6ATRhUAqNvxF0C6TIE9igFBUle6D3snXZtOxFm4HQFHG4Vj3c1wVEa_2aA7CZvj-BLeg7k8GluTpcr5WlldB7J41Qj_KQWTusnqLM_Wac8yLik6UovE.eeHv2KX3mBohFEm9G-dB85fC0sbVBqOEjU0cM0Tf-TI&dib_tag=se&keywords=odyssey+book&qid=1793687269&sprefix=odyssey+book%2Caps%2C420&sr=8-18",
+        "theme": ,
+        "observations": ,
     },    
     {
         "title": "Odyssey",
@@ -321,7 +423,10 @@ book_covers = [
         "publication_year": 2025,
         "publishing_company": "University of Chicago Press",
         "isbn_13": 9780226604428,
-        "cover_type": "Hardcover"
+        "cover_type": "Hardcover",
+        "source": "https://www.amazon.sg/Odyssey-Homer/dp/022660442X/ref=sr_1_19?crid=255930X4XJZAP&dib=eyJ2IjoiMSJ9.VSvdahgCg6_Yy4KMrXXSyqI9XuFSQBGTtM0Kzj982VkExcfJZ_GaMI8XCaOOFn8zuUqf6HexDof5Qd3sf7F8RaI8lKdt1GWHUbzWk6UD4Vq4BcvNVAGdsEv4B3RkBDxfStp51BLdYUWp_ipS4c3qEZKF_ipD5k6tEcLpd3jPeDhf-jtKe3_9N05m6ATRhUAqNvxF0C6TIE9igFBUle6D3snXZtOxFm4HQFHG4Vj3c1wVEa_2aA7CZvj-BLeg7k8GluTpcr5WlldB7J41Qj_KQWTusnqLM_Wac8yLik6UovE.eeHv2KX3mBohFEm9G-dB85fC0sbVBqOEjU0cM0Tf-TI&dib_tag=se&keywords=odyssey+book&qid=1793687269&sprefix=odyssey+book%2Caps%2C420&sr=8-19",
+        "theme": ,
+        "observations": ,
     },    
     {
         "title": "Iliad",
@@ -330,7 +435,10 @@ book_covers = [
         "publication_year": 2007,
         "publishing_company": "Vintage Classics",
         "isbn_13": 9780099511687,
-        "cover_type": "Unknown"
+        "cover_type": "Unknown",
+        "source": "https://www.amazon.sg/Odyssey-Translated-Robert-Fitzgerald/dp/0099511681/ref=sr_1_23?crid=255930X4XJZAP&dib=eyJ2IjoiMSJ9.VSvdahgCg6_Yy4KMrXXSyqI9XuFSQBGTtM0Kzj982VkExcfJZ_GaMI8XCaOOFn8zuUqf6HexDof5Qd3sf7F8RaI8lKdt1GWHUbzWk6UD4Vq4BcvNVAGdsEv4B3RkBDxfStp51BLdYUWp_ipS4c3qEZKF_ipD5k6tEcLpd3jPeDhf-jtKe3_9N05m6ATRhUAqNvxF0C6TIE9igFBUle6D3snXZtOxFm4HQFHG4Vj3c1wVEa_2aA7CZvj-BLeg7k8GluTpcr5WlldB7J41Qj_KQWTusnqLM_Wac8yLik6UovE.eeHv2KX3mBohFEm9G-dB85fC0sbVBqOEjU0cM0Tf-TI&dib_tag=se&keywords=odyssey+book&qid=1793687269&sprefix=odyssey+book%2Caps%2C420&sr=8-23",
+        "theme": ,
+        "observations": ,
     },    
     {
         "title": "Odyssey",
@@ -339,7 +447,10 @@ book_covers = [
         "publication_year": 2008,
         "publishing_company": "Oxford University Press",
         "isbn_13": 9780199536788,
-        "cover_type": "Paperback"
+        "cover_type": "Paperback",
+        "source": "https://www.amazon.sg/Odyssey-Homer/dp/0199536783/ref=sr_1_25?crid=255930X4XJZAP&dib=eyJ2IjoiMSJ9.VSvdahgCg6_Yy4KMrXXSyqI9XuFSQBGTtM0Kzj982VkExcfJZ_GaMI8XCaOOFn8zuUqf6HexDof5Qd3sf7F8RaI8lKdt1GWHUbzWk6UD4Vq4BcvNVAGdsEv4B3RkBDxfStp51BLdYUWp_ipS4c3qEZKF_ipD5k6tEcLpd3jPeDhf-jtKe3_9N05m6ATRhUAqNvxF0C6TIE9igFBUle6D3snXZtOxFm4HQFHG4Vj3c1wVEa_2aA7CZvj-BLeg7k8GluTpcr5WlldB7J41Qj_KQWTusnqLM_Wac8yLik6UovE.eeHv2KX3mBohFEm9G-dB85fC0sbVBqOEjU0cM0Tf-TI&dib_tag=se&keywords=odyssey+book&qid=1793687269&sprefix=odyssey+book%2Caps%2C420&sr=8-25",
+        "theme": ,
+        "observations": ,
     },
     {
         "title": "Odyssey",
@@ -348,7 +459,10 @@ book_covers = [
         "publication_year": 2015,
         "publishing_company": "Turtleback books",
         "isbn_13": 9781680656565,
-        "cover_type": "Paperback"
+        "cover_type": "Paperback",
+        "source": "https://www.amazon.sg/Odyssey-Homer/dp/1680656562/ref=sr_1_26?crid=255930X4XJZAP&dib=eyJ2IjoiMSJ9.VSvdahgCg6_Yy4KMrXXSyqI9XuFSQBGTtM0Kzj982VkExcfJZ_GaMI8XCaOOFn8zuUqf6HexDof5Qd3sf7F8RaI8lKdt1GWHUbzWk6UD4Vq4BcvNVAGdsEv4B3RkBDxfStp51BLdYUWp_ipS4c3qEZKF_ipD5k6tEcLpd3jPeDhf-jtKe3_9N05m6ATRhUAqNvxF0C6TIE9igFBUle6D3snXZtOxFm4HQFHG4Vj3c1wVEa_2aA7CZvj-BLeg7k8GluTpcr5WlldB7J41Qj_KQWTusnqLM_Wac8yLik6UovE.eeHv2KX3mBohFEm9G-dB85fC0sbVBqOEjU0cM0Tf-TI&dib_tag=se&keywords=odyssey+book&qid=1793687269&sprefix=odyssey+book%2Caps%2C420&sr=8-26",
+        "theme": ,
+        "observations": "creepy guy",
     },
     {
         "title": "Odyssey",
@@ -357,7 +471,10 @@ book_covers = [
         "publication_year": 2026,
         "publishing_company": "Ithaca Classics",
         "isbn_13": 9798994744840,
-        "cover_type": "Paperback"
+        "cover_type": "Paperback",
+        "source": "https://www.amazon.sg/Odyssey-Greek-Original-Facing-Translation/dp/B0GQ45H7FF/ref=sr_1_27?crid=255930X4XJZAP&dib=eyJ2IjoiMSJ9.VSvdahgCg6_Yy4KMrXXSyqI9XuFSQBGTtM0Kzj982VkExcfJZ_GaMI8XCaOOFn8zuUqf6HexDof5Qd3sf7F8RaI8lKdt1GWHUbzWk6UD4Vq4BcvNVAGdsEv4B3RkBDxfStp51BLdYUWp_ipS4c3qEZKF_ipD5k6tEcLpd3jPeDhf-jtKe3_9N05m6ATRhUAqNvxF0C6TIE9igFBUle6D3snXZtOxFm4HQFHG4Vj3c1wVEa_2aA7CZvj-BLeg7k8GluTpcr5WlldB7J41Qj_KQWTusnqLM_Wac8yLik6UovE.eeHv2KX3mBohFEm9G-dB85fC0sbVBqOEjU0cM0Tf-TI&dib_tag=se&keywords=odyssey+book&qid=1793687269&sprefix=odyssey+book%2Caps%2C420&sr=8-27#detailBullets_feature_div",
+        "theme": ,
+        "observations": ,
     },
     {
         "title": "Iliad",
@@ -366,7 +483,10 @@ book_covers = [
         "publication_year": 2026,
         "publishing_company": "Ithaca Classics",
         "isbn_13": 9798994744833,
-        "cover_type": "Paperback"
+        "cover_type": "Paperback",
+        "source": "https://www.amazon.sg/Iliad-Original-Translation-Classical-Ancient/dp/B0GPN7K4J4/ref=pd_vtp_d_sccl_1_1/355-5208842-8284110?pd_rd_w=tddMW&content-id=amzn1.sym.03a121d9-2433-45b2-a138-59c5494fc038&pf_rd_p=03a121d9-2433-45b2-a138-59c5494fc038&pf_rd_r=YFBKSVXVFS71RFBVHVYP&pd_rd_wg=L54de&pd_rd_r=58776be5-cef1-42f9-b5d7-afc063959be8&pd_rd_i=B0GPN7K4J4&psc=1",
+        "theme": ,
+        "observations": ,
     },
     {
         "title": "Odyssey",
@@ -375,7 +495,10 @@ book_covers = [
         "publication_year": 2018,
         "publishing_company": "Oxford University Press",
         "isbn_13": 9780198736479,
-        "cover_type": "Paperback"
+        "cover_type": "Paperback",
+        "source": "https://www.amazon.sg/Odyssey-Homer/dp/0198736479/ref=sr_1_44?crid=255930X4XJZAP&dib=eyJ2IjoiMSJ9.VSvdahgCg6_Yy4KMrXXSyqI9XuFSQBGTtM0Kzj982VkExcfJZ_GaMI8XCaOOFn8zuUqf6HexDof5Qd3sf7F8RaI8lKdt1GWHUbzWk6UD4Vq4BcvNVAGdsEv4B3RkBDxfStp51BLdYUWp_ipS4c3qEZKF_ipD5k6tEcLpd3jPeDhf-jtKe3_9N05m6ATRhUAqNvxF0C6TIE9igFBUle6D3snXZtOxFm4HQFHG4Vj3c1wVEa_2aA7CZvj-BLeg7k8GluTpcr5WlldB7J41Qj_KQWTusnqLM_Wac8yLik6UovE.eeHv2KX3mBohFEm9G-dB85fC0sbVBqOEjU0cM0Tf-TI&dib_tag=se&keywords=odyssey+book&qid=1793687269&sprefix=odyssey+book%2Caps%2C420&sr=8-44",
+        "theme": ,
+        "observations": ,
     },
     {
         "title": "Odyssey",
@@ -384,7 +507,10 @@ book_covers = [
         "publication_year": 2026,
         "publishing_company": "Cantebury Classics",
         "isbn_13": 9781667212166,
-        "cover_type": "Flexibound"
+        "cover_type": "Flexibound",
+        "source": "https://www.amazon.sg/Odyssey-Homer/dp/1667212168/ref=sr_1_67?crid=255930X4XJZAP&dib=eyJ2IjoiMSJ9._ERFTYrZ-4RYkEhlVayx_HrEe7cLvfxBRyexXpLLp36pvlTSIbEt0CIKN42vV1uGR9sKzkDKgCnSgSKa_LggXmPlY70lrmlHg9JoZpexgOs5s1ROejniORvrO1vMIdKYd8rNLk-oBS4pi591wLo020z47EhHpdqYe6_0h-MnBcutle7iJBMUDlI-ZPcpDHliCHsgLHdEiNQN_YTp4d3zE-n72Q6CAknS6PZSsNxlkNVndSNtxJgUZ_rTxli9IjkkPUi4T5Vi59LrCOcCTVW-Pd1rjIgQ9KK0abDmEANzLws.VkmpOqd8MTJQ0CpwmY4PvoTyfa6mucUZGOK51sNuYSo&dib_tag=se&keywords=odyssey+book&qid=1793687361&sprefix=odyssey+book%2Caps%2C420&sr=8-67&xpid=_wEXBsHjbYaLD",
+        "theme": ,
+        "observations": ,
     },
     {
         "title": "Odyssey",
@@ -393,7 +519,10 @@ book_covers = [
         "publication_year": 2019,
         "publishing_company": "University of California Press",
         "isbn_13": 9780520303362,
-        "cover_type": "Paperback"
+        "cover_type": "Paperback",
+        "source": "https://www.amazon.sg/Odyssey-New-Translation-Peter-Green/dp/0520303369/ref=sr_1_74?crid=255930X4XJZAP&dib=eyJ2IjoiMSJ9._ERFTYrZ-4RYkEhlVayx_HrEe7cLvfxBRyexXpLLp36pvlTSIbEt0CIKN42vV1uGR9sKzkDKgCnSgSKa_LggXmPlY70lrmlHg9JoZpexgOs5s1ROejniORvrO1vMIdKYd8rNLk-oBS4pi591wLo020z47EhHpdqYe6_0h-MnBcutle7iJBMUDlI-ZPcpDHliCHsgLHdEiNQN_YTp4d3zE-n72Q6CAknS6PZSsNxlkNVndSNtxJgUZ_rTxli9IjkkPUi4T5Vi59LrCOcCTVW-Pd1rjIgQ9KK0abDmEANzLws.VkmpOqd8MTJQ0CpwmY4PvoTyfa6mucUZGOK51sNuYSo&dib_tag=se&keywords=odyssey+book&qid=1793687361&sprefix=odyssey+book%2Caps%2C420&sr=8-74&xpid=_wEXBsHjbYaLD",
+        "theme": ,
+        "observations": ,
     },
     {
         "title": "Odyssey",
@@ -402,7 +531,10 @@ book_covers = [
         "publication_year": 2020,
         "publishing_company": "Penguin Classics",
         "isbn_13": 9780143139379,
-        "cover_type": "example"
+        "cover_type": "example",
+        "source": "https://isbndb.com/book/9780143139379",
+        "theme": ,
+        "observations": ,
     },
     {
         "title": "Odyssey",
@@ -411,7 +543,10 @@ book_covers = [
         "publication_year": 2025,
         "publishing_company": "Independently Publised",
         "isbn_13": 9798288615368,
-        "cover_type": "Paperback"
+        "cover_type": "Paperback",
+        "source": "https://isbnsearch.org/isbn/9798288615368",
+        "theme": ,
+        "observations": ,
     },
     {
         "title": "Odyssey",
@@ -420,7 +555,10 @@ book_covers = [
         "publication_year": 2025,
         "publishing_company": "Society of Classical Poets",
         "isbn_13": 9781737551362,
-        "cover_type": "Paperback"
+        "cover_type": "Paperback",
+        "source": "https://isbnsearch.org/isbn/9781737551362",
+        "theme": ,
+        "observations": ,
     },
     {
         "title": "Odyssey",
@@ -429,7 +567,10 @@ book_covers = [
         "publication_year": 2022,
         "publishing_company": "Kingfisher",
         "isbn_13": 9780753478707,
-        "cover_type": "Paperback"
+        "cover_type": "Paperback",
+        "source": "https://isbnsearch.org/isbn/9780753478707",
+        "theme": ,
+        "observations": ,
     },
     {
         "title": "Odyssey",
@@ -438,7 +579,10 @@ book_covers = [
         "publication_year": 2014,
         "publishing_company": "Simon and Schuster",
         "isbn_13": 9781451674187,
-        "cover_type": "Paperback"
+        "cover_type": "Paperback",
+        "source": "https://isbnsearch.org/isbn/9781451674187",
+        "theme": ,
+        "observations": ,
     },
     {
         "title": "Odyssey",
@@ -447,7 +591,10 @@ book_covers = [
         "publication_year": 2026,
         "publishing_company": "Penguin",
         "isbn_13": 9780241733585,
-        "cover_type": "Clothbound"
+        "cover_type": "Clothbound",
+        "source": "https://beautifulbooks.info/homer-odyssey/",
+        "theme": ,
+        "observations": ,
     },
     {
         "title": "Odyssey",
@@ -456,7 +603,10 @@ book_covers = [
         "publication_year": 1992,
         "publishing_company": "Everyman's Library",
         "isbn_13": 9780679410478,
-        "cover_type": "Hardcover"
+        "cover_type": "Hardcover",
+        "source": "https://beautifulbooks.info/homer-odyssey/",
+        "theme": ,
+        "observations": ,
     },
     {
         "title": "Odyssey",
@@ -465,7 +615,10 @@ book_covers = [
         "publication_year": 2016,
         "publishing_company": "Macmillan Collector's Library",
         "isbn_13": 9781909621459,
-        "cover_type": "Hardcover"
+        "cover_type": "Hardcover",
+        "source": "https://beautifulbooks.info/homer-odyssey/",
+        "theme": ,
+        "observations": ,
     },
     {
         "title": "Odyssey",
@@ -474,7 +627,10 @@ book_covers = [
         "publication_year": 2026,
         "publishing_company": "Union Square & Co.",
         "isbn_13": 9781454968047,
-        "cover_type": "Hardcover"
+        "cover_type": "Hardcover",
+        "source": "https://beautifulbooks.info/homer-odyssey/",
+        "theme": ,
+        "observations": ,
     },
     {
         "title": "Odyssey",
@@ -483,7 +639,10 @@ book_covers = [
         "publication_year": 2026,
         "publishing_company": "Harper Collins/The Locked Library",
         "isbn_13": 9780008837723,
-        "cover_type": "Hardcover"
+        "cover_type": "Hardcover",
+        "source": "https://beautifulbooks.info/homer-odyssey/",
+        "theme": ,
+        "observations": ,
     },
     {
         "title": "Odyssey",
@@ -492,7 +651,10 @@ book_covers = [
         "publication_year": 2026,
         "publishing_company": "Sirius/Acturus",
         "isbn_13": 9781398862487,
-        "cover_type": "Hardcover"
+        "cover_type": "Hardcover",
+        "source": "https://beautifulbooks.info/homer-odyssey/",
+        "theme": ,
+        "observations": ,
     },
     {
         "title": "Odyssey",
@@ -501,7 +663,10 @@ book_covers = [
         "publication_year": 2015,
         "publishing_company": "Calla Editions/Dover",
         "isbn_13": 9781606600771,
-        "cover_type": "Hardcover"
+        "cover_type": "Hardcover",
+        "source": "https://beautifulbooks.info/homer-odyssey/",
+        "theme": ,
+        "observations": ,
     },
 ]
 
@@ -512,7 +677,10 @@ book_covers = [
         "publication_year": 0,
         "publishing_company": "example",
         "isbn_13": 0,
-        "cover_type": "example"
+        "cover_type": "example",
+        "source": ,
+        "theme": ,
+        "observations": ,
     },
 """
 
@@ -526,17 +694,20 @@ def initial_table(book_list):
     table.add_column("Publishing Company", justify="center")
     table.add_column("ISBN-13", justify="center")
     table.add_column("Cover Type", justify="center")
+    table.add_column("Source", justify="center")
+    table.add_column("Theme Words", justify="center")
+    table.add_column("Additional Observations", justify="center")
 
     for book in book_list:
         table.add_row(book["title"], book["translator"], book["cover_image"], 
         str(book["publication_year"]), book["publishing_company"],
-        str(book["isbn_13"]), book["cover_type"])
+        str(book["isbn_13"]), book["cover_type"], book["source"], book["theme"], book["observations"])
 
     console.print(table)
     
 initial_table(book_covers)
 
-fields = ["title", "translator", "cover_image", "publication_year", "publishing_company", "isbn_13", "cover_type"]
+fields = ["title", "translator", "cover_image", "publication_year", "publishing_company", "isbn_13", "cover_type", "source", "theme", "observations"]
 
 with open("a_thousand_covers.csv", "w", newline= "") as newfile:
     writer = csv.DictWriter(newfile, fieldnames=fields)
