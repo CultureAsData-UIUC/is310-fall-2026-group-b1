@@ -161,7 +161,7 @@ book_covers = [
         "isbn_13": 9780140445923,
         "cover_type": "Paperback",
         "source": "https://www.amazon.sg/Iliad-Homer/dp/0140445927/ref=sr_1_5?crid=33R3T2GPG8MDR&dib=eyJ2IjoiMSJ9.6usxE3TGp7Ne-YE_RT7h5mUGFNWfh6farigk5fQ0DBeM6MbVZvn8Uj_PlItxQna-LeXTzRXk1Plh7AJE3p4NtgXudXQNRy-smlCQyZnHHt_CMzUvPlLLrwu9A1ihe1Nw_OrWE8pkRHzbeehOVEzWD24qBqqjCfYzl6-i7yuMGxTyXnASV0FxNBCsDY0jqXbESVhVivGifYp-qwZuRb2FoAJ_Ux28vHo1nKD-wUY1AUQ4LqM5pF1AhsEQodYa6N85rAkXv7r1NdM6VRovAC89c82FEJoghjHh9Ux7oID2Qbs._PmWTYNMjn68vlqr6w14ZcsYjKxvImwmsCCEXUzNHtc&dib_tag=se&keywords=iliad&qid=1792624688&sprefix=ili%2Caps%2C639&sr=8-5",
-        "theme": ,
+        "theme": "",
         "observations": "",
     },    
     {
