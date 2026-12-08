@@ -59,3 +59,25 @@
 - Aurora - Attended, wrote work-log
 - Katie - Attended
 - Erin - Attended
+
+
+## 12/3/2026
+
+### What We Worked On
+- Discussing our own projects
+- developing principles
+- talking about how we will represent
+### Decisions
+- together we will put together the principles, and discuss their general meanings
+- format a presentation for our project
+- individually polish up our projects and each take a principle to make sure it’s fleshed out
+### Contributions
+- Anika - contributed to principle discussion, added details about our principles
+- Aurora - contributed to principle discussion, added a principle
+- Katie - note taker, contributed to principle discussion, added a principle
+- Erin - contributed to principle discussion, added a principle
+- Vanisha - contributed to principle discussion, added a principle
+- Rui - was not in the meeting, added a principle
+
+### Next Steps
+- individually we filled out some slides to present to the class about our dataset principles
