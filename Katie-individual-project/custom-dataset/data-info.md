@@ -12,6 +12,10 @@ This contextualizes the whole point. By includin ghte Cover image I'm able to sh
 **Publication Year:**
 Publication year is added in because when it was published could affect the possible cover style.
 
+**Translation Publish Year:**
+The original date that the translator published their work.
+All data found from Wikipedia
+
 **Publishing Company:**
 I added this in becuase I wanted to see if there were any trends among publishing comapanies or consistancies between their covers.
 
@@ -25,8 +29,7 @@ This data column was added a little bit later, as I was going through covers I r
 This is to document the sources in which I got the books, the covers, and basic information about each
 
 **Theme:**
-A list of three word that I think best describeteh title, to be sorted through later to create a list of 'hit words' that can be used to help classify the cover
-Here is a list of all theme words used:
+A list of three word that I think best describeteh title, to be sorted through later to create a list of 'hit words' that can be used to help classify the cover. The first word is the color that I immediately noticed, the second the most prominent image displayed, and the third whether the cover is simple or complex.
 
 **Observations:**
 This is to summarize my overall impression of each book that might not as accurately be presented in the limited number of theme words

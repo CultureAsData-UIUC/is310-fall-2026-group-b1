@@ -4,659 +4,714 @@
         "translator": "Richard Lattimore",
         "cover_image": "https://press.uchicago.edu/.imaging/mte/ucp/medium/dam/ucp/books/jacket/978/02/26/47/9780226470481.jpg/jcr:content/9780226470481.jpg",
         "publication_year": 2011,
-        "publishing_company": "Univeristy of Chicago Press",
+        "translation_publish_year": 1951,
+        "publishing_company": "University of Chicago Press",
         "isbn_13": 9780226470498,
-        "cover_type": "example",
-        "source": "",
-        "theme": "",
-        "observations": ""
+        "cover_type": "paperback",
+        "source": "https://www.lib.uchicago.edu/collex/exhibits/homer-print-transmission-and-reception-homers-works/richmond-lattimores/",
+        "theme": "orange, geometric, simple",
+        "observations": "This is the standard for most universities including UIUC CLCV classes"
     },
     {
         "title": "Iliad",
         "translator": "Richard Lattimore",
         "cover_image": "https://www.lib.uchicago.edu/media/images/lattimore_SoftcoverLattimore.original.jpg",
         "publication_year": 1961,
+        "translation_publish_year": 1951,
         "publishing_company": "Univeristy of Chicago Press",
         "isbn_13": 0,
-        "cover_type": "example",
+        "cover_type": "paperback",
         "source": "https://www.lib.uchicago.edu/collex/exhibits/homer-print-transmission-and-reception-homers-works/richmond-lattimores/",
-        "theme": "",
-        "observations": ""
+        "theme": "red, face, simple",
+        "observations": "Soldier shaded in grey in a Corinthian helmet holding up a red shiled against a black background"
     },
     {
         "title": "Iliad",
         "translator": "Richard Lattimore",
         "cover_image": "https://www.lib.uchicago.edu/media/images/lattimore_odysessey.original.jpg",
-        "publication_year": 1961,
+        "publication_year": 1962,
+        "translation_publish_year": 1951,
         "publishing_company": "University of Chicago Press",
         "isbn_13": 0,
-        "cover_type": "example",
+        "cover_type": "paperback",
         "source": "https://www.lib.uchicago.edu/collex/exhibits/homer-print-transmission-and-reception-homers-works/richmond-lattimores/",
-        "theme": "",
-        "observations": ""
+        "theme": "white, figure, simple",
+        "observations": "One figure contrapposto drawing an arm back"
     },
     {
         "title": "Iliad",
         "translator": "Barry B. Powell",
         "cover_image": "https://images.isbndb.com/covers/26347473482258.jpg",
         "publication_year": 2013,
+        "translation_publish_year": 2013,
         "publishing_company": "Oxford University Press",
         "isbn_13": 9780199326129,
         "cover_type": "Ebook",
         "source": "https://isbnsearch.org/isbn/9780199326129",
-        "theme": "",
-        "observations": ""
+        "theme": "yellow, helemet, simple",
+        "observations": "A yellow cover with a Corinthian helmet shaded in"
     },
     {
         "title": "Iliad",
         "translator": "Stanley Lombardo",
         "cover_image": "https://images.isbndb.com/covers/14531833482498.jpg",
         "publication_year": 1997,
+        "translation_publish_year": 2000,
         "publishing_company": "Hackett Pub. Co",
         "isbn_13": 9780872203525,
         "cover_type": "Paperback",
         "source": "https://isbnsearch.org/isbn/9780872203525",
-        "theme": "",
-        "observations": ""
+        "theme": "grey, soldiers, complex",
+        "observations": "The famous D-Day Iliad cover, conveying themes of nationalism and support across generations"
     },
     {
         "title": "Iliad",
         "translator": "Robert Fitzgerald",
         "cover_image": "https://images.isbndb.com/covers/24523603482429.jpg",
         "publication_year": 1992,
+        "translation_publish_year": 1974,
         "publishing_company": "Knopf",
         "isbn_13": 9780679410751,
         "cover_type": "Hardcover",
         "source": "https://isbnsearch.org/isbn/9780679410751",
-        "theme": "",
-        "observations": ""
+        "theme": "multi, soldiers, complex",
+        "observations": "The cover is of some artwork depiciting what is likely the Trojan war"
     },
     {
         "title": "Iliad",
         "translator": "Robert Fitzgerald",
         "cover_image": "https://images.isbndb.com/covers/8971963482321.jpg",
         "publication_year": 2004,
+        "translation_publish_year": 1974,
         "publishing_company": "Macmillan",
         "isbn_13": 9780374529055,
         "cover_type": "Paperback",
         "source": "https://isbnsearch.org/isbn/9780374529055",
-        "theme": "",
-        "observations": ""
+        "theme": "what, soldiers, simple",
+        "observations": "Black and white sketchwork of a pair of soldiers both armed with spears and shields"
     },
     {
         "title": "Iliad",
         "translator": "Emily Wilson",
         "cover_image": "https://m.media-amazon.com/images/I/91R3cB3kQGL._SY522_.jpg",
         "publication_year": 2024,
+        "translation_publish_year": 2023,
         "publishing_company": "WW Norton & Co",
         "isbn_13": 9781324076148,
         "cover_type": "Paperback",
         "source": "https://www.amazon.sg/Iliad-Homer/dp/1324076143/ref=pd_sbs_d_sccl_2_3/355-5208842-8284110?pd_rd_w=WS4Tv&content-id=amzn1.sym.5b7e2bf9-578e-496a-aa58-316568ee595b&pf_rd_p=5b7e2bf9-578e-496a-aa58-316568ee595b&pf_rd_r=58A167EWTNJ43S3DXYBM&pd_rd_wg=UZ4GH&pd_rd_r=60113f2e-da54-4333-a9a1-a435db45f43f&pd_rd_i=1324076143&psc=1",
-        "theme": "",
-        "observations": ""
+        "theme": "red, figure, simple",
+        "observations": "A figure in red is on half the cover, likely winged Nike or Athena"
     },
     {
         "title": "Iliad",
         "translator": "Emily Wilson",
         "cover_image": "https://m.media-amazon.com/images/I/71XGV6a9MHL._SY522_.jpg",
         "publication_year": 2023,
+        "translation_publish_year": 2023,
         "publishing_company": "WW Norton & Co",
         "isbn_13": 9781324001805,
         "cover_type": "Hardcover",
         "source": "https://www.amazon.sg/Iliad-Homer/dp/1324001801/ref=sr_1_2?crid=33R3T2GPG8MDR&dib=eyJ2IjoiMSJ9.6usxE3TGp7Ne-YE_RT7h5mUGFNWfh6farigk5fQ0DBeM6MbVZvn8Uj_PlItxQna-LeXTzRXk1Plh7AJE3p4NtgXudXQNRy-smlCQyZnHHt_CMzUvPlLLrwu9A1ihe1Nw_OrWE8pkRHzbeehOVEzWD24qBqqjCfYzl6-i7yuMGxTyXnASV0FxNBCsDY0jqXbEKvbjbgGnfJ5I2U2wwv5u9cjDgHxH1nm_5Gs35CAzZHk4LqM5pF1AhsEQodYa6N85rAkXv7r1NdM6VRovAC89c82FEJoghjHh9Ux7oID2Qbs.UzN6Na9MJuwTwoozApKOSI3s1fSxlFy-ux4xjT3FgmQ&dib_tag=se&keywords=iliad&qid=1792677155&sprefix=ili%2Caps%2C639&sr=8-2",
-        "theme": "",
-        "observations": ""
+        "theme": "gold, figure, simple",
+        "observations": "A figure in red is on half the cover, likely winged Nike or Athena, with gold on teh other half"
     },
     {
         "title": "Iliad",
         "translator": "Caroline Alexander",
         "cover_image": "https://images.isbndb.com/covers/1666873482210.jpg",
         "publication_year": 2015,
+        "translation_publish_year": 2015,
         "publishing_company": "Ecco",
         "isbn_13": 9780062046277,
         "cover_type": "Hardcover",
-        "source": "",
-        "theme": "",
-        "observations": ""
+        "source": "https://isbnsearch.org/isbn/9780062046277",
+        "theme": "black, horse, simple",
+        "observations": "A rearing white horse against a stark black bacground, text in blue"
     },
     {
         "title": "Iliad",
         "translator": "Robert Fagles",
         "cover_image": "https://images.isbndb.com/covers/23024483482426.jpg",
         "publication_year": 1991,
+        "translation_publish_year": 1990,
         "publishing_company": "Penguin",
         "isbn_13": 9780670835102,
         "cover_type": "Hardcover",
         "source": "https://isbnsearch.org/isbn/9780670835102",
-        "theme": "",
-        "observations": ""
+        "theme": "black, figure, simple",
+        "observations": "Figure or statue standing Contrapposto against black background"
     },
     {
         "title": "Iliad",
         "translator": "Robert Fagles",
         "cover_image": "https://m.media-amazon.com/images/S/compressed.photo.goodreads.com/books/1625333695i/1371.jpg",
         "publication_year": 1999,
+        "translation_publish_year": 1990,
         "publishing_company": "Penguin Classics",
         "isbn_13": 9780140275360,
         "cover_type": "Paperback",
         "source": "https://www.goodreads.com/book/show/1371.The_Iliad",
-        "theme": "",
-        "observations": ""
+        "theme": "beige, face, simple",
+        "observations": "Beige face with a Corinthian helmet"
     },
     {
         "title": "Iliad",
         "translator": "Robert Fagles",
         "cover_image": "https://m.media-amazon.com/images/I/71r2FXvlR6L._SY522_.jpg",
         "publication_year": 1991,
+        "translation_publish_year": 1990,
         "publishing_company": "Penguin Classics",
         "isbn_13": 9780140445923,
         "cover_type": "Paperback",
         "source": "https://www.amazon.sg/Iliad-Homer/dp/0140445927/ref=sr_1_5?crid=33R3T2GPG8MDR&dib=eyJ2IjoiMSJ9.6usxE3TGp7Ne-YE_RT7h5mUGFNWfh6farigk5fQ0DBeM6MbVZvn8Uj_PlItxQna-LeXTzRXk1Plh7AJE3p4NtgXudXQNRy-smlCQyZnHHt_CMzUvPlLLrwu9A1ihe1Nw_OrWE8pkRHzbeehOVEzWD24qBqqjCfYzl6-i7yuMGxTyXnASV0FxNBCsDY0jqXbESVhVivGifYp-qwZuRb2FoAJ_Ux28vHo1nKD-wUY1AUQ4LqM5pF1AhsEQodYa6N85rAkXv7r1NdM6VRovAC89c82FEJoghjHh9Ux7oID2Qbs._PmWTYNMjn68vlqr6w14ZcsYjKxvImwmsCCEXUzNHtc&dib_tag=se&keywords=iliad&qid=1792624688&sprefix=ili%2Caps%2C639&sr=8-5",
-        "theme": "",
-        "observations": ""
+        "theme": "black, helmet, simple",
+        "observations": "Corinthian helmet against a black background"
     },
     {
         "title": "Iliad",
         "translator": "Peter Green",
         "cover_image": "https://images.isbndb.com/covers/6034643482373.jpg",
         "publication_year": 2015,
+        "translation_publish_year": 2015,
         "publishing_company": "University of California Press",
         "isbn_13": 9780520281431,
         "cover_type": "Paperback",
         "source": "https://isbnsearch.org/isbn/9780520281431",
-        "theme": "",
-        "observations": ""
+        "theme": "white, arrow, simple",
+        "observations": "Evenly place dark arrows against a light background, one with a splatter of blood"
     },
     {
         "title": "Iliad",
         "translator": "W. H. D. Rouse",
         "cover_image": "https://images.isbndb.com/covers/20108543482348.jpg",
         "publication_year": 2015,
+        "translation_publish_year": 1938,
         "publishing_company": "Signet",
         "isbn_13": 9780451474346,
         "cover_type": "Paperback",
         "source": "https://isbnsearch.org/isbn/9780451474346",
-        "theme": "",
-        "observations": ""
+        "theme": "yellow, face, complex",
+        "observations": "Half of a helmeted face with warriors against the assumed Trojan wall behind him"
     },
     {
         "title": "Iliad",
         "translator": "Alexander Pope",
         "cover_image": "https://images.isbndb.com/covers/26449423482714.jpg",
         "publication_year": 2012,
+        "translation_publish_year": 1715,
         "publishing_company": "CreateSpace Independent Publishing Platform",
         "isbn_13": 9781480048348,
         "cover_type": "Paperback",
         "source": "https://isbnsearch.org/isbn/9781480048348",
-        "theme": "",
-        "observations": ""
+        "theme": "grey, soldiers, complex",
+        "observations": "Drawn art of a battle between soldiers of the Trojan war"
     },
     {
         "title": "Iliad",
         "translator": "Alexander Pope",
         "cover_image": "https://images.isbndb.com/covers/1633463488843.jpg",
         "publication_year": 2020,
+        "translation_publish_year": 1715,
         "publishing_company": "Independently Published",
         "isbn_13": 9798691347443,
         "cover_type": "Paperback",
         "source": "https://isbnsearch.org/isbn/9798691347443",
-        "theme": "",
-        "observations": ""
+        "theme": "blue, title, simple",
+        "observations": "Just the title of the book"
     },
     {
         "title": "Iliad",
         "translator": "George Chapman",
         "cover_image": "https://m.media-amazon.com/images/I/91+OIDfAebL._SY522_.jpg",
         "publication_year": 1998,
+        "translation_publish_year": 1611,
         "publishing_company": "Princeton University Press",
         "isbn_13": 9780691002361,
         "cover_type": "Paperback",
         "source": "https://www.amazon.com/dp/0691002363?lv=shuf&channelId=500&plpRedirect=mhFallback",
-        "theme": "",
-        "observations": ""
+        "theme": "multi, figures, complex",
+        "observations": "Centered on a work of art of tapestry depicting multiple men"
     },
     {
         "title": "Iliad",
         "translator": "George Chapman",
         "cover_image": "https://m.media-amazon.com/images/I/81UkqIgdrWL._SY522_.jpg",
         "publication_year": 2003,
+        "translation_publish_year": 1611,
         "publishing_company": "Wordsworth Editions Ltd",
         "isbn_13": 9781853262425,
         "cover_type": "Paperback",
         "source": "https://www.amazon.com/dp/1853262420?lv=shuf&channelId=500&plpRedirect=mhFallback",
-        "theme": "",
-        "observations": ""
+        "theme": "brown, horse, complex",
+        "observations": "imagery of the Trojan horse centered on the cover"
     },
     {
         "title": "Iliad",
         "translator": "W. H. D. Rouse",
         "cover_image": "https://images.isbndb.com/covers/15230993482703.jpg",
         "publication_year": 1964,
+        "translation_publish_year": 1938,
         "publishing_company": "GROSSET UNIVERSAL LIBRARY",
         "isbn_13": 9781448032136,
         "cover_type": "Paperback",
         "source": "https://isbnsearch.org/isbn/9781448032136",
-        "theme": "",
-        "observations": ""
+        "theme": "orange, soldiers, complex",
+        "observations": "Soldiers and horses likely from Acheaen forces throw spears at the Trojan wall"
     },
     {
         "title": "Iliad",
         "translator": "Stephen Mitchell",
         "cover_image": "https://m.media-amazon.com/images/I/61Tmf9pRPYL._SY522_.jpg",
         "publication_year": 2013,
+        "translation_publish_year": 2011,
         "publishing_company": "Weidenfeld & Nicolson",
         "isbn_13": 9780753827772,
         "cover_type": "Paperback",
         "source": "https://www.amazon.sg/Iliad-New-Translation-Homer/dp/0753827778/ref=sr_1_19?dib=eyJ2IjoiMSJ9.tbjlcbDe1ccYz7kj7pepABbhwRjZZUs-kosF4aeqgQZ5WbdgFHieqQCxdttrudcjBRupqlYbFInAlWohpWesQmanp9d6gbMJQhfOEZeDIRcxeDrvTm3ybENAQvlJCNDGJ5e-iBTEfuomutb-tkvOfdi28oRbIWMetMKCv-oNG7LpxaPkIGjrNdGTcO4etCTyQxzId9ALFGZ1RV1VAw88MHBHJf81DeIUSK-lPHTYP4u3IZSPt1c4bAHbGpPsU3vwybQDoli8SI_htdJXzRfW9MA5CQz39SaEDhykm45eWuA.-o78sychXdpq34XjaYnMXoi4Oc5952jg-EVlXSvV5A4&dib_tag=se&keywords=iliad&qid=1793686130&sr=8-19",
-        "theme": "",
-        "observations": ""
+        "theme": "white, soldiers, complex",
+        "observations": "Two soldiers fight aroudn the red letter 'I', possible symbolism for Achilles and Hector"
     },
     {
         "title": "Iliad",
         "translator": "Caroline Alexander",
         "cover_image": "https://m.media-amazon.com/images/I/A1a06Bv9AbL._SY522_.jpg",
         "publication_year": 2017,
+        "translation_publish_year": 2015,
         "publishing_company": "Vintage Classics",
         "isbn_13": 9781784870577,
         "cover_type": "Paperback",
         "source": "https://www.amazon.sg/Iliad-Homer/dp/1784870579/ref=sr_1_23?dib=eyJ2IjoiMSJ9.tbjlcbDe1ccYz7kj7pepABbhwRjZZUs-kosF4aeqgQZ5WbdgFHieqQCxdttrudcjBRupqlYbFInAlWohpWesQmanp9d6gbMJQhfOEZeDIRcxeDrvTm3ybENAQvlJCNDGJ5e-iBTEfuomutb-tkvOfdi28oRbIWMetMKCv-oNG7LpxaPkIGjrNdGTcO4etCTyQxzId9ALFGZ1RV1VAw88MHBHJf81DeIUSK-lPHTYP4u3IZSPt1c4bAHbGpPsU3vwybQDoli8SI_htdJXzRfW9MA5CQz39SaEDhykm45eWuA.-o78sychXdpq34XjaYnMXoi4Oc5952jg-EVlXSvV5A4&dib_tag=se&keywords=iliad&qid=1793686130&sr=8-23",
-        "theme": "",
-        "observations": ""
+        "theme": "grey, lion, simple",
+        "observations": "pencil sketched lion who is roaring"
     },
     {
         "title": "Iliad",
         "translator": "Anthony Verity",
         "cover_image": "https://m.media-amazon.com/images/I/81QElTQ5RRL._SY466_.jpg",
         "publication_year": 2012,
-        "publishing_company": "Oxford University press",
+        "translation_publish_year": 2011,
+        "publishing_company": "Oxford University Press",
         "isbn_13": 9780199645213,
         "cover_type": "Paperback",
         "source": "https://www.amazon.sg/Iliad-Homer/dp/0199645213/ref=sr_1_24?dib=eyJ2IjoiMSJ9.tbjlcbDe1ccYz7kj7pepABbhwRjZZUs-kosF4aeqgQZ5WbdgFHieqQCxdttrudcjBRupqlYbFInAlWohpWesQmanp9d6gbMJQhfOEZeDIRcxeDrvTm3ybENAQvlJCNDGJ5e-iBTEfuomutb-tkvOfdi28oRbIWMetMKCv-oNG7LpxaPkIGjrNdGTcO4etCTyQxzId9ALFGZ1RV1VAw88MHBHJf81DeIUSK-lPHTYP4u3IZSPt1c4bAHbGpPsU3vwybQDoli8SI_htdJXzRfW9MA5CQz39SaEDhykm45eWuA.-o78sychXdpq34XjaYnMXoi4Oc5952jg-EVlXSvV5A4&dib_tag=se&keywords=iliad&qid=1793686130&sr=8-24",
-        "theme": "",
-        "observations": ""
+        "theme": "red, soldiers, complex",
+        "observations": "Image of a piece of black figure pottery depicting a phalanx of soliders"
     },
     {
         "title": "Iliad",
         "translator": "E. V. Rieu",
         "cover_image": "https://m.media-amazon.com/images/I/91sK23D9A4L._SY522_.jpg",
         "publication_year": 2014,
+        "translation_publish_year": 1946,
         "publishing_company": "Penguin Classics",
         "isbn_13": 9780141394657,
         "cover_type": "Hardcover",
         "source": "https://www.amazon.sg/Iliad-Homer/dp/014139465X/ref=sr_1_4?dib=eyJ2IjoiMSJ9.tbjlcbDe1ccYz7kj7pepABbhwRjZZUs-kosF4aeqgQZ5WbdgFHieqQCxdttrudcjBRupqlYbFInAlWohpWesQmanp9d6gbMJQhfOEZeDIRcxeDrvTm3ybENAQvlJCNDGJ5e-iBTEfuomutb-tkvOfdi28oRbIWMetMKCv-oNG7LpxaPkIGjrNdGTcO4etCTyQxzId9ALFGZ1RV1VAw88MHBHJf81DeIUSK-lPHTYP4u3IZSPt1c4bAHbGpPsU3vwybQDoli8SI_htdJXzRfW9MA5CQz39SaEDhykm45eWuA.-o78sychXdpq34XjaYnMXoi4Oc5952jg-EVlXSvV5A4&dib_tag=se&keywords=iliad&qid=1793686130&sr=8-4",
-        "theme": "",
-        "observations": ""
+        "theme": "red, flames, simple",
+        "observations": "This is one of the revival covers with a matching set meant to look good on shelves"
     },
     {
         "title": "Iliad",
         "translator": "Martin Hammond",
         "cover_image": "https://m.media-amazon.com/images/I/81K5OtgQOGL._SY522_.jpg",
         "publication_year": 1987,
+        "translation_publish_year": 1987,
         "publishing_company": "Penguin Classics",
         "isbn_13": 9780140444445,
         "cover_type": "Paperback",
-        "source": "",
-        "theme": "",
-        "observations": ""
+        "source": "https://www.amazon.com/Iliad-Homer/dp/0140444440/ref=sr_1_5?crid=1E7BIKG7MMGAO&dib=eyJ2IjoiMSJ9.cPaDuX10C3Al1MYG1vq1misydfu3jdp7s8WtaWEKQDP07Mk_5Img_RL82y3HTOtp6oxtqXPRNwJK7WPwqeDmg-ELsjNCafX6WLRyLo4-0_xp5VNOJvCpBtjYYSJ4w3SMBTqnfY5Gi9VVD9IDNgWOB4E1VoDSvklNjsaUfFZz3kKU2yyNAisxR3VOuVqlF4LQ2MrCeoIujgFIgOFJO7kiphQ3g5caZpqyTsCP1OUbjf4.eBSSED0HPvbDbwYcefvO6ibfxCrki2BRMw6t_oVBCuM&dib_tag=se&keywords=the+iliad+homer+penguin+classics&qid=1796701318&sprefix=homer+iliad+penguin+class%2Caps%2C122&sr=8-5",
+        "theme": "multi, figures, complex",
+        "observations": "This cover features an image of a man in a chariot, possibly Achilles, riding around"
     },
     {
         "title": "Odyssey",
         "translator": "Emily Wilson",
         "cover_image": "https://m.media-amazon.com/images/I/71rp7o5oTnL._SY522_.jpg",
         "publication_year": 2018,
+        "translation_publish_year": 2017,
         "publishing_company": "WW Norton & Co",
         "isbn_13": 9780393356250,
         "cover_type": "Paperback",
         "source": "https://www.amazon.sg/Odyssey-Homer/dp/0393356256/ref=sr_1_1?crid=255930X4XJZAP&dib=eyJ2IjoiMSJ9.VSvdahgCg6_Yy4KMrXXSyqI9XuFSQBGTtM0Kzj982VkExcfJZ_GaMI8XCaOOFn8zuUqf6HexDof5Qd3sf7F8RaI8lKdt1GWHUbzWk6UD4Vq4BcvNVAGdsEv4B3RkBDxfStp51BLdYUWp_ipS4c3qEZKF_ipD5k6tEcLpd3jPeDhf-jtKe3_9N05m6ATRhUAqNvxF0C6TIE9igFBUle6D3snXZtOxFm4HQFHG4Vj3c1wVEa_2aA7CZvj-BLeg7k8GluTpcr5WlldB7J41Qj_KQWTusnqLM_Wac8yLik6UovE.eeHv2KX3mBohFEm9G-dB85fC0sbVBqOEjU0cM0Tf-TI&dib_tag=se&keywords=odyssey+book&qid=1793687269&sprefix=odyssey+book%2Caps%2C420&sr=8-1",
-        "theme": "",
-        "observations": ""
+        "theme": "blue, figures, complex",
+        "observations": "this image is actually of a Minoan relief and has nothing to do with the Odyssey"
     },
     {
         "title": "Odyssey",
         "translator": "Robert Fagles",
-        "cover_image": "https://www.amazon.sg/Odyssey-Homer/dp/0393356256/ref=sr_1_1?crid=255930X4XJZAP&dib=eyJ2IjoiMSJ9.VSvdahgCg6_Yy4KMrXXSyqI9XuFSQBGTtM0Kzj982VkExcfJZ_GaMI8XCaOOFn8zuUqf6HexDof5Qd3sf7F8RaI8lKdt1GWHUbzWk6UD4Vq4BcvNVAGdsEv4B3RkBDxfStp51BLdYUWp_ipS4c3qEZKF_ipD5k6tEcLpd3jPeDhf-jtKe3_9N05m6ATRhUAqNvxF0C6TIE9igFBUle6D3snXZtOxFm4HQFHG4Vj3c1wVEa_2aA7CZvj-BLeg7k8GluTpcr5WlldB7J41Qj_KQWTusnqLM_Wac8yLik6UovE.eeHv2KX3mBohFEm9G-dB85fC0sbVBqOEjU0cM0Tf-TI&dib_tag=se&keywords=odyssey+book&qid=1793687269&sprefix=odyssey+book%2Caps%2C420&sr=8-1",
+        "cover_image": "https://m.media-amazon.com/images/I/81QAAnCNM7L._SY522_.jpg",
         "publication_year": 1997,
+        "translation_publish_year": 1996,
         "publishing_company": "Penguin Classics",
         "isbn_13": 9780140268867,
         "cover_type": "Paperback",
         "source": "https://www.amazon.sg/Odyssey-Penguin-Classics-Deluxe/dp/0140268863/ref=sr_1_2?crid=255930X4XJZAP&dib=eyJ2IjoiMSJ9.VSvdahgCg6_Yy4KMrXXSyqI9XuFSQBGTtM0Kzj982VkExcfJZ_GaMI8XCaOOFn8zuUqf6HexDof5Qd3sf7F8RaI8lKdt1GWHUbzWk6UD4Vq4BcvNVAGdsEv4B3RkBDxfStp51BLdYUWp_ipS4c3qEZKF_ipD5k6tEcLpd3jPeDhf-jtKe3_9N05m6ATRhUAqNvxF0C6TIE9igFBUle6D3snXZtOxFm4HQFHG4Vj3c1wVEa_2aA7CZvj-BLeg7k8GluTpcr5WlldB7J41Qj_KQWTusnqLM_Wac8yLik6UovE.eeHv2KX3mBohFEm9G-dB85fC0sbVBqOEjU0cM0Tf-TI&dib_tag=se&keywords=odyssey+book&qid=1793687269&sprefix=odyssey+book%2Caps%2C420&sr=8-2",
-        "theme": "",
-        "observations": ""
+        "theme": "beige, face, complex",
+        "observations": "Similar to one of the other Fagles covers, this has a sketched figure against a stark background"
     },
     {
         "title": "Odyssey",
         "translator": "E. V. Rieu",
         "cover_image": "https://m.media-amazon.com/images/I/91tJdfOKReL._SY522_.jpg",
         "publication_year": 2010,
+        "translation_publish_year": 1945,
         "publishing_company": "Penguin UK Classics",
         "isbn_13": 9780141192444,
         "cover_type": "Hardcover",
         "source": "https://www.amazon.sg/Odyssey-Homer/dp/0140449116/ref=sr_1_5?crid=255930X4XJZAP&dib=eyJ2IjoiMSJ9.VSvdahgCg6_Yy4KMrXXSyqI9XuFSQBGTtM0Kzj982VkExcfJZ_GaMI8XCaOOFn8zuUqf6HexDof5Qd3sf7F8RaI8lKdt1GWHUbzWk6UD4Vq4BcvNVAGdsEv4B3RkBDxfStp51BLdYUWp_ipS4c3qEZKF_ipD5k6tEcLpd3jPeDhf-jtKe3_9N05m6ATRhUAqNvxF0C6TIE9igFBUle6D3snXZtOxFm4HQFHG4Vj3c1wVEa_2aA7CZvj-BLeg7k8GluTpcr5WlldB7J41Qj_KQWTusnqLM_Wac8yLik6UovE.eeHv2KX3mBohFEm9G-dB85fC0sbVBqOEjU0cM0Tf-TI&dib_tag=se&keywords=odyssey+book&qid=1793687269&sprefix=odyssey+book%2Caps%2C420&sr=8-5",
-        "theme": "",
-        "observations": ""
+        "theme": "blue, waves, simple",
+        "observations": "this cover has a repeating simple pattern, one of the books that is meant to match 'classics' on a shelf"
     },
     {
         "title": "Odyssey",
         "translator": "E. V. Rieu",
         "cover_image": "https://m.media-amazon.com/images/I/71GRVFSo-hL._SY522_.jpg",
         "publication_year": 2023,
+        "translation_publish_year": 1945,
         "publishing_company": "Penguin Classics",
         "isbn_13": 9780140449112,
         "cover_type": "Paperback",
-        "source": "",
-        "theme": "",
-        "observations": ""
+        "source": "https://www.abebooks.com/servlet/BookDetailsPL?bi=32545375096&ref_=pd_hw_i_1",
+        "theme": "beige, boat, complex",
+        "observations": "an image of an artistic relief depicting rowers and a captain on a boat"
     },
     {
         "title": "Odyssey",
         "translator": "Robert Fitzgerald",
         "cover_image": "https://m.media-amazon.com/images/I/61iBukByAdL._SY522_.jpg",
         "publication_year": 2026,
+        "translation_publish_year": 1961,
         "publishing_company": "Picador USA",
         "isbn_13": 9781250375445,
         "cover_type": "Paperback",
         "source": "https://www.amazon.sg/Odyssey-Fitzgerald-Translation-Deluxe/dp/1250375444/ref=sr_1_11?crid=255930X4XJZAP&dib=eyJ2IjoiMSJ9.VSvdahgCg6_Yy4KMrXXSyqI9XuFSQBGTtM0Kzj982VkExcfJZ_GaMI8XCaOOFn8zuUqf6HexDof5Qd3sf7F8RaI8lKdt1GWHUbzWk6UD4Vq4BcvNVAGdsEv4B3RkBDxfStp51BLdYUWp_ipS4c3qEZKF_ipD5k6tEcLpd3jPeDhf-jtKe3_9N05m6ATRhUAqNvxF0C6TIE9igFBUle6D3snXZtOxFm4HQFHG4Vj3c1wVEa_2aA7CZvj-BLeg7k8GluTpcr5WlldB7J41Qj_KQWTusnqLM_Wac8yLik6UovE.eeHv2KX3mBohFEm9G-dB85fC0sbVBqOEjU0cM0Tf-TI&dib_tag=se&keywords=odyssey+book&qid=1793687269&sprefix=odyssey+book%2Caps%2C420&sr=8-11",
-        "theme": "",
-        "observations": ""
+        "theme": "blue, figure, simple",
+        "observations": "Man, likely Odysseus, standing contrapposto against a green background, the owl, spear, and shield point to it being Odysseus"
     },
     {
         "title": "Odyssey",
         "translator": "Robert Fagles",
         "cover_image": "https://m.media-amazon.com/images/I/81-ghHO6JyL._SY522_.jpg",
         "publication_year": 2006,
+        "translation_publish_year": 1996,
         "publishing_company": "Penguin Classics",
         "isbn_13": 9780143039952,
         "cover_type": "Paperback",
         "source": "https://www.amazon.sg/Odyssey-Homer/dp/0143039954/ref=sr_1_13?crid=255930X4XJZAP&dib=eyJ2IjoiMSJ9.VSvdahgCg6_Yy4KMrXXSyqI9XuFSQBGTtM0Kzj982VkExcfJZ_GaMI8XCaOOFn8zuUqf6HexDof5Qd3sf7F8RaI8lKdt1GWHUbzWk6UD4Vq4BcvNVAGdsEv4B3RkBDxfStp51BLdYUWp_ipS4c3qEZKF_ipD5k6tEcLpd3jPeDhf-jtKe3_9N05m6ATRhUAqNvxF0C6TIE9igFBUle6D3snXZtOxFm4HQFHG4Vj3c1wVEa_2aA7CZvj-BLeg7k8GluTpcr5WlldB7J41Qj_KQWTusnqLM_Wac8yLik6UovE.eeHv2KX3mBohFEm9G-dB85fC0sbVBqOEjU0cM0Tf-TI&dib_tag=se&keywords=odyssey+book&qid=1793687269&sprefix=odyssey+book%2Caps%2C420&sr=8-13",
-        "theme": "",
-        "observations": ""
+        "theme": "yellow, figures, complex",
+        "observations": "This is yet another vase painting; however, it is of Heracles wrestling Nereus which is unrelated to the Odyssey"
     },
     {
         "title": "Odyssey",
         "translator": "Samuel Butler",
         "cover_image": "https://m.media-amazon.com/images/I/617xdL4cjWL._SY466_.jpg",
         "publication_year": 2026,
+        "translation_publish_year": 1900,
         "publishing_company": "Thomas Nelson Inc",
         "isbn_13": 9781400356683,
         "cover_type": "Hardcover",
         "source": "https://www.amazon.sg/Odyssey-Deluxe-Painted-Homer/dp/1400356687/ref=sr_1_14?crid=255930X4XJZAP&dib=eyJ2IjoiMSJ9.VSvdahgCg6_Yy4KMrXXSyqI9XuFSQBGTtM0Kzj982VkExcfJZ_GaMI8XCaOOFn8zuUqf6HexDof5Qd3sf7F8RaI8lKdt1GWHUbzWk6UD4Vq4BcvNVAGdsEv4B3RkBDxfStp51BLdYUWp_ipS4c3qEZKF_ipD5k6tEcLpd3jPeDhf-jtKe3_9N05m6ATRhUAqNvxF0C6TIE9igFBUle6D3snXZtOxFm4HQFHG4Vj3c1wVEa_2aA7CZvj-BLeg7k8GluTpcr5WlldB7J41Qj_KQWTusnqLM_Wac8yLik6UovE.eeHv2KX3mBohFEm9G-dB85fC0sbVBqOEjU0cM0Tf-TI&dib_tag=se&keywords=odyssey+book&qid=1793687269&sprefix=odyssey+book%2Caps%2C420&sr=8-14",
-        "theme": "",
-        "observations": ""
+        "theme": "multi, boat, complex",
+        "observations": "This looks like a acrylic painting of the Odyssey meant to invoke both the land and the sea"
     },
     {
         "title": "Odyssey",
         "translator": "Alexander Pope",
         "cover_image": "https://m.media-amazon.com/images/I/91U0S2T6EyL._SY522_.jpg",
         "publication_year": 2025,
+        "translation_publish_year": 1725,
         "publishing_company": "Chiltern Publishing",
         "isbn_13": 9781914602726,
         "cover_type": "Hardcover",
         "source": "https://www.amazon.sg/Odyssey-Homer/dp/1914602722/ref=sr_1_17?crid=255930X4XJZAP&dib=eyJ2IjoiMSJ9.VSvdahgCg6_Yy4KMrXXSyqI9XuFSQBGTtM0Kzj982VkExcfJZ_GaMI8XCaOOFn8zuUqf6HexDof5Qd3sf7F8RaI8lKdt1GWHUbzWk6UD4Vq4BcvNVAGdsEv4B3RkBDxfStp51BLdYUWp_ipS4c3qEZKF_ipD5k6tEcLpd3jPeDhf-jtKe3_9N05m6ATRhUAqNvxF0C6TIE9igFBUle6D3snXZtOxFm4HQFHG4Vj3c1wVEa_2aA7CZvj-BLeg7k8GluTpcr5WlldB7J41Qj_KQWTusnqLM_Wac8yLik6UovE.eeHv2KX3mBohFEm9G-dB85fC0sbVBqOEjU0cM0Tf-TI&dib_tag=se&keywords=odyssey+book&qid=1793687269&sprefix=odyssey+book%2Caps%2C420&sr=8-17",
-        "theme": "",
-        "observations": ""
+        "theme": "blue, waves, simple",
+        "observations": "simple repeatign blue wave pattern with intermittent shades of green"
     },
     {
         "title": "Odyssey",
         "translator": "Richmond Lattimore",
         "cover_image": "https://m.media-amazon.com/images/I/81NgHUJUQjL._SY522_.jpg",
         "publication_year": 2007,
+        "translation_publish_year": 1725,
         "publishing_company": "Harper Perennial Modern Classics",
         "isbn_13": 9780061244186,
         "cover_type": "Paperback",
         "source": "https://www.amazon.sg/Odyssey-Homer-Richmond-Lattimore/dp/006124418X/ref=sr_1_18?crid=255930X4XJZAP&dib=eyJ2IjoiMSJ9.VSvdahgCg6_Yy4KMrXXSyqI9XuFSQBGTtM0Kzj982VkExcfJZ_GaMI8XCaOOFn8zuUqf6HexDof5Qd3sf7F8RaI8lKdt1GWHUbzWk6UD4Vq4BcvNVAGdsEv4B3RkBDxfStp51BLdYUWp_ipS4c3qEZKF_ipD5k6tEcLpd3jPeDhf-jtKe3_9N05m6ATRhUAqNvxF0C6TIE9igFBUle6D3snXZtOxFm4HQFHG4Vj3c1wVEa_2aA7CZvj-BLeg7k8GluTpcr5WlldB7J41Qj_KQWTusnqLM_Wac8yLik6UovE.eeHv2KX3mBohFEm9G-dB85fC0sbVBqOEjU0cM0Tf-TI&dib_tag=se&keywords=odyssey+book&qid=1793687269&sprefix=odyssey+book%2Caps%2C420&sr=8-18",
-        "theme": "",
-        "observations": ""
+        "theme": "blue, waves, simple",
+        "observations": "Blue wave motif over an orange title script"
     },
     {
         "title": "Odyssey",
         "translator": "Daniel Mendelsohn",
         "cover_image": "https://m.media-amazon.com/images/I/81R4opASwAL._SY522_.jpg",
         "publication_year": 2025,
+        "translation_publish_year": 2017,
         "publishing_company": "University of Chicago Press",
         "isbn_13": 9780226604428,
         "cover_type": "Hardcover",
         "source": "https://www.amazon.sg/Odyssey-Homer/dp/022660442X/ref=sr_1_19?crid=255930X4XJZAP&dib=eyJ2IjoiMSJ9.VSvdahgCg6_Yy4KMrXXSyqI9XuFSQBGTtM0Kzj982VkExcfJZ_GaMI8XCaOOFn8zuUqf6HexDof5Qd3sf7F8RaI8lKdt1GWHUbzWk6UD4Vq4BcvNVAGdsEv4B3RkBDxfStp51BLdYUWp_ipS4c3qEZKF_ipD5k6tEcLpd3jPeDhf-jtKe3_9N05m6ATRhUAqNvxF0C6TIE9igFBUle6D3snXZtOxFm4HQFHG4Vj3c1wVEa_2aA7CZvj-BLeg7k8GluTpcr5WlldB7J41Qj_KQWTusnqLM_Wac8yLik6UovE.eeHv2KX3mBohFEm9G-dB85fC0sbVBqOEjU0cM0Tf-TI&dib_tag=se&keywords=odyssey+book&qid=1793687269&sprefix=odyssey+book%2Caps%2C420&sr=8-19",
-        "theme": "",
-        "observations": ""
+        "theme": "blue, boat, simple",
+        "observations": "One solitary boat in the middle of the ocean"
     },
     {
         "title": "Iliad",
         "translator": "Robert Fitzgerald",
         "cover_image": "https://m.media-amazon.com/images/I/51dEwQigNNL._SY522_.jpg",
         "publication_year": 2007,
+        "translation_publish_year": 1961,
         "publishing_company": "Vintage Classics",
         "isbn_13": 9780099511687,
-        "cover_type": "Unknown",
+        "cover_type": "paperback",
         "source": "https://www.amazon.sg/Odyssey-Translated-Robert-Fitzgerald/dp/0099511681/ref=sr_1_23?crid=255930X4XJZAP&dib=eyJ2IjoiMSJ9.VSvdahgCg6_Yy4KMrXXSyqI9XuFSQBGTtM0Kzj982VkExcfJZ_GaMI8XCaOOFn8zuUqf6HexDof5Qd3sf7F8RaI8lKdt1GWHUbzWk6UD4Vq4BcvNVAGdsEv4B3RkBDxfStp51BLdYUWp_ipS4c3qEZKF_ipD5k6tEcLpd3jPeDhf-jtKe3_9N05m6ATRhUAqNvxF0C6TIE9igFBUle6D3snXZtOxFm4HQFHG4Vj3c1wVEa_2aA7CZvj-BLeg7k8GluTpcr5WlldB7J41Qj_KQWTusnqLM_Wac8yLik6UovE.eeHv2KX3mBohFEm9G-dB85fC0sbVBqOEjU0cM0Tf-TI&dib_tag=se&keywords=odyssey+book&qid=1793687269&sprefix=odyssey+book%2Caps%2C420&sr=8-23",
-        "theme": "",
-        "observations": ""
+        "theme": "yeallow, bow, simple",
+        "observations": "One lone bow, likely to represent the trial that Penelope sets forth"
     },
     {
         "title": "Odyssey",
         "translator": "Walter Shewring",
         "cover_image": "https://m.media-amazon.com/images/I/61y4iEwsfgL._SY522_.jpg",
         "publication_year": 2008,
+        "translation_publish_year": 1980,
         "publishing_company": "Oxford University Press",
         "isbn_13": 9780199536788,
         "cover_type": "Paperback",
         "source": "https://www.amazon.sg/Odyssey-Homer/dp/0199536783/ref=sr_1_25?crid=255930X4XJZAP&dib=eyJ2IjoiMSJ9.VSvdahgCg6_Yy4KMrXXSyqI9XuFSQBGTtM0Kzj982VkExcfJZ_GaMI8XCaOOFn8zuUqf6HexDof5Qd3sf7F8RaI8lKdt1GWHUbzWk6UD4Vq4BcvNVAGdsEv4B3RkBDxfStp51BLdYUWp_ipS4c3qEZKF_ipD5k6tEcLpd3jPeDhf-jtKe3_9N05m6ATRhUAqNvxF0C6TIE9igFBUle6D3snXZtOxFm4HQFHG4Vj3c1wVEa_2aA7CZvj-BLeg7k8GluTpcr5WlldB7J41Qj_KQWTusnqLM_Wac8yLik6UovE.eeHv2KX3mBohFEm9G-dB85fC0sbVBqOEjU0cM0Tf-TI&dib_tag=se&keywords=odyssey+book&qid=1793687269&sprefix=odyssey+book%2Caps%2C420&sr=8-25",
-        "theme": "",
-        "observations": ""
+        "theme": "multi, figures, complex",
+        "observations": "Art from teh scene when Odysseus pokes out Polyphemus' eye"
     },
     {
         "title": "Odyssey",
         "translator": "W. H. D. Rouse",
         "cover_image": "https://m.media-amazon.com/images/I/61yK5aJBkRL._SY522_.jpg",
         "publication_year": 2015,
+        "translation_publish_year": 1937,
         "publishing_company": "Turtleback books",
         "isbn_13": 9781680656565,
         "cover_type": "Paperback",
         "source": "https://www.amazon.sg/Odyssey-Homer/dp/1680656562/ref=sr_1_26?crid=255930X4XJZAP&dib=eyJ2IjoiMSJ9.VSvdahgCg6_Yy4KMrXXSyqI9XuFSQBGTtM0Kzj982VkExcfJZ_GaMI8XCaOOFn8zuUqf6HexDof5Qd3sf7F8RaI8lKdt1GWHUbzWk6UD4Vq4BcvNVAGdsEv4B3RkBDxfStp51BLdYUWp_ipS4c3qEZKF_ipD5k6tEcLpd3jPeDhf-jtKe3_9N05m6ATRhUAqNvxF0C6TIE9igFBUle6D3snXZtOxFm4HQFHG4Vj3c1wVEa_2aA7CZvj-BLeg7k8GluTpcr5WlldB7J41Qj_KQWTusnqLM_Wac8yLik6UovE.eeHv2KX3mBohFEm9G-dB85fC0sbVBqOEjU0cM0Tf-TI&dib_tag=se&keywords=odyssey+book&qid=1793687269&sprefix=odyssey+book%2Caps%2C420&sr=8-26",
-        "theme": "",
-        "observations": "creepy guy"
+        "theme": "blue, face, complex",
+        "observations": "Face in the foreground with boats in the background"
     },
     {
         "title": "Odyssey",
         "translator": "A. T. Murray",
         "cover_image": "https://m.media-amazon.com/images/I/41w5hbt6lQL._SY466_.jpg",
         "publication_year": 2026,
+        "translation_publish_year": 1919,
         "publishing_company": "Ithaca Classics",
         "isbn_13": 9798994744840,
         "cover_type": "Paperback",
         "source": "https://www.amazon.sg/Odyssey-Greek-Original-Facing-Translation/dp/B0GQ45H7FF/ref=sr_1_27?crid=255930X4XJZAP&dib=eyJ2IjoiMSJ9.VSvdahgCg6_Yy4KMrXXSyqI9XuFSQBGTtM0Kzj982VkExcfJZ_GaMI8XCaOOFn8zuUqf6HexDof5Qd3sf7F8RaI8lKdt1GWHUbzWk6UD4Vq4BcvNVAGdsEv4B3RkBDxfStp51BLdYUWp_ipS4c3qEZKF_ipD5k6tEcLpd3jPeDhf-jtKe3_9N05m6ATRhUAqNvxF0C6TIE9igFBUle6D3snXZtOxFm4HQFHG4Vj3c1wVEa_2aA7CZvj-BLeg7k8GluTpcr5WlldB7J41Qj_KQWTusnqLM_Wac8yLik6UovE.eeHv2KX3mBohFEm9G-dB85fC0sbVBqOEjU0cM0Tf-TI&dib_tag=se&keywords=odyssey+book&qid=1793687269&sprefix=odyssey+book%2Caps%2C420&sr=8-27#detailBullets_feature_div",
-        "theme": "",
-        "observations": ""
+        "theme": "red, title, simple",
+        "observations": "Simple title cover with only the title and the top of a Corinthian column"
     },
     {
         "title": "Iliad",
         "translator": "A. T. Murray",
         "cover_image": "https://m.media-amazon.com/images/I/41ZoVGh4HlL._SY466_.jpg",
         "publication_year": 2026,
+        "translation_publish_year": 1924,
         "publishing_company": "Ithaca Classics",
         "isbn_13": 9798994744833,
         "cover_type": "Paperback",
         "source": "https://www.amazon.sg/Iliad-Original-Translation-Classical-Ancient/dp/B0GPN7K4J4/ref=pd_vtp_d_sccl_1_1/355-5208842-8284110?pd_rd_w=tddMW&content-id=amzn1.sym.03a121d9-2433-45b2-a138-59c5494fc038&pf_rd_p=03a121d9-2433-45b2-a138-59c5494fc038&pf_rd_r=YFBKSVXVFS71RFBVHVYP&pd_rd_wg=L54de&pd_rd_r=58776be5-cef1-42f9-b5d7-afc063959be8&pd_rd_i=B0GPN7K4J4&psc=1",
-        "theme": "",
-        "observations": ""
+        "theme": "red, title, simple",
+        "observations": "Simple title cover with only the title and the top of a Corinthian column"
     },
     {
         "title": "Odyssey",
         "translator": "Anthony Verity",
         "cover_image": "https://m.media-amazon.com/images/I/61S8o5L-XIL._SY466_.jpg",
         "publication_year": 2018,
+        "translation_publish_year": 1917,
         "publishing_company": "Oxford University Press",
         "isbn_13": 9780198736479,
         "cover_type": "Paperback",
         "source": "https://www.amazon.sg/Odyssey-Homer/dp/0198736479/ref=sr_1_44?crid=255930X4XJZAP&dib=eyJ2IjoiMSJ9.VSvdahgCg6_Yy4KMrXXSyqI9XuFSQBGTtM0Kzj982VkExcfJZ_GaMI8XCaOOFn8zuUqf6HexDof5Qd3sf7F8RaI8lKdt1GWHUbzWk6UD4Vq4BcvNVAGdsEv4B3RkBDxfStp51BLdYUWp_ipS4c3qEZKF_ipD5k6tEcLpd3jPeDhf-jtKe3_9N05m6ATRhUAqNvxF0C6TIE9igFBUle6D3snXZtOxFm4HQFHG4Vj3c1wVEa_2aA7CZvj-BLeg7k8GluTpcr5WlldB7J41Qj_KQWTusnqLM_Wac8yLik6UovE.eeHv2KX3mBohFEm9G-dB85fC0sbVBqOEjU0cM0Tf-TI&dib_tag=se&keywords=odyssey+book&qid=1793687269&sprefix=odyssey+book%2Caps%2C420&sr=8-44",
-        "theme": "",
-        "observations": ""
+        "theme": "blue, figure, complex",
+        "observations": "Some character pouring out a bowl with water"
     },
     {
         "title": "Odyssey",
         "translator": "Samuel Butler",
         "cover_image": "https://m.media-amazon.com/images/I/816a4U+cXqL._SY522_.jpg",
         "publication_year": 2026,
+        "translation_publish_year": 1900,
         "publishing_company": "Cantebury Classics",
         "isbn_13": 9781667212166,
         "cover_type": "Flexibound",
         "source": "https://www.amazon.sg/Odyssey-Homer/dp/1667212168/ref=sr_1_67?crid=255930X4XJZAP&dib=eyJ2IjoiMSJ9._ERFTYrZ-4RYkEhlVayx_HrEe7cLvfxBRyexXpLLp36pvlTSIbEt0CIKN42vV1uGR9sKzkDKgCnSgSKa_LggXmPlY70lrmlHg9JoZpexgOs5s1ROejniORvrO1vMIdKYd8rNLk-oBS4pi591wLo020z47EhHpdqYe6_0h-MnBcutle7iJBMUDlI-ZPcpDHliCHsgLHdEiNQN_YTp4d3zE-n72Q6CAknS6PZSsNxlkNVndSNtxJgUZ_rTxli9IjkkPUi4T5Vi59LrCOcCTVW-Pd1rjIgQ9KK0abDmEANzLws.VkmpOqd8MTJQ0CpwmY4PvoTyfa6mucUZGOK51sNuYSo&dib_tag=se&keywords=odyssey+book&qid=1793687361&sprefix=odyssey+book%2Caps%2C420&sr=8-67&xpid=_wEXBsHjbYaLD",
-        "theme": "",
-        "observations": ""
+        "theme": "blue, title, simple",
+        "observations": "This title cover has excerpts from the Odyssey"
     },
     {
         "title": "Odyssey",
         "translator": "Peter Green",
         "cover_image": "https://m.media-amazon.com/images/I/81HlkYrAp8L._SY522_.jpg",
         "publication_year": 2019,
+        "translation_publish_year": 2018,
         "publishing_company": "University of California Press",
         "isbn_13": 9780520303362,
         "cover_type": "Paperback",
         "source": "https://www.amazon.sg/Odyssey-New-Translation-Peter-Green/dp/0520303369/ref=sr_1_74?crid=255930X4XJZAP&dib=eyJ2IjoiMSJ9._ERFTYrZ-4RYkEhlVayx_HrEe7cLvfxBRyexXpLLp36pvlTSIbEt0CIKN42vV1uGR9sKzkDKgCnSgSKa_LggXmPlY70lrmlHg9JoZpexgOs5s1ROejniORvrO1vMIdKYd8rNLk-oBS4pi591wLo020z47EhHpdqYe6_0h-MnBcutle7iJBMUDlI-ZPcpDHliCHsgLHdEiNQN_YTp4d3zE-n72Q6CAknS6PZSsNxlkNVndSNtxJgUZ_rTxli9IjkkPUi4T5Vi59LrCOcCTVW-Pd1rjIgQ9KK0abDmEANzLws.VkmpOqd8MTJQ0CpwmY4PvoTyfa6mucUZGOK51sNuYSo&dib_tag=se&keywords=odyssey+book&qid=1793687361&sprefix=odyssey+book%2Caps%2C420&sr=8-74&xpid=_wEXBsHjbYaLD",
-        "theme": "",
-        "observations": ""
+        "theme": "grey, boats, simple",
+        "observations": "repeating boat motif across the cover"
     },
     {
         "title": "Odyssey",
         "translator": "Robert Fagles",
         "cover_image": "https://images.isbndb.com/covers/26195773482238.jpg",
         "publication_year": 2020,
+        "translation_publish_year": 1996,
         "publishing_company": "Penguin Classics",
         "isbn_13": 9780143139379,
-        "cover_type": "example",
+        "cover_type": "Hardcover",
         "source": "https://isbndb.com/book/9780143139379",
-        "theme": "",
-        "observations": ""
+        "theme": "multi, figures, complex",
+        "observations": "Lots of motifs throughout the story including boats and the sirens"
     },
     {
         "title": "Odyssey",
         "translator": "Robert Henry Dawson",
         "cover_image": "https://images.isbndb.com/covers/18666473488699.jpg",
         "publication_year": 2025,
+        "translation_publish_year": 2025,
         "publishing_company": "Independently Publised",
         "isbn_13": 9798288615368,
         "cover_type": "Paperback",
         "source": "https://isbnsearch.org/isbn/9798288615368",
-        "theme": "",
-        "observations": ""
+        "theme": "black, boat, simple",
+        "observations": "Black background with a golden motif with boat"
     },
     {
         "title": "Odyssey",
         "translator": "Michael Solot",
         "cover_image": "https://images.isbndb.com/covers/17586883482806.jpg",
         "publication_year": 2025,
+        "translation_publish_year": 2025,
         "publishing_company": "Society of Classical Poets",
         "isbn_13": 9781737551362,
         "cover_type": "Paperback",
         "source": "https://isbnsearch.org/isbn/9781737551362",
-        "theme": "",
-        "observations": ""
+        "theme": "black, arrow, complex",
+        "observations": "this cover depicts the trial of Penelope to shoot an arrow through ten axes"
     },
     {
         "title": "Odyssey",
         "translator": "Robin Lister",
         "cover_image": "https://images.isbndb.com/covers/6886833482456.jpg",
         "publication_year": 2022,
+        "translation_publish_year": 2022,
         "publishing_company": "Kingfisher",
         "isbn_13": 9780753478707,
         "cover_type": "Paperback",
         "source": "https://isbnsearch.org/isbn/9780753478707",
-        "theme": "",
-        "observations": ""
+        "theme": "blue, figures, complex",
+        "observations": "There are many motifs including a dueling Athena and Poseidon, as well as a boat"
     },
     {
         "title": "Odyssey",
         "translator": "Stephen Mitchell",
         "cover_image": "https://images.isbndb.com/covers/23565713482704.jpg",
         "publication_year": 2014,
+        "translation_publish_year": 2013,
         "publishing_company": "Simon and Schuster",
         "isbn_13": 9781451674187,
         "cover_type": "Paperback",
         "source": "https://isbnsearch.org/isbn/9781451674187",
-        "theme": "",
-        "observations": ""
+        "theme": "blue, boat, simple",
+        "observations": "Large boat in the foreground of the cover"
     },
     {
         "title": "Odyssey",
         "translator": "Daniel Mendelsohn",
         "cover_image": "https://beautifulbooks.info/wp-content/uploads/2026/07/homer-odyssey-mendelsohn-penguin-classics-HB-666x1024.jpg",
         "publication_year": 2026,
+        "translation_publish_year": 2025,
         "publishing_company": "Penguin",
         "isbn_13": 9780241733585,
         "cover_type": "Clothbound",
         "source": "https://beautifulbooks.info/homer-odyssey/",
-        "theme": "",
-        "observations": ""
+        "theme": "white, sun, simple",
+        "observations": "With a simple design with a figure in the foreground"
     },
     {
         "title": "Odyssey",
         "translator": "Robert Fitzgerald",
         "cover_image": "https://beautifulbooks.info/wp-content/uploads/2026/07/homer-odyssey-everymans-library-HB-637x1024.jpg",
         "publication_year": 1992,
+        "translation_publish_year": 1961,
         "publishing_company": "Everyman's Library",
         "isbn_13": 9780679410478,
         "cover_type": "Hardcover",
         "source": "https://beautifulbooks.info/homer-odyssey/",
-        "theme": "",
-        "observations": ""
+        "theme": "multi, figures, complex",
+        "observations": "artwork with ship in the background"
     },
     {
         "title": "Odyssey",
         "translator": "T. E. Lawrence",
         "cover_image": "https://beautifulbooks.info/wp-content/uploads/2026/07/homer-odyssey-macmillan-collectors-library-632x1024.jpg",
         "publication_year": 2016,
+        "translation_publish_year": 1932,
         "publishing_company": "Macmillan Collector's Library",
         "isbn_13": 9781909621459,
         "cover_type": "Hardcover",
         "source": "https://beautifulbooks.info/homer-odyssey/",
-        "theme": "",
-        "observations": ""
+        "theme": "multi, boat, simple",
+        "observations": "ancient appearing artwork with a boat"
     },
     {
         "title": "Odyssey",
         "translator": "Samuel Butler",
         "cover_image": "https://beautifulbooks.info/wp-content/uploads/2026/04/union-square-deluxe-illustrated-odyssey-homer-2026-612x1024.jpg",
         "publication_year": 2026,
+        "translation_publish_year": 2000,
         "publishing_company": "Union Square & Co.",
         "isbn_13": 9781454968047,
         "cover_type": "Hardcover",
         "source": "https://beautifulbooks.info/homer-odyssey/",
-        "theme": "",
-        "observations": ""
+        "theme": "blue, boat, simple",
+        "observations": "There is a boat on the cover and the pages ar ealready painted"
     },
     {
         "title": "Odyssey",
         "translator": "T. E. Shaw",
         "cover_image": "https://beautifulbooks.info/wp-content/uploads/2026/07/homer-odyssey-locked-library-2026-661x1024.jpg",
         "publication_year": 2026,
+        "translation_publish_year": 1932,
         "publishing_company": "Harper Collins/The Locked Library",
         "isbn_13": 9780008837723,
         "cover_type": "Hardcover",
         "source": "https://beautifulbooks.info/homer-odyssey/",
-        "theme": "",
-        "observations": ""
+        "theme": "multi, boat, complex",
+        "observations": "with teh boat as the main object there are other motifs from the Odyssey on the cover"
     },
     {
         "title": "Odyssey",
         "translator": "Alexander Pope",
         "cover_image": "https://beautifulbooks.info/wp-content/uploads/2025/05/arcturus-epic-odyssey-homer-2025.jpg",
         "publication_year": 2026,
+        "translation_publish_year": 1725,
         "publishing_company": "Sirius/Acturus",
         "isbn_13": 9781398862487,
         "cover_type": "Hardcover",
         "source": "https://beautifulbooks.info/homer-odyssey/",
-        "theme": "",
-        "observations": ""
+        "theme": "blue, figures, complex",
+        "observations": "There is a man and a woman on the cover, the man likely being Odusseus with the woman either being Penelope or his mother"
     },
     {
         "title": "Odyssey",
         "translator": "William Cullen Bryant",
         "cover_image": "https://beautifulbooks.info/wp-content/uploads/2020/09/calla-homer-odyssey-300.jpg",
         "publication_year": 2015,
+        "translation_publish_year": 1871,
         "publishing_company": "Calla Editions/Dover",
         "isbn_13": 9781606600771,
         "cover_type": "Hardcover",
         "source": "https://beautifulbooks.info/homer-odyssey/",
-        "theme": "",
-        "observations": ""
+        "theme": "blue, storm, complex",
+        "observations": "the boat of Odysseus being tossed around in the sea by Zeus or Poseidon's wrath"
     }
 ]
