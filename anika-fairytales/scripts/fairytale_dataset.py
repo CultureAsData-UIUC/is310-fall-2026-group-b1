@@ -1,14 +1,18 @@
 
-import pandas as pd
+from pathlib import Path
 import os
+import pandas as pd
 
 # ==========================================
 # FAIRY TALE RETELLING DATASET
 # ==========================================
 
-DATA_FILE = "fairytale_dataset.csv"
-COUNTS_FILE = "fairytale_retelling_counts.csv"
-VISIBILITY_FILE = "fairytale_visibility_comparison.csv"
+PROJECT_FOLDER = Path(__file__).resolve().parent.parent
+DATA_FOLDER = PROJECT_FOLDER / "data"
+
+DATA_FILE = DATA_FOLDER / "fairytale_dataset.csv"
+COUNTS_FILE = DATA_FOLDER / "fairytale_retelling_counts.csv"
+VISIBILITY_FILE = DATA_FOLDER / "fairytale_visibility_comparison.csv"
 
 COLUMNS = [
     "adaptation_id",

@@ -3,8 +3,11 @@ from pathlib import Path
 from datetime import datetime
 
 # Load the existing dataset
-DATA_FILE = Path("fairytale_dataset.csv")
+PROJECT_FOLDER = Path(__file__).resolve().parent.parent
+DATA_FOLDER = PROJECT_FOLDER / "data"
+ARCHIVE_FOLDER = PROJECT_FOLDER / "archive" / "dataset_backups"
 
+DATA_FILE = DATA_FOLDER / "fairytale_dataset.csv"
 if not DATA_FILE.exists():
     raise FileNotFoundError("fairytale_dataset.csv was not found.")
 
@@ -75,7 +78,10 @@ for title in updates:
         )
 
 # Make a backup before changing the dataset
-backup_file = Path(
+# Make a backup before changing the dataset
+ARCHIVE_FOLDER.mkdir(parents=True, exist_ok=True)
+
+backup_file = ARCHIVE_FOLDER / (
     "fairytale_dataset_backup_"
     + datetime.now().strftime("%Y%m%d_%H%M%S")
     + ".csv"

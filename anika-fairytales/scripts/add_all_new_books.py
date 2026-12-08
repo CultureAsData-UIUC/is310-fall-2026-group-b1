@@ -5,7 +5,11 @@ import re
 from pathlib import Path
 from datetime import datetime
 
-CSV_FILE = Path("fairytale_dataset.csv")
+PROJECT_FOLDER = Path(__file__).resolve().parent.parent
+DATA_FOLDER = PROJECT_FOLDER / "data"
+ARCHIVE_FOLDER = PROJECT_FOLDER / "archive" / "dataset_backups"
+
+CSV_FILE = DATA_FOLDER / "fairytale_dataset.csv"
 
 # The five selected tales and their Fairytalez popularity ranks
 RANKS = {
@@ -81,7 +85,7 @@ def normalize(value):
 
 def main():
     if not CSV_FILE.exists():
-        print("ERROR: fairytale_dataset.csv was not found.")
+        print(f"ERROR: Dataset not found at {CSV_FILE}")
         return
 
     data = pd.read_csv(CSV_FILE)
@@ -141,7 +145,9 @@ def main():
 
     # Back up the original CSV before saving changes.
     timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
-    backup = Path(f"fairytale_dataset_backup_{timestamp}.csv")
+    ARCHIVE_FOLDER.mkdir(parents=True, exist_ok=True)
+
+    backup = ARCHIVE_FOLDER / f"fairytale_dataset_backup_{timestamp}.csv"
     shutil.copy2(CSV_FILE, backup)
 
     updated = pd.concat(

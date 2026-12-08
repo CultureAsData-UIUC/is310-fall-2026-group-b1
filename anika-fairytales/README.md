@@ -84,7 +84,7 @@ I used the Create Data from Scratch approach to construct a small, bespoke datas
 
 
 
-The dataset is stored in `fairytale\_dataset.csv`.
+The dataset is stored in `data/fairytale_dataset.csv`.
 
 
 
@@ -272,35 +272,41 @@ Ultimately, I want to compare the original manually annotated dataset with a lar
 
 
 
-| File | Description |
+## Project Structure
 
+The project files are organized into folders based on their purpose.
+
+| Folder or File | Description |
 |---|---|
+| `data/` | Main dataset and CSV data files |
+| `scripts/` | Python scripts for creating, updating, and analyzing the dataset |
+| `analysis/output/` | Generated charts and analysis tables |
+| `archive/dataset_backups/` | Previous versions of the dataset saved as backups |
+| `documentation/` | AI chat log and instructor feedback |
+| `README.md` | Project overview and documentation |
 
-| `fairytale\_dataset.csv` | Original 62-book dataset |
+### Main Files
 
-| `fairytale\_dataset.py` | Main dataset program |
-
-| `fairytale\_analysis.py` | Analysis and visualization program |
-
-| `fairytale\_retelling\_counts.csv` | Retelling-type count results |
-
-| `analysis\_output/` | Generated charts and analysis tables |
-
-| `README.md` | Project documentation |
-
-| `ai-chat-log.md` | Documentation of AI assistance |
-
+| File | Description |
+|---|---|
+| `data/fairytale_dataset.csv` | Main 62-book dataset |
+| `data/fairytale_retelling_counts.csv` | Retelling-type count results |
+| `scripts/fairytale_dataset.py` | Main dataset program |
+| `scripts/fairytale_analysis.py` | Analysis and visualization program |
+| `scripts/add_all_new_books.py` | Adds new book records |
+| `documentation/ai-chat-log.md` | Documentation of AI assistance |
+| `documentation/instructor_feedback_milestone2.md` | Instructor feedback |
 
 
 \## Running the Analysis
 
 
 
-Install the required Python libraries:
+## Running the Analysis
 
+The project uses Python, pandas, and matplotlib.
 
+Install the required libraries:
 
 ```powershell
-
 py -m pip install pandas matplotlib
-

@@ -4,7 +4,11 @@ import shutil
 from pathlib import Path
 from datetime import datetime
 
-CSV_FILE = Path("fairytale_dataset.csv")
+PROJECT_FOLDER = Path(__file__).resolve().parent.parent
+DATA_FOLDER = PROJECT_FOLDER / "data"
+ARCHIVE_FOLDER = PROJECT_FOLDER / "archive" / "dataset_backups"
+
+CSV_FILE = DATA_FOLDER / "fairytale_dataset.csv"
 
 # Each entry fills the research fields for an existing book.
 # Format:
@@ -453,7 +457,9 @@ def main():
 
     # Back up the dataset before making changes.
     timestamp = datetime.now().strftime("%Y%m%d_%H%M%S")
-    backup = Path(f"fairytale_dataset_before_fill_{timestamp}.csv")
+    ARCHIVE_FOLDER.mkdir(parents=True, exist_ok=True)
+
+    backup = ARCHIVE_FOLDER / f"fairytale_dataset_before_fill_{timestamp}.csv"
     shutil.copy2(CSV_FILE, backup)
 
     updated_count = 0

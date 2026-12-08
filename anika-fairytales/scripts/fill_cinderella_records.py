@@ -3,8 +3,11 @@ import pandas as pd
 from pathlib import Path
 from datetime import datetime
 
-DATA_FILE = Path("fairytale_dataset.csv")
+PROJECT_FOLDER = Path(__file__).resolve().parent.parent
+DATA_FOLDER = PROJECT_FOLDER / "data"
+ARCHIVE_FOLDER = PROJECT_FOLDER / "archive" / "dataset_backups"
 
+DATA_FILE = DATA_FOLDER / "fairytale_dataset.csv"
 if not DATA_FILE.exists():
     raise FileNotFoundError("fairytale_dataset.csv was not found.")
 
@@ -128,7 +131,10 @@ for title, information in updates.items():
             raise ValueError(f"Missing CSV column: {field}")
 
 # Create a backup before updating
-backup_file = Path(
+# Create a backup before updating
+ARCHIVE_FOLDER.mkdir(parents=True, exist_ok=True)
+
+backup_file = ARCHIVE_FOLDER / (
     "fairytale_dataset_backup_"
     + datetime.now().strftime("%Y%m%d_%H%M%S")
     + ".csv"

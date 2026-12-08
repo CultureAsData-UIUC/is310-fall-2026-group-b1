@@ -11,8 +11,7 @@ Requirements:
 
 The script reads the 62-book dataset, fills the known Fairytalez ranking
 for each tale in the analysis copy, prints summary tables, and saves
-CSV tables and PNG charts in an "analysis_output" folder.
-
+CSV tables and PNG charts in the "analysis/output" folder.
 It does not overwrite the original dataset.
 """
 
@@ -23,9 +22,10 @@ import matplotlib.pyplot as plt
 
 
 # Locate the CSV beside this Python file.
-PROJECT_FOLDER = Path(__file__).resolve().parent
-INPUT_FILE = PROJECT_FOLDER / "fairytale_dataset.csv"
-OUTPUT_FOLDER = PROJECT_FOLDER / "analysis_output"
+PROJECT_FOLDER = Path(__file__).resolve().parent.parent
+
+INPUT_FILE = PROJECT_FOLDER / "data" / "fairytale_dataset.csv"
+OUTPUT_FOLDER = PROJECT_FOLDER / "analysis" / "output"
 
 # Fairytalez "Top 100 Most Popular Fairy Tales" ranks used in this project.
 TALE_RANKS = {
@@ -63,7 +63,7 @@ def main():
         print("Put fairytale_dataset.csv in the same folder as this script.")
         return
 
-    OUTPUT_FOLDER.mkdir(exist_ok=True)
+    OUTPUT_FOLDER.mkdir(parents=True, exist_ok=True)
 
     df = pd.read_csv(INPUT_FILE)
 
