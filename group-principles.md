@@ -10,7 +10,7 @@
 
 
 
-\## Purpose and Scope - Anika
+\## Purpose and Scope
 
 
 
@@ -18,7 +18,7 @@ These principles address how folklore, myths, and legends are turned into struct
 
 
 
-\## How We Developed These Principles - Anika
+\## How We Developed These Principles
 
 
 
@@ -28,7 +28,7 @@ To develop these principles we had a discussion and brought up different ideas w
 
 
 
-\## Principle 1: Document Critical Choices About Black and White Decisions - Aurora
+\## Principle 1: Document Critical Choices About Black and White Decisions
 
 
 
@@ -54,7 +54,7 @@ To develop these principles we had a discussion and brought up different ideas w
 
 
 
-\## Principle 2: Examine biases when collecting source data - erin
+\## Principle 2: Examine biases when collecting source data
 
 
 
@@ -102,7 +102,7 @@ To develop these principles we had a discussion and brought up different ideas w
 
 
 
-\## Principle 4: Preserve cultural context - Vanisha
+\## Principle 4: Preserve cultural context
 
 
 
@@ -126,7 +126,7 @@ To develop these principles we had a discussion and brought up different ideas w
 
 
 
-\## Principle 5: Record each retelling as its own version, not just “the story” - Rui 
+\## Principle 5: Record each retelling as its own version, not just “the story”
 
 
 
