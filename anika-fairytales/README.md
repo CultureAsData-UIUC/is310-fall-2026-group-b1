@@ -1,312 +1,189 @@
-\# Modern Fairy-Tale Book Retellings
+# Modern Fairy-Tale Book Retellings
 
-
-
-\## Project Overview
-
-
+## Project Overview
 
 This project investigates how modern book adaptations reinterpret traditional fairy tales. I am interested in how adaptations change characters, settings, protagonist agency, themes, and the messages of their original stories.
 
-
-
 My research question is:
 
+**How do modern book retellings of highly visible and less visible fairy tales differ in themes, character changes, settings, and interpretations of their original stories?**
 
+The project combines a custom dataset of 62 books with an audit of Fairytalez.com, a website that organizes and ranks traditional fairy tales.
 
-\*\*How do modern book retellings of highly visible and less visible fairy tales differ in themes, character changes, settings, and interpretations of original stories?\*\*
+## Book Discovery and Selection Process
 
+I used the Fairytalez.com *Top 100 Most Popular Fairy Tales* as the starting point for selecting five tales to investigate. I chose tales with different ranking positions to include both highly visible and less visible stories:
 
+- Rapunzel (rank 2)
+- Cinderella (rank 3)
+- Baba Yaga (rank 20)
+- The Pied Piper of Hamelin (rank 79)
+- The Wild Swans (rank 85)
 
-I chose this topic because fairy tales are repeatedly adapted for new audiences. Some stories, such as Cinderella and Rapunzel, are widely recognizable, while others may receive less attention.
+I primarily used user-created lists on Goodreads to discover books associated with these fairy tales. These lists helped me identify potential retellings and adaptations that I could investigate further. I also used Goodreads book pages and other available book information sources to gather details such as titles, authors, publication years, and descriptions.
 
+I included books that had a meaningful connection to one or more of the selected tales. This included direct retellings, loose retellings, folklore-inspired works, multi-tale adaptations, and continuations. I excluded unrelated books, superficial references to fairy tales, and reprints or editions that did not represent distinct adaptations.
 
+The resulting dataset contains 62 books. It is a selected collection based on the books I could identify and evaluate, rather than a complete catalog of every modern adaptation.
 
-\## Sampling and Data Collection
+## Dataset Description
 
+The custom dataset is stored in:
 
+`data/fairytale_dataset.csv`
 
-I used Fairytalez.com's "Top 100 Most Popular Fairy Tales" as my sampling frame.
+It contains 62 book records and 15 fields:
 
+| Field | Description |
+|---|---|
+| `adaptation_id` | Unique identifier for each book |
+| `original_tale` | Fairy tale associated with the adaptation |
+| `fairytalez_rank` | Tale's rank on Fairytalez.com |
+| `book_title` | Title of the book |
+| `author` | Book author |
+| `publication_year` | Year the book was published |
+| `medium` | Format or medium |
+| `setting` | Setting of the adaptation |
+| `character_changes` | Important changes to characters |
+| `protagonist_agency` | How much control or decision-making power the protagonist has |
+| `major_themes` | Main themes explored in the adaptation |
+| `original_message` | Interpretation of the traditional tale's message |
+| `adapted_message` | Message communicated by the modern adaptation |
+| `source_url` | Link to the book information source |
+| `retelling_type` | Classification of the adaptation |
 
+### Dataset Breakdown
 
-I selected five stories:
-
-
-
-| Fairy Tale | Fairytalez Rank | Visibility |
-
-| Rapunzel | 2 | High |
-
-| Cinderella | 3 | High |
-
-| Baba Yaga | 20 | Medium |
-
-| The Pied Piper of Hamelin | 79 | Lower |
-
-| The Wild Swans | 85 | Lower |
-
-
-
-I aimed to collect approximately 50–100 book adaptations. My final dataset contains 62 books.
-
-
+The 62 books are distributed across the five selected fairy tales:
 
 | Fairy Tale | Number of Books |
-
+|---|---:|
 | Rapunzel | 15 |
-
 | Cinderella | 15 |
-
 | Baba Yaga | 12 |
-
-| The Wild Swans | 10 |
-
 | The Pied Piper of Hamelin | 10 |
+| The Wild Swans | 10 |
+| **Total** | **62** |
 
-| Total | 62 |
+### Retelling Classifications
 
+Each book was assigned one of six classifications:
 
+- **Direct retelling:** Follows the main plot or recognizable structure of the traditional tale.
+- **Loose retelling:** Uses recognizable elements of the tale but makes substantial changes to its plot, characters, or setting.
+- **Folklore-inspired:** Draws on a fairy-tale figure, folklore tradition, or related motifs without directly retelling one specific story.
+- **Multi-tale adaptation:** Combines elements from multiple fairy tales.
+- **Continuation:** Continues or expands upon the events or characters of an existing fairy tale.
+- **Uncertain:** Available information was insufficient to confidently determine the adaptation's relationship to the original tale.
 
-I used Goodreads and other available book information sources to identify potential adaptations and collect information about titles, authors, publication years, and descriptions.
+These classifications involve interpretation. Book descriptions and other available information do not always provide enough detail to determine exactly how closely a work follows a traditional story.
 
+## Fairytalez.com Audit
 
+The project also examines Fairytalez.com as an existing cultural data source. The website organizes fairy tales, folktales, and fables and provides a *Top 100 Most Popular Fairy Tales* list.
 
-Each row represents one book adaptation.
+The audit focuses on the five fairy tales used in the custom dataset. I examined their rankings, attributed authors, regions, reading levels, and related entries in the website's alphabetical index.
 
+The audit is documented in:
 
+- `fairytalez_audit.md` — written discussion of the audit, findings, and limitations.
+- `data/fairytalez_audit_observations.csv` — structured observations collected from the website.
 
-\## Approach
+The audit found that the website's rankings and organization do not necessarily reflect the full range of traditional variants or modern adaptations. For example, Cinderella has numerous related entries representing different cultural traditions, while Baba Yaga appears both as a specific tale and as a recurring folklore figure.
 
+The audit also found that some rankings changed between the project's initial collection and the December 8, 2026 review. The Pied Piper moved from rank 79 to 84, and The Wild Swans moved from rank 85 to 89. Fairytalez.com does not clearly explain its ranking methodology, so the reasons for these changes cannot be determined.
 
+## Computational Methods and Analysis
 
-I used the Create Data from Scratch approach to construct a small, bespoke dataset. Although I relied on existing sources to identify books, I made the decisions about which books to include and how to annotate each record.
+I used Python and pandas to organize, clean, and analyze the dataset. I also used matplotlib to create visualizations of the results.
 
+The main analysis script is:
 
+`scripts/fairytale_analysis.py`
 
-The dataset is stored in `data/fairytale_dataset.csv`.
+To run the analysis from the project folder, use:
 
+```powershell
+py scripts/fairytale_analysis.py
+```
 
+The script generates summary tables and visualizations in:
 
-It contains 15 fields:
+`analysis/output/`
 
+These outputs include:
 
+- `book_counts_by_tale.csv` — number of books associated with each fairy tale.
+- `overall_retelling_types.csv` — overall distribution of retelling classifications.
+- `retelling_types_by_tale.csv` — comparison of retelling types across the five tales.
+- `overall_theme_terms.csv` — summary of recurring theme terms.
+- `theme_terms_by_tale.csv` — theme comparisons across tales.
+- `publication_year_summary.csv` — publication-year summary.
+- `books_by_fairy_tale.png` — visualization of book counts by tale.
+- `retelling_types.png` — visualization of overall retelling classifications.
+- `retelling_types_by_tale.png` — comparison of classifications across tales.
 
-\- adaptation\_id
+The analysis also creates a ranked dataset at:
 
-\- original\_tale
+`analysis/output/fairytale_dataset_with_ranks.csv`
 
-\- fairytale\_rank
+The primary dataset is `data/fairytale_dataset.csv`. The analysis output is a derived file created by the analysis script.
 
-\- book\_title
+## Initial Findings
 
-\- author
+Several patterns emerged from the dataset:
 
-\- publication\_year
+- Direct retellings make up 38 of the 62 books, or approximately 61% of the collection.
+- Rapunzel has 13 direct retellings out of 15 books.
+- Cinderella has 12 direct retellings out of 15 books.
+- Baba Yaga has 9 folklore-inspired works out of 12 books.
 
-\- medium
+These results suggest that the five tales are represented differently in modern adaptations. Rapunzel and Cinderella have a large number of books that directly retell their recognizable stories, while the Baba Yaga collection contains more works inspired by a broader folklore tradition.
 
-\- setting
+The distinction is important because not every modern adaptation follows the same kind of relationship with its source material. Some retellings preserve a familiar plot, while others use a character, figure, or motif as the starting point for a substantially different story.
 
-\- character\_changes
+## Limitations and Interpretive Decisions
 
-\- protagonist\_agency
+This dataset has several limitations.
 
-\- major\_themes
+First, Goodreads user-created lists were the primary source for discovering books. These lists are useful for finding potential adaptations, but they are not comprehensive or systematically organized. Books that do not appear on these lists may be missing from the dataset.
 
-\- original\_message
+Second, the Fairytalez.com rankings represent one website's popularity system. They should not be treated as universal measures of how well-known or culturally important a fairy tale is.
 
-\- adapted\_message
+Third, some fields involve subjective interpretation. Character changes, protagonist agency, themes, and story messages can be understood differently depending on the reader and the available descriptions. In some cases, the available information was not detailed enough to establish a definitive interpretation.
 
-\- source\_url
+Finally, Baba Yaga presents a particular classification challenge because she is a recurring figure in Slavic folklore rather than the protagonist of only one fixed story. Books inspired by Baba Yaga may draw from a broader tradition instead of adapting one specific narrative.
 
-\- retelling\_type
-
-
-
-These fields allow me to compare adaptations beyond their titles and publication information.
-
-
-
-\## Inclusion and Exclusion Criteria
-
-
-
-I included published books that substantially adapt or draw upon one of the five selected fairy tales.
-
-
-
-I used six retelling classifications:
-
-
-
-1\. \*\*Direct retelling:\*\* Adapts a specific fairy tale and retains its central plot or characters.
-
-2\. \*\*Loose retelling:\*\* Has a recognizable source tale but substantially changes its story.
-
-3\. \*\*Folklore-inspired:\*\* Uses characters, motifs, or elements from a broader folklore tradition without retelling one specific plot.
-
-4\. \*\*Multi-tale adaptation:\*\* Combines elements from multiple fairy tales.
-
-5\. \*\*Continuation:\*\* Continues the events of an existing fairy tale.
-
-6\. \*\*Uncertain:\*\* Available information is insufficient to confidently determine the relationship to the original story.
-
-
-
-I excluded simple reprints and editions, works with only superficial references to a fairy tale, and books that did not substantially relate to one of the selected stories.
-
-
-
-These decisions were important because a book featuring a folklore character does not necessarily retell that character's original story.
-
-
-
-\## Computational Tools and Methods
-
-
-
-I used Python and pandas to organize and analyze the dataset. I also used matplotlib to create charts.
-
-
-
-Python and pandas helped me:
-
-
-
-\- Store and organize book records in CSV format.
-
-\- Check for missing information.
-
-\- Count books associated with each fairy tale.
-
-\- Group books by retelling type.
-
-\- Summarize publication years.
-
-\- Generate tables for comparing the different stories.
-
-
-
-Matplotlib helped create visualizations of the number of books per fairy tale and the distribution of retelling types.
-
-
-
-These tools helped identify missing information and patterns, but they did not replace the interpretive work involved in creating the dataset. I still had to examine book descriptions and make decisions about whether a book qualified as an adaptation and how it should be categorized.
-
-
-
-\## Initial Findings
-
-
-
-The dataset contains 62 books across five fairy tales.
-
-
-
-Direct retellings are the largest category, accounting for 38 books, or approximately 61.3% of the sample.
-
-
-
-However, the distribution differs between stories. Rapunzel has 13 direct retellings out of 15 books, while Cinderella has 12. Baba Yaga has nine folklore-inspired books out of 12, making it noticeably different from the other stories.
-
-
-
-This suggests that some fairy tales are more frequently adapted through recognizable versions of their original plots, while others provide characters and folklore elements that authors incorporate into new stories.
-
-
-
-These are preliminary observations from the sample rather than conclusions about all published fairy-tale adaptations.
-
-
-
-\## Challenges and Limitations
-
-
-
-One challenge was deciding whether a book was a direct retelling, a loose retelling, or simply inspired by folklore. Some book descriptions clearly identified their source material, while others required closer interpretation.
-
-
-
-Another challenge was collecting consistent information. Some books had detailed descriptions of their characters, settings, and themes, while other sources provided less information.
-
-
-
-The dataset also has limitations related to sampling. Fairytalez's popularity ranking represents one website's ranking and should not be treated as a definitive measurement of cultural visibility. The number of books collected for each story represents my sample, not the total number of adaptations that exist.
-
-
-
-My interpretations of themes, protagonist agency, and adapted messages are also subjective. Another researcher might classify some books differently.
-
-
-
-\## Next Steps
-
-
-
-After the initial dataset submission, I plan to expand the project computationally.
-
-
-
-My goal is to investigate whether the patterns in the original 62 books continue when more adaptations are collected.
-
-
-
-I plan to explore web scraping, book databases, and available APIs to identify additional books. I could also use automated text analysis to identify recurring words and themes in book descriptions.
-
-
-
-Scaling the dataset will introduce challenges. Automated searches may collect books that only mention a fairy tale rather than actually adapt it. Automated classification may also have difficulty distinguishing direct retellings from loose retellings or folklore-inspired works.
-
-
-
-I would use computational methods to suggest classifications and identify potential records, but manually review uncertain results.
-
-
-
-Ultimately, I want to compare the original manually annotated dataset with a larger computationally collected dataset to investigate what changes when cultural materials are studied at a larger scale.
-
-
-
-\## Project Files
-
-
+For these reasons, the dataset should be understood as an interpretive sample rather than an exhaustive or completely objective representation of modern fairy-tale retellings.
 
 ## Project Structure
 
-The project files are organized into folders based on their purpose.
+```text
+anika-fairytales/
+│
+├── README.md
+├── fairytalez_audit.md
+│
+├── data/
+│   ├── fairytale_dataset.csv
+│   ├── fairytale_retelling_counts.csv
+│   ├── fairytalez_audit_observations.csv
+│   └── fairytale_37_book_starter_list.csv
+│
+├── documentation/
+│   ├── ai-chat-log.md
+│   └── instructor_feedback_milestone2.md
+│
+├── scripts/
+│   ├── fairytale_analysis.py
+│   ├── fairytale_dataset.py
+│   ├── add_all_new_books.py
+│   └── ...
+│
+└── analysis/
+    └── output/
+        ├── summary CSV files
+        └── visualization PNG files
+```
 
-| Folder or File | Description |
-|---|---|
-| `data/` | Main dataset and CSV data files |
-| `scripts/` | Python scripts for creating, updating, and analyzing the dataset |
-| `analysis/output/` | Generated charts and analysis tables |
-| `archive/dataset_backups/` | Previous versions of the dataset saved as backups |
-| `documentation/` | AI chat log and instructor feedback |
-| `README.md` | Project overview and documentation |
-
-### Main Files
-
-| File | Description |
-|---|---|
-| `data/fairytale_dataset.csv` | Main 62-book dataset |
-| `data/fairytale_retelling_counts.csv` | Retelling-type count results |
-| `scripts/fairytale_dataset.py` | Main dataset program |
-| `scripts/fairytale_analysis.py` | Analysis and visualization program |
-| `scripts/add_all_new_books.py` | Adds new book records |
-| `documentation/ai-chat-log.md` | Documentation of AI assistance |
-| `documentation/instructor_feedback_milestone2.md` | Instructor feedback |
-
-
-\## Running the Analysis
-
-
-
-## Running the Analysis
-
-The project uses Python, pandas, and matplotlib.
-
-Install the required libraries:
-
-```powershell
-py -m pip install pandas matplotlib
+Additional archived dataset backups are stored in `archive/dataset_backups/`.

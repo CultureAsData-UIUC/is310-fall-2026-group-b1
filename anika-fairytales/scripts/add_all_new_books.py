@@ -61,7 +61,7 @@ books = [
 COLUMNS = [
     "adaptation_id",
     "original_tale",
-    "fairytale_rank",
+    "fairytalez_rank",
     "book_title",
     "author",
     "publication_year",
@@ -91,8 +91,7 @@ def main():
     data = pd.read_csv(CSV_FILE)
 
     # Support either spelling if an earlier script created that column.
-    if "fairytale_rank" not in data.columns and "fairytalez_rank" in data.columns:
-        data = data.rename(columns={"fairytalez_rank": "fairytale_rank"})
+   
 
     # Preserve the existing dataset's columns and add any missing schema columns.
     for column in COLUMNS:
@@ -127,7 +126,7 @@ def main():
         record.update({
             "adaptation_id": f"A{next_id:03d}",
             "original_tale": tale,
-            "fairytale_rank": RANKS[tale],
+            "fairytalez_rank": RANKS[tale],
             "book_title": title,
             "author": author,
             "publication_year": year if year is not None else "",
