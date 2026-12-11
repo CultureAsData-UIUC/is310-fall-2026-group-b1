@@ -98,6 +98,51 @@ THEOI_NAMES = {
     "M39": ["Minos"], "M40": ["Admetos", "Admetus"], "M42": ["Io "], "M43": ["Kallisto"],
     "M44": ["Narkissos"], "M45": ["Minyad"], "M46": ["Proitid", "Proetid", "Proitos"],
     "M49": ["Aglauros"],
+    # Myths with no linked page. These names are used to look for the story on other pages.
+    "M03": ["Tantalos", "Tantalus"], "M04": ["Sisyphos", "Sisyphus"], "M06": ["Ixion"],
+    "M10": ["Baucis", "Baukis", "Philemon"], "M12": ["suitors", "wooers"],
+    "M13": ["Paris", "Alexandros"], "M19": ["Ikaros", "Icarus"], "M24": ["Aias", "Ajax"],
+    "M29": ["Thamyris"], "M34": ["Laomedon"], "M35": ["Eurytos", "Eurytus"],
+    "M38": ["Aigisthos", "Aegisthus"], "M41": ["Keyx", "Ceyx", "Alkyone", "Alcyone"],
+    "M47": ["Pamphylian"], "M48": ["Oidipous", "Oedipus"], "M50": ["Thyestes"],
+}
+
+# Pages searched when a version has no page of its own: the Olympian gods' main pages,
+# their "Wrath", "Myths" and "Loves" pages, and the Underworld pages. Theoi has no "Wrath of Zeus" page.
+SEARCH_PAGES = [
+    "Olympios/Zeus.html", "Olympios/ZeusLoves.html", "Olympios/ZeusLoves2.html",
+    "Olympios/ZeusLoves3.html", "Olympios/Hera.html", "Olympios/HeraWrath.html",
+    "Olympios/Apollon.html", "Olympios/Poseidon.html", "Olympios/Athena.html",
+    "Olympios/AthenaWrath.html", "Olympios/Artemis.html", "Olympios/ArtemisWrath.html",
+    "Olympios/ArtemisWrath2.html", "Olympios/ArtemisWrath3.html", "Olympios/Aphrodite.html",
+    "Olympios/AphroditeWrath.html", "Olympios/AphroditeWrath2.html", "Olympios/Hermes.html",
+    "Olympios/HermesWrath.html", "Olympios/Dionysos.html", "Olympios/DionysosWrath.html",
+    "Olympios/DionysosWrath2.html", "Olympios/Demeter.html", "Khthonios/Haides.html",
+    "Kosmos/Haides.html", "Kosmos/Haides2.html", "Kosmos/Tartaros.html",
+] + [f"Olympios/{g}Myths{n}.html" for g, ns in [
+    ("Hera", [""]), ("Athena", ["", "3"]), ("Hermes", ["", "2", "3"]), ("Artemis", ["", "2"]),
+    ("Aphrodite", ["", "2", "3"]), ("Dionysos", ["", "2", "3"]), ("Demeter", ["", "2"]),
+] for n in ns]  # Zeus, Poseidon and Apollon have no "Myths" pages on Theoi
+
+# Coverage categories (see README section 8). "Not found" is never treated as "Theoi omits it".
+COVERAGE = {
+    "own_page_cites_source": "Linked page cites the same work",
+    "own_page_omits_source": "Linked page exists but does not cite this work (check by hand)",
+    "under_other_page": "No page of its own; told on another page that cites the same passage",
+    "mentioned_unverified": "No page of its own; figure is named elsewhere but this source is not matched",
+    "not_found_in_search": "No page found and not named on any searched page",
+    "retrieval_failed": "The page could not be downloaded",
+}
+
+# Categories used in data/theoi_coverage_review.csv after reading each page by hand.
+REVIEWED = {
+    "own_page_cites_source": "Has its own page, which cites this source",
+    "own_page_omits_source": "Has its own page, which tells the story from other sources",
+    "told_on_other_page": "No page of its own; this source is quoted under another figure or god",
+    "story_elsewhere_other_source": "No page of its own; figure appears elsewhere, but not this version",
+    "no_page_found": "Not found on any searched page (automatic hits were other figures)",
+    "needs_manual_check": "Still to be checked by hand",
+    "retrieval_failed": "The page could not be downloaded",
 }
 
 
@@ -212,6 +257,49 @@ def audit_version(row, text):
     }
 
 
+def coverage(versions, audit_by_version, refresh=False):
+    """Give every version one coverage category, so absence and failure to find stay apart."""
+    texts = {}
+    for p in SEARCH_PAGES:
+        raw = fetch(p, refresh=refresh)
+        if not raw.startswith("__ERROR__"):
+            texts[p] = page_text(raw)
+    rows = []
+    for v in versions:
+        a = audit_by_version.get(v["version_id"])
+        found_on, mentions = v.get("theoi_page", ""), 0
+        if a is not None:
+            mentions = a["myth_mentions"]
+            if a["cited_as"].startswith("__ERROR__"):
+                cat = "retrieval_failed"
+            elif a["work_cited"] == "yes":
+                cat = "own_page_cites_source"
+            else:
+                cat = "own_page_omits_source"
+        else:
+            names = THEOI_NAMES.get(v["myth_id"], [v["myth"]])
+            best = None
+            for p, t in texts.items():
+                n = sum(t.count(x) for x in names)
+                if n == 0:
+                    continue
+                hit = audit_version(v, t)
+                score = (hit["locus_match"] == "yes", hit["work_cited"] == "yes", n)
+                if best is None or score > best[0]:
+                    best = (score, p, n, hit)
+            if best is None:
+                cat, found_on = "not_found_in_search", ""
+            else:
+                _, found_on, mentions, hit = best
+                # Same work near the same lines: the story is told there. A name alone is not enough.
+                cat = "under_other_page" if hit["locus_match"] == "yes" else "mentioned_unverified"
+        rows.append({"version_id": v["version_id"], "myth": v["myth"],
+                     "transgressor_status": v["transgressor_status"],
+                     "source": f"{v['source_author']}, {v['source_work']} {v['source_locus']}",
+                     "coverage": cat, "page": found_on, "mentions": mentions})
+    return rows
+
+
 def show(console, title, columns, rows):
     if console:
         t = Table(title=title)
@@ -316,6 +404,54 @@ def main():
           f"near the same lines for {sum(r['locus_match'] == 'yes' for r in audit_rows)} of {n}.")
     print("Myths with no Theoi page: " + ", ".join(sorted({v['myth'] for v in no_page})))
     print("Full results: output/theoi_audit.csv")
+
+    cov = coverage(versions, {r["version_id"]: r for r in audit_rows}, refresh=args.refresh)
+
+    # My manual review of every version without a clean automatic match. Where I have not
+    # reviewed a version, the automated category stands.
+    review_file = DATA / "theoi_coverage_review.csv"
+    review = {r["version_id"]: r for r in read_csv(review_file.name)} if review_file.exists() else {}
+    for vid, r in review.items():
+        if r["reviewed_coverage"] not in REVIEWED:
+            print(f"  ! theoi_coverage_review.csv: {vid} has unknown category {r['reviewed_coverage']}")
+    for r in cov:
+        rv = review.get(r["version_id"])
+        r["reviewed_coverage"] = rv["reviewed_coverage"] if rv else r["coverage"]
+        r["review_note"] = rv["what_the_page_shows"] if rv else ""
+    unreviewed = [r["version_id"] for r in cov
+                  if r["coverage"] != "own_page_cites_source" and r["version_id"] not in review]
+    if unreviewed:
+        print("  ! Not yet reviewed by hand: " + ", ".join(unreviewed))
+
+    with open(OUT / "theoi_coverage.csv", "w", newline="", encoding="utf-8") as f:
+        w = csv.DictWriter(f, fieldnames=list(cov[0].keys()))
+        w.writeheader()
+        w.writerows(cov)
+    counts = Counter(r["coverage"] for r in cov)
+    show(console, "Theoi coverage: automatic first pass", ["category", "meaning", "versions"],
+         [(k, COVERAGE[k], counts[k]) for k in COVERAGE])
+    reviewed = Counter(r["reviewed_coverage"] for r in cov)
+    show(console, "Theoi coverage after manual review", ["category", "meaning", "versions"],
+         [(k, REVIEWED[k], reviewed[k]) for k in REVIEWED])
+    wrong = sum(r.get("automated_result_was_wrong") == "yes" for r in review.values())
+    print(f"Manual review changed the automatic reading for {wrong} of {len(review)} reviewed versions.")
+
+    punisher = {v["version_id"]: v["punisher"] for v in versions}
+    groups = [("mortal", lambda s: s == "mortal"), ("hero", lambda s: s == "hero"),
+              ("non-human (titan, giant, demigod, nymph, satyr)",
+               lambda s: s not in ("mortal", "hero"))]
+    show(console, "Versions with no Theoi page of their own, by transgressor_status",
+         ["status", "versions", "no own page", "share", "of which: no page found at all"],
+         [(name, n, len(none), f"{len(none) / n:.0%}",
+           sum(r["reviewed_coverage"] == "no_page_found" for r in none))
+          for name, test in groups
+          for grp in [[r for r in cov if test(r["transgressor_status"])]]
+          for n in [len(grp)]
+          for none in [[r for r in grp if not r["reviewed_coverage"].startswith("own_page")]]])
+    no_own = [r for r in cov if not r["reviewed_coverage"].startswith("own_page")]
+    show(console, "Who punishes in the versions with no page of their own", ["punisher", "versions"],
+         Counter(punisher[r["version_id"]] for r in no_own).most_common())
+    print("Coverage results: output/theoi_coverage.csv")
 
 
 if __name__ == "__main__":

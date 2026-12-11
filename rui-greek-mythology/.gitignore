@@ -1,3 +1,4 @@
 output/theoi_cache/
 __pycache__/
 .venv/
+output/perseus_cache/

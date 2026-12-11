@@ -1,0 +1,25 @@
+version_id,reviewed_coverage,page_checked,what_the_page_shows,automated_result_was_wrong
+V007,told_on_other_page,Kosmos/Haides.html,"Quotes the Tantalus passage inside a long extract headed ""Homer, Odyssey Book 11 (the Nekyia)"" with no line numbers, so the line-number match could not succeed",yes
+V009,told_on_other_page,Kosmos/Haides.html,"Sisyphus passage quoted inside the same Odyssey 11 extract with no line numbers",yes
+V020,told_on_other_page,Olympios/HermesWrath.html,"Quotes Ovid Metamorphoses 8.618 ff. and points to a ""Hermes Favour"" page for the rest; the story is filed under Hermes, not under Zeus/Jupiter",no
+V057,told_on_other_page,Olympios/HermesMyths3.html,"Quotes Odyssey 1.38 ff. (Zeus's speech about Aegisthus), filed as one of Hermes' missions",no
+V008,story_elsewhere_other_source,Kosmos/Haides.html,"Tantalus appears only in his Underworld punishment (Odyssey 11) and as Niobe's father; Pindar's Olympian 1 retelling is not quoted on any searched page",no
+V010,story_elsewhere_other_source,Khthonios/Haides.html,"Sisyphus is named in a lost satyr play and in Ovid's Orpheus scene; Apollodorus 1.9.3 is not quoted. The automated 'match' came from unrelated Bibliotheca 1.x citations",yes
+V012,story_elsewhere_other_source,Olympios/HeraMyths.html,"Tells the Ixion story from Apollodorus Epitome E1.20, not from Pindar Pythian 2",no
+V022,story_elsewhere_other_source,Kosmos/Haides.html,"Quotes Odyssey 24 (the suitors' ghosts arriving in Hades), not Odyssey 22 (their killing)",no
+V023,story_elsewhere_other_source,Olympios/Aphrodite.html,"Paris appears in the Judgement of Paris on the goddesses' pages; Aeschylus' framing of Paris punished by Zeus Xenios is absent",no
+V046,story_elsewhere_other_source,Kosmos/Haides.html,"Thamyris appears blinded in Pausanias' description of Polygnotus' painting; Homer's Iliad 2 passage is not quoted",no
+V053,story_elsewhere_other_source,Olympios/Poseidon.html,"Summarises Laomedon cheating Poseidon and Apollo, citing Iliad 7.452; Iliad 21 is not quoted",no
+V072,story_elsewhere_other_source,Olympios/ArtemisWrath2.html,"Atreus appears for the golden lamb he withheld from Artemis; the Thyestes feast in Aeschylus' Agamemnon is absent",no
+V032,no_page_found,Olympios/DionysosMyths.html,"Only hit is the island of Ikaros in the Homeric Hymn to Dionysus. No god punishes Icarus, so a site organised by punishing god has nowhere to file him",yes
+V033,no_page_found,Olympios/DionysosMyths.html,"Same false hit as V032",yes
+V041,no_page_found,Olympios/AthenaWrath.html,"The Ajax on Athena's Wrath page is Ajax son of Oileus (V040), not Ajax son of Telamon; name collision",yes
+V054,no_page_found,Olympios/DionysosMyths2.html,"The Eurytos named is a Giant killed by Dionysus, not the archer of Odyssey 8",yes
+V060,no_page_found,Olympios/DionysosMyths2.html,"Hit is the Giant Alkyoneus, which contains the string 'Alkyone'",yes
+V061,no_page_found,Olympios/DionysosMyths2.html,"Same false hit as V060",yes
+V069,no_page_found,,"Not named on any searched page",no
+V070,no_page_found,Olympios/Dionysos.html,"Hits are Seneca's play Oedipus (a hymn to Dionysus), not Sophocles' Oedipus or the Oedipus story",yes
+V040,own_page_omits_source,Olympios/AthenaWrath.html,"Tells the shipwreck of Ajax son of Oileus from other sources and notes that Homer does not know the rape of Cassandra; Odyssey 4 is not quoted",no
+V042,own_page_omits_source,Olympios/ArtemisWrath.html; Olympios/ArtemisWrath2.html,"The Aulis story is told from Aeschylus Agamemnon 122 ff. and Apollodorus; Sophocles' Electra is not quoted",no
+V068,own_page_omits_source,Olympios/HeraWrath.html,"The Proetides are told through Akousilaos; Bacchylides 11 is not quoted",no
+V027,own_page_cites_source,Olympios/DionysosWrath2.html,"My original link pointed to DionysosWrath.html, which says Pentheus is on the second page. Corrected; the second page quotes the Bacchae",yes

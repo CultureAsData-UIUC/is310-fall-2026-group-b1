@@ -1,0 +1,73 @@
+version_id,myth,transgressor_status,source,coverage,page,mentions,reviewed_coverage,review_note
+V001,Prometheus,titan,"Hesiod, Theogony 507–616",own_page_cites_source,Titan/TitanPrometheus.html,425,own_page_cites_source,
+V002,Prometheus,titan,"Hesiod, Works and Days 42–58",own_page_cites_source,Titan/TitanPrometheus.html,425,own_page_cites_source,
+V003,Prometheus,titan,"[Aeschylus], Prometheus Bound whole play (esp. 1–87)",own_page_cites_source,Titan/TitanPrometheus.html,425,own_page_cites_source,
+V004,Prometheus,titan,"Plato, Protagoras 320c–322d",own_page_cites_source,Titan/TitanPrometheus.html,425,own_page_cites_source,
+V005,Pandora,mortal,"Hesiod, Works and Days 59–105",own_page_cites_source,Heroine/Pandora.html,44,own_page_cites_source,
+V006,Pandora,mortal,"Hesiod, Theogony 570–612",own_page_cites_source,Heroine/Pandora.html,44,own_page_cites_source,
+V007,Tantalus,mortal,"Homer, Odyssey 11.582–592",mentioned_unverified,Kosmos/Haides.html,5,told_on_other_page,"Quotes the Tantalus passage inside a long extract headed ""Homer, Odyssey Book 11 (the Nekyia)"" with no line numbers, so the line-number match could not succeed"
+V008,Tantalus,mortal,"Pindar, Olympian 1 35–64",mentioned_unverified,Kosmos/Haides.html,5,story_elsewhere_other_source,Tantalus appears only in his Underworld punishment (Odyssey 11) and as Niobe's father; Pindar's Olympian 1 retelling is not quoted on any searched page
+V009,Sisyphus,mortal,"Homer, Odyssey 11.593–600",mentioned_unverified,Khthonios/Haides.html,17,told_on_other_page,Sisyphus passage quoted inside the same Odyssey 11 extract with no line numbers
+V010,Sisyphus,mortal,"Apollodorus, Library 1.9.3",under_other_page,Khthonios/Haides.html,17,story_elsewhere_other_source,Sisyphus is named in a lost satyr play and in Ovid's Orpheus scene; Apollodorus 1.9.3 is not quoted. The automated 'match' came from unrelated Bibliotheca 1.x citations
+V011,Tityos,giant,"Homer, Odyssey 11.576–581",own_page_cites_source,Gigante/GiganteTityos.html,34,own_page_cites_source,
+V012,Ixion,mortal,"Pindar, Pythian 2 21–48",mentioned_unverified,Olympios/HeraMyths.html,5,story_elsewhere_other_source,"Tells the Ixion story from Apollodorus Epitome E1.20, not from Pindar Pythian 2"
+V013,Niobe,mortal,"Homer, Iliad 24.602–617",own_page_cites_source,Olympios/ArtemisWrath.html,31,own_page_cites_source,
+V014,Niobe,mortal,"Ovid, Metamorphoses 6.146–312",own_page_cites_source,Olympios/ArtemisWrath.html,31,own_page_cites_source,
+V015,Niobe,mortal,"Apollodorus, Library 3.5.6",own_page_cites_source,Olympios/ArtemisWrath.html,31,own_page_cites_source,
+V016,Arachne,mortal,"Ovid, Metamorphoses 6.1–145",own_page_cites_source,Heroine/Arakhne.html,25,own_page_cites_source,
+V017,Lycaon,mortal,"Ovid, Metamorphoses 1.163–252",own_page_cites_source,Heros/Lykaon.html,162,own_page_cites_source,
+V018,Lycaon,mortal,"Pausanias, Description of Greece 8.2.3–7",own_page_cites_source,Heros/Lykaon.html,162,own_page_cites_source,
+V019,Lycaon,mortal,"Apollodorus, Library 3.8.1",own_page_cites_source,Heros/Lykaon.html,162,own_page_cites_source,
+V020,Baucis and Philemon,mortal,"Ovid, Metamorphoses 8.611–724",under_other_page,Olympios/HermesWrath.html,4,told_on_other_page,"Quotes Ovid Metamorphoses 8.618 ff. and points to a ""Hermes Favour"" page for the rest; the story is filed under Hermes, not under Zeus/Jupiter"
+V021,Polyphemus,giant,"Homer, Odyssey 9.105–566",own_page_cites_source,Gigante/GigantePolyphemos.html,37,own_page_cites_source,
+V022,The Suitors,mortal,"Homer, Odyssey 22.1–389",mentioned_unverified,Kosmos/Haides.html,5,story_elsewhere_other_source,"Quotes Odyssey 24 (the suitors' ghosts arriving in Hades), not Odyssey 22 (their killing)"
+V023,Paris and Helen,mortal,"Aeschylus, Agamemnon 60–67",mentioned_unverified,Olympios/Athena.html,8,story_elsewhere_other_source,Paris appears in the Judgement of Paris on the goddesses' pages; Aeschylus' framing of Paris punished by Zeus Xenios is absent
+V024,Actaeon,mortal,"Euripides, Bacchae 337–340",own_page_cites_source,Olympios/ArtemisWrath.html,29,own_page_cites_source,
+V025,Actaeon,mortal,"Ovid, Metamorphoses 3.138–252",own_page_cites_source,Olympios/ArtemisWrath.html,29,own_page_cites_source,
+V026,Actaeon,mortal,"Apollodorus, Library 3.4.4",own_page_cites_source,Olympios/ArtemisWrath.html,29,own_page_cites_source,
+V027,Pentheus,mortal,"Euripides, Bacchae whole play (esp. 1–63)",own_page_cites_source,Olympios/DionysosWrath2.html,135,own_page_cites_source,"My original link pointed to DionysosWrath.html, which says Pentheus is on the second page. Corrected; the second page quotes the Bacchae"
+V028,Lycurgus,mortal,"Homer, Iliad 6.130–140",own_page_cites_source,Heros/Lykourgos.html,37,own_page_cites_source,
+V029,Bellerophon,hero,"Homer, Iliad 6.155–205",own_page_cites_source,Heros/Bellerophontes.html,113,own_page_cites_source,
+V030,Bellerophon,hero,"Pindar, Isthmian 7 43–48",own_page_cites_source,Heros/Bellerophontes.html,113,own_page_cites_source,
+V031,Phaethon,demigod,"Ovid, Metamorphoses 1.750–2.400",own_page_cites_source,Titan/Phaethon.html,79,own_page_cites_source,
+V032,Icarus,mortal,"Ovid, Metamorphoses 8.183–235",mentioned_unverified,Olympios/DionysosMyths.html,2,no_page_found,"Only hit is the island of Ikaros in the Homeric Hymn to Dionysus. No god punishes Icarus, so a site organised by punishing god has nowhere to file him"
+V033,Icarus,mortal,"Apollodorus, Library (Epitome) E.1.12–13",mentioned_unverified,Olympios/DionysosMyths.html,2,no_page_found,Same false hit as V032
+V034,Marsyas,satyr,"Herodotus, Histories 7.26",own_page_cites_source,Georgikos/SatyrosMarsyas.html,86,own_page_cites_source,
+V035,Marsyas,satyr,"Apollodorus, Library 1.4.2",own_page_cites_source,Georgikos/SatyrosMarsyas.html,86,own_page_cites_source,
+V036,Marsyas,satyr,"Ovid, Metamorphoses 6.382–400",own_page_cites_source,Georgikos/SatyrosMarsyas.html,86,own_page_cites_source,
+V037,Midas,mortal,"Ovid, Metamorphoses 11.146–193",own_page_cites_source,Heros/Midas.html,106,own_page_cites_source,
+V038,Salmoneus,mortal,"Apollodorus, Library 1.9.7",own_page_cites_source,Heros/Salmoneus.html,40,own_page_cites_source,
+V039,Salmoneus,mortal,"Virgil, Aeneid 6.585–594",own_page_cites_source,Heros/Salmoneus.html,40,own_page_cites_source,
+V040,Ajax the Lesser,hero,"Homer, Odyssey 4.499–511",own_page_omits_source,Olympios/AthenaWrath.html,17,own_page_omits_source,Tells the shipwreck of Ajax son of Oileus from other sources and notes that Homer does not know the rape of Cassandra; Odyssey 4 is not quoted
+V041,Ajax son of Telamon,hero,"Sophocles, Ajax 758–777",mentioned_unverified,Olympios/Artemis.html,2,no_page_found,"The Ajax on Athena's Wrath page is Ajax son of Oileus (V040), not Ajax son of Telamon; name collision"
+V042,Agamemnon and the deer,hero,"Sophocles, Electra 563–574",own_page_omits_source,Olympios/ArtemisWrath.html,2,own_page_omits_source,The Aulis story is told from Aeschylus Agamemnon 122 ff. and Apollodorus; Sophocles' Electra is not quoted
+V043,Asclepius,demigod,"Pindar, Pythian 3 54–60",own_page_cites_source,Ouranios/Asklepios.html,198,own_page_cites_source,
+V044,Coronis,mortal,"Pindar, Pythian 3 8–46",own_page_cites_source,Heroine/Koronis.html,56,own_page_cites_source,
+V045,Hippolytus,demigod,"Euripides, Hippolytus whole play (esp. 1–57)",own_page_cites_source,Olympios/AphroditeWrath.html,10,own_page_cites_source,
+V046,Thamyris,mortal,"Homer, Iliad 2.594–600",mentioned_unverified,Kosmos/Haides.html,2,story_elsewhere_other_source,Thamyris appears blinded in Pausanias' description of Polygnotus' painting; Homer's Iliad 2 passage is not quoted
+V047,Orion,giant,"Homer, Odyssey 5.121–124",own_page_cites_source,Gigante/GiganteOrion.html,104,own_page_cites_source,
+V048,Orion,giant,"Apollodorus, Library 1.4.3–5",own_page_cites_source,Gigante/GiganteOrion.html,104,own_page_cites_source,
+V049,Erysichthon,mortal,"Callimachus, Hymn 6 (to Demeter) 24–117",own_page_cites_source,Heros/Erysikhthon.html,9,own_page_cites_source,
+V050,Erysichthon,mortal,"Ovid, Metamorphoses 8.738–878",own_page_cites_source,Heros/Erysikhthon.html,9,own_page_cites_source,
+V051,Cassiopeia,mortal,"Apollodorus, Library 2.4.3",own_page_cites_source,Heros/Perseus2.html,8,own_page_cites_source,
+V052,Meleager and Oeneus,mortal,"Homer, Iliad 9.529–599",own_page_cites_source,Olympios/ArtemisWrath2.html,16,own_page_cites_source,
+V053,Laomedon,mortal,"Homer, Iliad 21.441–457",mentioned_unverified,Olympios/Poseidon.html,4,story_elsewhere_other_source,"Summarises Laomedon cheating Poseidon and Apollo, citing Iliad 7.452; Iliad 21 is not quoted"
+V054,Eurytus,mortal,"Homer, Odyssey 8.223–228",mentioned_unverified,Olympios/DionysosMyths2.html,2,no_page_found,"The Eurytos named is a Giant killed by Dionysus, not the archer of Odyssey 8"
+V055,Otus and Ephialtes,giant,"Homer, Odyssey 11.305–320",own_page_cites_source,Gigante/GigantesAloadai.html,43,own_page_cites_source,
+V056,The cattle of Helios,mortal,"Homer, Odyssey 12.260–419",own_page_cites_source,Titan/Helios.html,21,own_page_cites_source,
+V057,Aegisthus,mortal,"Homer, Odyssey 1.32–43",under_other_page,Olympios/HermesMyths3.html,2,told_on_other_page,"Quotes Odyssey 1.38 ff. (Zeus's speech about Aegisthus), filed as one of Hermes' missions"
+V058,Minos and the bull,mortal,"Apollodorus, Library 3.1.3–4",own_page_cites_source,Titan/Pasiphae.html,43,own_page_cites_source,
+V059,Admetus,mortal,"Apollodorus, Library 1.9.15",own_page_cites_source,Olympios/ArtemisWrath.html,1,own_page_cites_source,
+V060,Ceyx and Alcyone,mortal,"Apollodorus, Library 1.7.4",under_other_page,Olympios/DionysosMyths2.html,3,no_page_found,"Hit is the Giant Alkyoneus, which contains the string 'Alkyone'"
+V061,Ceyx and Alcyone,mortal,"Ovid, Metamorphoses 11.410–748",mentioned_unverified,Olympios/DionysosMyths2.html,3,no_page_found,Same false hit as V060
+V062,Io,mortal,"[Aeschylus], Prometheus Bound 561–886",own_page_cites_source,Heroine/Io.html,76,own_page_cites_source,
+V063,Callisto,nymph,"Ovid, Metamorphoses 2.401–530",own_page_cites_source,Heroine/Kallisto.html,48,own_page_cites_source,
+V064,Callisto,nymph,"Apollodorus, Library 3.8.2",own_page_cites_source,Heroine/Kallisto.html,48,own_page_cites_source,
+V065,Narcissus,mortal,"Ovid, Metamorphoses 3.339–510",own_page_cites_source,Heros/Narkissos.html,30,own_page_cites_source,
+V066,The Minyades,mortal,"Ovid, Metamorphoses 4.1–54; 4.389–415",own_page_cites_source,Heroine/Minyades.html,7,own_page_cites_source,
+V067,The Minyades,mortal,"Antoninus Liberalis, Metamorphoses 10",own_page_cites_source,Heroine/Minyades.html,7,own_page_cites_source,
+V068,The Proetides,mortal,"Bacchylides, Ode 11 40–112",own_page_omits_source,Olympios/HeraWrath.html,2,own_page_omits_source,The Proetides are told through Akousilaos; Bacchylides 11 is not quoted
+V069,The Myth of Er,mortal,"Plato, Republic 10.614b–621d",not_found_in_search,,0,no_page_found,Not named on any searched page
+V070,Oedipus,mortal,"Sophocles, Oedipus Tyrannus whole play (choral ode 863–910)",mentioned_unverified,Olympios/Dionysos.html,4,no_page_found,"Hits are Seneca's play Oedipus (a hymn to Dionysus), not Sophocles' Oedipus or the Oedipus story"
+V071,Aglauros,mortal,"Ovid, Metamorphoses 2.708–832",own_page_cites_source,Olympios/AthenaWrath.html,6,own_page_cites_source,
+V072,Atreus and Thyestes,mortal,"Aeschylus, Agamemnon 1583–1602",mentioned_unverified,Olympios/ArtemisWrath2.html,1,story_elsewhere_other_source,Atreus appears for the golden lamb he withheld from Artemis; the Thyestes feast in Aeschylus' Agamemnon is absent

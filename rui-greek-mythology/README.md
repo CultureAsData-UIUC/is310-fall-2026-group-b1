@@ -1,6 +1,23 @@
-# Greek Myths as Teaching Tools: Divine Punishment Stories (Milestone 2)
+# Greek Myths of Divine Punishment in Greek and Roman Sources
 
 **Rui Yang · IS 310 Culture As Data · Fall 2026 · Group B1 (folklore and legends)**
+
+**Final data essay:** [data-essay.md](data-essay.md)
+
+## 0. What changed since Milestone 2
+
+The Milestone 2 feedback asked for verification and interpretation rather than more myths, so the dataset still has 72 versions and 111 claims. What changed:
+
+| Feedback | What I did | Where |
+|---|---|---|
+| Verify the medium-confidence loci and the claims central to the argument | A new script fetches every cited passage in Greek or Latin from the Perseus Scaife library and checks that it names the figure. 67 of the 68 loci it could fetch do; the other (Sophocles, *Ajax* 758–777) is the right passage but calls Ajax "that man". Four works are not in Perseus and are still unchecked. | `scripts/verify_loci.py`, `output/locus_check.csv` |
+| Preserve enough evidence for readers to evaluate claims | 96 of the 103 claims based on the text now have a stable Scaife link and the opening words of the passage in the original language | `output/claim_evidence.csv` |
+| Distinguish "Theoi omits it" from "I couldn't find or match it" | Every version now has a coverage category. I read each page that the automatic pass could not settle, and recorded what it shows. | `data/theoi_coverage_review.csv`, `output/theoi_coverage.csv` |
+| Fix errors | V027 (Pentheus) pointed at the wrong Theoi page. Corrected to `Olympios/DionysosWrath2.html`, which quotes the *Bacchae*. | `data/myth_versions.csv` |
+| Explain `transgression` for victims; give codebook examples | Section 4 | below |
+| Make the Greek/Roman distinction prominent | Retitled, and section 2 explains the 16 Latin versions | below |
+| Expand the AI statement | Section 12 | below |
+| Gender as a field? | Not added. Following the feedback, the audit uses the existing `transgressor_status` field instead. | section 8 |
 
 ## 1. What this dataset is
 
@@ -12,21 +29,28 @@ Following the Milestone 1 feedback, I narrowed my topic from "the social functio
 
 ## 2. Unit of analysis and boundaries
 
-- **One row = one version of a myth in one specific ancient source.** Niobe in Homer's *Iliad* and Niobe in Ovid's *Metamorphoses* are two rows. I chose this unit because the same myth is often used for different purposes in different texts. A myth-level row would hide that.
-- **Interpretations are kept in a separate table** (`function_claims.csv`). One version can carry several claims, and claims can disagree. This follows the feedback to separate evidence from interpretation and to allow more than one reading.
-- **Time and language:** Greek sources from Homer (c. 750–700 BCE) to the mythographers of the Roman Empire (1st–3rd c. CE). Sixteen Latin versions (Ovid and Virgil) are included and **marked as Roman reception**. For several myths, such as Arachne and Baucis and Philemon, Ovid is the earliest full telling to survive.
+- **One row = one version of a myth in one specific ancient source.** Niobe in Homer's *Iliad* and Niobe in Ovid's *Metamorphoses* are two rows. The same myth is often used for different purposes in different texts, and a myth-level row would hide that.
+- **Interpretations are kept in a separate table** (`function_claims.csv`). One version can carry several claims, and claims can disagree.
+- **Greek and Roman sources.** Greek sources run from Homer (c. 750–700 BCE) to the mythographers of the Roman Empire (1st–3rd c. CE). **Sixteen versions are Latin (Ovid and Virgil) and count as Roman reception, not as evidence of what an earlier Greek audience heard.** They are included because for some myths (Arachne, Baucis and Philemon) Ovid is the earliest full telling that survives. They can always be filtered out with `source_language`.
 - **Size:** 72 versions of 50 myths, with 111 function claims.
 
 ## 3. Files
 
 | File | What it is |
 |---|---|
+| `data-essay.md` | The final data essay |
 | `data/myth_versions.csv` | The dataset: one row per version of a myth in a source |
 | `data/function_claims.csv` | What each version is claimed to teach, and the evidence for each claim |
+| `data/theoi_coverage_review.csv` | My hand review of every version the automatic Theoi check could not settle |
 | `scripts/myth_audit.py` | Validates the data, summarises it, and audits it against Theoi.com |
-| `output/validation_report.txt` | Problems the script found in the data (currently none) |
-| `output/theoi_audit.csv` | Audit results: does Theoi cite the same ancient source? |
-| `output/theoi_cache/` | Saved copies of the Theoi pages used in the audit |
+| `scripts/verify_loci.py` | Checks each locus against the Greek or Latin text in Perseus and saves evidence links |
+| `output/validation_report.txt` | Problems found in the data (currently none) |
+| `output/theoi_audit.csv` | Does the linked Theoi page cite the same ancient source? |
+| `output/theoi_coverage.csv` | One coverage category per version, automatic and reviewed |
+| `output/locus_check.csv` | Does the cited passage name the figure? With a Scaife link |
+| `output/claim_evidence.csv` | Scaife link and opening words of the evidence passage for each claim based on the text |
+
+The `output/theoi_cache/` and `output/perseus_cache/` folders hold downloaded pages. They are not in the repository (`.gitignore`) and are rebuilt when the scripts run.
 
 ## 4. Fields
 
@@ -37,16 +61,24 @@ Following the Milestone 1 feedback, I narrowed my topic from "the social functio
 | `version_id` | Unique ID (V001…) |
 | `myth_id`, `myth` | Groups versions of the same myth (M01…) |
 | `figures` | Main characters, separated by `;` |
-| `transgression` | What the person did wrong *according to this source*. "Not stated" is recorded when the source gives no crime. |
+| `transgression` | The offence **as this source frames it**. This is not my judgement that the figure did wrong (see below). |
 | `transgressor_status` | mortal, hero, demigod, titan, giant, nymph, or satyr |
 | `punisher`, `punishment` | Who punishes and how, according to this source |
 | `source_author`, `source_work`, `source_locus` | Where the version is found. Square brackets, as in [Aeschylus], mean disputed authorship. |
 | `source_language`, `approx_date`, `period` | Greek or Latin; approximate date; one of archaic, classical, hellenistic, roman_imperial |
 | `genre` | The kind of text (epic, tragedy, epinician lyric, mythography…) |
 | `narrative_frame` | **How the source uses the story** (see below) |
-| `locus_confidence` | How sure I am of the line numbers. "Medium" ones still need checking against a printed edition. |
+| `locus_confidence` | How sure I was of the line numbers when I entered them. See `output/locus_check.csv` for the later check. |
 | `theoi_page` | The matching Theoi.com page, if one exists |
 | `notes` | Anything that doesn't fit the columns |
+
+**What `transgression` records.** The column name assumes a wrongdoer, and for several rows that assumption fails. I record the source's framing and mark the rest explicitly:
+- **Not stated:** Homer shows Tantalus and Sisyphus being punished but gives no crime (V007, V009). Later sources supply different crimes.
+- **Alleged or source-framed:** "Loses her virginity (to Zeus)" (Callisto, V064) is the offence as Apollodorus' punishing goddess sees it, not a wrong Callisto chose.
+- **None:** the source says there was no offence: Io in *Prometheus Bound* (V062), and Ceyx and Alcyone in Ovid (V061), where the same couple who are punished in Apollodorus simply suffer.
+- **No divine punisher:** Icarus (V032–V033) breaks his father's rule, not a god's, and the sea is the only punishment.
+
+These boundary cases stay in the dataset deliberately. The essay uses them to show where "punishment myth" stops working as a category.
 
 **`narrative_frame` values:**
 - `poet_narration`: the poet tells the story directly.
@@ -71,22 +103,27 @@ Following the Milestone 1 feedback, I narrowed my topic from "the social functio
 | `confidence` | high, medium, or low |
 | `contested`, `alternative_reading` | Whether the claim can reasonably be read another way, and how |
 
-**Function codebook:**
-- `RESPECT_GODS`: honour the gods; don't neglect sacrifice or rites.
-- `MORTAL_LIMITS`: don't compete with or imitate the gods.
-- `XENIA`: hospitality between guest and host.
-- `JUSTICE`: fair dealing, keeping agreements.
-- `GRATITUDE`: repay benefactors.
-- `SELF_RESTRAINT`: moderation of appetite, greed, or recklessness.
-- `SEXUAL_NORMS`: sexual and marital conduct.
-- `KINSHIP`: duties within the family.
-- `GENDER_ROLES`: claims about what women or men are.
-- `WORK_ETHIC`: the need for labour.
-- `POLITICAL_ORDER`: how communities and rulers should work.
-- `EXPLAIN_SUFFERING`: why humans suffer.
-- `ETIOLOGY`: explains a rite, place, landmark, animal, or natural feature.
-- `CONSOLATION_PERSUASION`: used to comfort or persuade a listener.
-- `DIVINE_ARBITRARINESS`: the story presents the gods as unfair. This code records the counter-reading, so that "teaching tool" doesn't become the only possible answer.
+**Function codebook, with an example of each from the data:**
+
+| Code | Meaning | Example |
+|---|---|---|
+| `RESPECT_GODS` | Honour the gods; don't neglect or deny their worship | Dionysus punishes Thebes for denying he is a god (Pentheus, *Bacchae*, C045) |
+| `MORTAL_LIMITS` | Don't compete with or claim equality with a god | Niobe compared herself to Leto (*Iliad* 24.607–609, C023) |
+| `SELF_RESTRAINT` | Moderate appetite, greed or recklessness, whoever the rule comes from | Daedalus tells Icarus to fly the middle course (*Met.* 8.203–206, C052) |
+| `XENIA` | Hospitality between guest and host | The Cyclops ignores Zeus, protector of guests (*Odyssey* 9, C035) |
+| `JUSTICE` | Fair dealing, keeping agreements | Laomedon cheats Poseidon and Apollo of their wage (*Iliad* 21, C082) |
+| `GRATITUDE` | Repay benefactors | Ixion on his wheel tells mortals to repay kindness (Pindar, *Pythian* 2.21–24, C019) |
+| `SEXUAL_NORMS` | Sexual and marital conduct | Ixion desires Zeus' wife (*Pythian* 2, C020) |
+| `KINSHIP` | Duties within the family | The Atreid family curse (*Agamemnon*, C111) |
+| `GENDER_ROLES` | Claims about what women or men are | Women as a burden on men (Hesiod, *Theogony*, C011) |
+| `WORK_ETHIC` | The need for labour | Prometheus framed as advice to Perses to work (*Works and Days*, C005) |
+| `POLITICAL_ORDER` | How communities and rulers should work | Zeus gives *aidos* and *dike* to all (Plato, *Protagoras* 322c–d, C007) |
+| `EXPLAIN_SUFFERING` | Why humans suffer | Zeus says mortals cause their own suffering (*Odyssey* 1, C087) |
+| `ETIOLOGY` | Explains a rite, place, animal or natural feature | Why humans burn bones for the gods (*Theogony* 556–557, C001) |
+| `CONSOLATION_PERSUASION` | Used to comfort or persuade a listener | Achilles uses Niobe to make Priam eat (*Iliad* 24.601–602, C022) |
+| `DIVINE_ARBITRARINESS` | The story presents the gods as unfair | Ovid: Actaeon's fault was bad luck, not crime (*Met.* 3.141–142, C042) |
+
+**Where the three most common codes overlap.** `MORTAL_LIMITS` is for rivalry with a god: boasting, competing, claiming equality. `RESPECT_GODS` is for neglect or denial of worship. `SELF_RESTRAINT` is for excess that need not involve a god at all, which is why it is the only one of the three that fits Icarus. A version can carry more than one code (Arachne both competes with Athena and refuses to honour her), and when a reading could go either way it is marked `contested`. The feedback suggested treating this overlap as evidence rather than noise. The essay does this: the same story moves between codes depending on who tells it.
 
 ## 5. From cultural material to data
 
@@ -97,74 +134,89 @@ Following the Milestone 1 feedback, I narrowed my topic from "the social functio
 
 **Step 2: from that representation to structured data.**
 - **Free-text columns** keep the story's own terms: transgression, punishment, figures.
-- **Controlled vocabularies** make the data comparable: `narrative_frame`, `period`, `function_code`. Every controlled value is defined in the codebook above and checked by the script.
-- **Interpretations go in their own table**, each with its evidence type and an alternative reading where one exists. A single "purpose" column would have forced one meaning per story.
+- **Controlled vocabularies** make the data comparable: `narrative_frame`, `period`, `function_code`. Every controlled value is defined above and checked by the script.
+- **Interpretations go in their own table**, each with its evidence type and an alternative reading where one exists.
+
+**Step 3: checking the representation against the sources (final stage).** See section 7.
 
 ## 6. Inclusion and exclusion decisions
 
 - **Included:** stories where a figure is punished, or is harmed in a way the source frames as punishment, by a god or by divine order.
-- **Included as boundary cases:** Icarus (no god punishes him), Io and Callisto (victims rather than wrongdoers), and Ovid's Ceyx and Alcyone (the same couple with no crime). They show where the category breaks down.
+- **Included as boundary cases:** Icarus (no god punishes him), Io and Callisto (victims rather than wrongdoers), and Ovid's Ceyx and Alcyone (the same couple with no crime).
 - **Included as a philosophical use:** Plato's Myth of Er and Protagoras' Prometheus story.
 - **Excluded:**
   - historical anecdotes, such as Croesus in Herodotus
   - punishments of gods by gods, such as the Titans, because they are about cosmic order rather than human conduct
   - versions known only from brief allusions
   - fragmentary plays, such as Sophocles' *Tereus* and Euripides' *Phaethon*: there isn't enough text to judge how the story was used
-- **Translations:** The entries have not yet been checked against translations. The line numbers follow the standard numbering of the Greek and Latin texts.
+- **Numbering:** line numbers follow the standard numbering of the Greek and Latin texts, as used by the Perseus editions linked in `output/locus_check.csv`.
 
 ## 7. Computational process
 
-`scripts/myth_audit.py` is a Python script. It needs no extra packages; if `rich` is installed, it prints tables with it.
+Both scripts use only the Python standard library (`rich` is optional, for nicer tables).
 
 ```bash
-python scripts/myth_audit.py            # validate + summarise + Theoi audit
+python scripts/myth_audit.py            # validate + summarise + Theoi audit and coverage
 python scripts/myth_audit.py --offline  # validate + summarise only
+python scripts/verify_loci.py           # check loci and claims against Perseus texts
 ```
 
-It does three things:
-1. **Validates** both files. It checks required fields, allowed values, unique IDs, and that every claim links to a real version. It also checks that any claim marked `explicit_in_text` gives a line reference, and that every `contested` claim gives an alternative reading. This keeps my own rules honest.
-2. **Summarises** the data:
-   - versions by period and language
-   - how sources use the stories
-   - which functions are supported by explicit evidence versus my inference
-   - the myths told in more than one source, with their different frames and functions
-3. **Audits Theoi.com.** For each version linked to a Theoi page, it downloads the page once (cached, with a pause between requests). It then checks whether Theoi cites the same author and work, near the same line numbers. It also counts how often the myth's figure is named on the page, using Theoi's Greek spellings.
+### `myth_audit.py`
 
-**Limitations:**
-- The citation check is a text pattern match. Theoi numbers some works differently, so a "no" means "check by hand", not "Theoi is wrong".
-- Name counts include menu links, so a count of 1–2 usually means the page barely discusses the myth.
+1. **Validates** both files: required fields, allowed values, unique IDs, every claim links to a real version, every `explicit_in_text` claim gives a locus, and every `contested` claim gives an alternative reading.
+2. **Summarises** the data: versions by period and language, narrative frames, functions by kind of evidence, and myths told in more than one source.
+3. **Audits Theoi.com.** For each version with a linked page, it checks whether Theoi cites the same author and work near the same lines.
+4. **Gives every version a coverage category** (new). For versions with no page of their own, it searches 43 other Theoi pages: the Olympians' main, "Wrath", "Myths" and "Loves" pages, and the Underworld pages. A version counts as "told on another page" only if that page cites the same passage; a name alone is not enough. It then merges in my hand review (`data/theoi_coverage_review.csv`) and reports both the automatic and the reviewed result.
 
-### First results
+### `verify_loci.py` (new)
 
-- The validation finds no problems.
+1. Turns each author, work and locus into a CTS reference and downloads that passage in Greek or Latin from the Perseus Scaife library (cached, one request per second).
+2. Checks whether the passage names the myth's figure, ignoring accents. Where a passage doesn't name the figure, a key word stands in: Ovid never names Callisto, so `nonacrin-` ("the girl from Nonacris") is used. The stems are listed in the script.
+3. For each claim marked `explicit_in_text` or `implied_in_text`, it saves a stable link and the opening words of the evidence passage.
+
+### Limitations
+
+- A Theoi "no" means "check by hand", not "Theoi is wrong". The hand review proved this: **the automatic reading was wrong for 11 of the 24 versions I reviewed.** Common failures:
+  - Theoi quotes the Tantalus and Sisyphus passages under the heading "Odyssey Book 11 (the Nekyia)", with no line numbers to match.
+  - Name searches catch other figures: "Alkyone" inside the Giant *Alkyoneus*, the island Ikaros, the Giant Eurytos, Seneca's *Oedipus*.
+  - Apollodorus' three-level numbering (1.9.3) gives false line matches.
+- Finding a name in a passage confirms the locus points to the right place, not that every line in a long range is right.
+- Plato is checked by Stephanus page without the letter, so the Plato passages are slightly wider than cited.
+- Four works are not in Perseus under the identifiers I used: Apollodorus' *Epitome*, Callimachus' *Hymn* 6, Antoninus Liberalis and Bacchylides. Those versions (V033, V049, V067, V068) remain unchecked.
+
+### Results
+
+- **Validation:** no problems.
 - **Periods:** 21 versions are archaic, 19 classical, 1 hellenistic, and 31 Roman imperial (15 in Greek, 16 in Latin).
-- **Evidence:** Of 111 claims, 84 are stated outright in the source, 7 rest only on my own inference, and 16 are marked contested.
-- **Most common lessons:** respect the gods (19 claims) and know your mortal limits (23). But 12 claims record a source presenting the gods as unfair. The "teaching tool" reading is common, but it isn't the only one the ancient texts support.
+- **Evidence:** Of 111 claims, 84 are stated outright in the source, 19 are implied by the plot, 1 is scholarly, and 7 rest only on my own inference. 16 are marked contested.
+- **Loci:** all 40 high-confidence loci and 27 of the 32 medium-confidence loci point to a passage naming the figure. One medium locus was checked by hand (*Ajax*), and four are not available in Perseus.
+- **Most common lessons:** respect the gods (19 claims) and know your mortal limits (23). But 12 claims record a source presenting the gods as unfair.
 - **Same myth, different jobs:**
   - Niobe is a warning in Ovid but a **consolation** in the *Iliad*.
   - Actaeon is a warning in Euripides, but Ovid calls his fault **bad luck, not crime**.
-  - Prometheus is about sacrifice in Hesiod, tyranny in *Prometheus Bound*, and democratic politics in Plato.
-- **Theoi coverage:**
-  - 52 of 72 versions could be linked to a Theoi page. Theoi cites the same work for 48 of those and near the same lines for 41.
-  - 16 myths have no Theoi page I could find, including Tantalus, Sisyphus, Ixion, Oedipus, and the Myth of Er.
-  - Theoi is organised around divine beings. Mortal wrongdoers often appear only on the punishing god's "Wrath" page, or not at all.
+  - Prometheus is about sacrifice in Hesiod, tyranny in *Prometheus Bound*, and civic virtue in Plato.
 
-## 8. Audit and connection plan
+## 8. Theoi audit
 
-**What I'm auditing: Theoi Greek Mythology (theoi.com).**
-- Theoi is a large, widely used site that organises mythology by god and creature, and quotes ancient sources in translation under each entry.
-- My instructor suggested it, and it is far larger than my dataset.
-- Britannica, which I proposed in Milestone 1, stays as a secondary comparison: it describes itself as not offering interpretation, which is itself relevant.
-- DigiMyth (Sapienza University of Rome) is a second option if I need a more scholarly, structured source.
+**What I audited: Theoi Greek Mythology (theoi.com).** Theoi is a large, widely used, volunteer-run site that organises mythology by gods and other beings and quotes ancient sources in translation under each entry. Britannica, proposed in Milestone 1, was dropped after the feedback because it is not data at scale.
 
-**How it connects:** both datasets cite the same ancient passages, so I can line my rows up against Theoi's citations passage by passage.
+**How the datasets connect:** both cite the same ancient passages, so I can line my rows up against Theoi's citations passage by passage.
 
-**What I plan to investigate:**
-1. **Coverage:** which punishment myths and which versions Theoi includes or leaves out, and whether mortal and female figures are left out more often.
-2. **Classification:** Theoi files stories under the god who punishes, such as "Wrath of Artemis". My dataset files them by what the story is used to teach. What does each way of classifying hide?
-3. **Interpretation:** Theoi mostly quotes sources without saying what a story meant. Where it does comment, I'll compare that with my evidence-coded claims.
+**Coverage after review (72 versions):**
 
+| Category | Versions |
+|---|---|
+| Has its own page, which cites this source | 49 |
+| Has its own page, which tells the story from other sources | 3 |
+| No page of its own; this source is quoted under another figure or god | 4 |
+| No page of its own; figure appears elsewhere, but not this version | 8 |
+| Not found on any searched page | 8 |
 
+**By status:** 19 of 50 mortal versions (38%) and 1 of 5 hero versions have no Theoi page of their own. All 17 versions about titans, giants, demigods, nymphs and satyrs do. Seven of the eight versions not found at all are about mortals.
+
+**What this shows about Theoi's categories.** Theoi files punishment stories under the god who punishes ("Wrath of Artemis", "Wrath of Hermes"). But the gods who punish most in my data have no such page: **Theoi has "Wrath" pages for Artemis, Athena, Hera, Aphrodite, Dionysus and Hermes, and none for Zeus, Poseidon or Apollo.** Six of the 20 versions with no page of their own are punished by Zeus (Zeus, Jupiter, or Zeus Xenios). Stories with no divine punisher at all have nowhere to go: Icarus (none), the Myth of Er (judges of the dead), Oedipus (an oracle), Atreus and Thyestes (a family curse). When Theoi does tell such a story, it files it by the god's role: Baucis and Philemon appear as a "Wrath of Hermes" story, and Zeus' speech about Aegisthus appears as one of Hermes' errands.
+
+**What remains uncertain:** I searched 43 god and Underworld pages plus the linked pages. Theoi has thousands of pages, so "not found" means "not found where a site organised by gods would put it", not "absent from Theoi".
 
 ## 9. Reflection
 
@@ -173,11 +225,37 @@ For the next stage, I would consider adjusting the function codebook because som
 
 ## 10. Scholarly sources
 
-1. **"V. Mythology." *New Surveys in the Classics* 46 (2016): 64–78.** This survey treats myth as part of Greek culture rather than as entertainment or a story. This supports my focus on what myths did for communities, including my `RESPECT_GODS` and `ETIOLOGY` codes.
-2. **Detienne, Marcel, and Jean-Pierre Vernant, eds. *The Cuisine of Sacrifice among the Greeks*. Trans. Paula Wissing. University of Chicago Press, 1989.** This conveys that myths' purpose is about "doing" something for a community beyond teaching a moral. It is the source of claim C002, about Prometheus and sacrifice.
-3. **Buxton, Richard. *Imaginary Greece: The Contexts of Mythology*. Cambridge University Press, 1994.** Greek myths are not just stories; they must be understood through the settings in which they were told: the household, festivals, the theatre, and so on. This is why my dataset has a `narrative_frame` field and uses one row per version.
+1. **"V. Mythology." *New Surveys in the Classics* 46 (2016): 64–78.** Treats myth as part of Greek culture rather than as entertainment, which supports my focus on what myths did for communities, including the `RESPECT_GODS` and `ETIOLOGY` codes.
+2. **Detienne, Marcel, and Jean-Pierre Vernant, eds. *The Cuisine of Sacrifice among the Greeks*. Trans. Paula Wissing. University of Chicago Press, 1989.** Argues that myth does something for a community beyond teaching a moral; the source of claim C002, on Prometheus and sacrifice.
+3. **Buxton, Richard. *Imaginary Greece: The Contexts of Mythology*. Cambridge University Press, 1994.** Myths must be understood through the settings in which they were told (household, festival, theatre), which is why the dataset has a `narrative_frame` field and one row per version.
 
+## 11. Reuse
 
-## 11. AI use statement
+- **License:** see the group repository's LICENSE. The ancient texts quoted in `output/` are public domain (Perseus editions). Theoi pages are © Theoi Project and are not redistributed; the cache stays local.
+- **Please don't reuse the function claims as facts about "what a myth means".** Each is one reading with its evidence type, and 16 are contested.
+- **Suggested citation:** Yang, Rui. *Greek Myths of Divine Punishment in Greek and Roman Sources* (dataset). IS 310, University of Illinois, Fall 2026. https://github.com/CultureAsData-UIUC/is310-fall-2026-group-b1/tree/main/rui-greek-mythology
 
-I used Claude to assist me with this assignment, including structuring readme, developing codes and organizing function meanings (data file).
+## 12. AI use statement
+
+I used Claude (Anthropic) throughout this project. Because AI shaped the dataset itself, not just the writing, here is what it did and how I checked it.
+
+**What Claude proposed or produced**
+- After the Milestone 1 feedback, the narrowed scope (divine punishment), the one-row-per-version unit, and the split between `myth_versions.csv` and `function_claims.csv`.
+- The first draft of the codebooks (`narrative_frame`, `function_code`, `evidence_type`), including `DIVINE_ARBITRARINESS`.
+- **The first draft of all 72 version rows and 111 claims, written from its own knowledge of the ancient texts rather than from texts it had in front of it.** This is the main reason verification became the priority of the final stage.
+- `myth_audit.py`, `verify_loci.py`, and drafts of most of this README and the data essay.
+
+**How the AI output was checked**
+- **Loci and claims:** `verify_loci.py` checks every locus against the Greek and Latin texts in Perseus rather than trusting the generated line numbers. 67 of 68 checkable loci hold; four could not be checked.
+- **Theoi audit:** I did not accept the automatic coverage categories. Each unsettled version was checked by reading the page, and 11 of the 24 automatic results were wrong (section 7).
+- **Errors found:** a wrong Theoi link for Pentheus (V027), and a fault in the first version of the coverage rule, which counted the island Ikaros as evidence for Icarus. Both are fixed.
+- **Code:** I ran both scripts and compared their output with the pages and passages they claimed to match.
+
+**Decisions that were mine** *(Rui: fill in from your own work. For example: which boundary cases to keep, whether to keep the Latin sources, choosing Theoi over Britannica, any classifications you changed or rejected.)*
+- [ ]
+- [ ]
+
+**What I rejected or revised** *(Rui: list any suggested rows, codes or claims you changed or removed, or write "none" honestly.)*
+- [ ]
+
+**What remains unchecked:** the medium- and low-confidence claims that are not central to the essay, the four works not in Perseus, and my descriptions of the three scholarly sources in section 10, which I still need to confirm against the books themselves.
