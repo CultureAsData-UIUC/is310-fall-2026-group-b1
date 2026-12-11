@@ -1,4 +1,4 @@
-version_id,reviewed_coverage,page_checked,what_the_page_shows,automated_result_was_wrong
+version id,reviewed coverage,page checked,what the page shows,automated result was wrong
 V007,told_on_other_page,Kosmos/Haides.html,"Quotes the Tantalus passage inside a long extract headed ""Homer, Odyssey Book 11 (the Nekyia)"" with no line numbers, so the line-number match could not succeed",yes
 V009,told_on_other_page,Kosmos/Haides.html,"Sisyphus passage quoted inside the same Odyssey 11 extract with no line numbers",yes
 V020,told_on_other_page,Olympios/HermesWrath.html,"Quotes Ovid Metamorphoses 8.618 ff. and points to a ""Hermes Favour"" page for the rest; the story is filed under Hermes, not under Zeus/Jupiter",no
