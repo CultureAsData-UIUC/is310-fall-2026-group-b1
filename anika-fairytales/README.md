@@ -156,6 +156,16 @@ Finally, Baba Yaga presents a particular classification challenge because she is
 
 For these reasons, the dataset should be understood as an interpretive sample rather than an exhaustive or completely objective representation of modern fairy-tale retellings.
 
+## Project Deliverables
+
+- [Final Data Essay](data-essay.md)
+- [Dataset Methodology](documentation/dataset_methodology.md)
+- [Custom Fairy-Tale Dataset](data/fairytale_dataset.csv)
+- [Fairytalez Audit](fairytalez_audit.md)
+- [Audit Observations](data/fairytalez_audit_observations.csv)
+- [Analysis Notebook](analysis/fairytale_visualization.ipynb)
+- [Executed Notebook (HTML)](analysis/output/fairytale_visualization.html)
+
 ## Project Structure
 
 ```text
