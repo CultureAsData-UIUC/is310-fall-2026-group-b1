@@ -27,7 +27,7 @@ row is one myth as told in one ancient source, plus 111 function
 claims recorded separately with their evidence. The loci are
 checked against the Greek and Latin texts in Perseus, and the
 audit asks how Theoi.com's god-centred structure makes some
-stories, especially those about mortals, harder to find.
+stories, especially those about mortals, harder to find
 
 - [Final data essay](rui-greek-mythology/data-essay.md)
 - [Dataset, code and documentation](rui-greek-mythology/README.md)
