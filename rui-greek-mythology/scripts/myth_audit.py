@@ -6,7 +6,7 @@ Usage (from the project folder):
     python scripts/myth_audit.py --refresh  # re-download Theoi pages instead of using the cache
 
 Outputs:
-    output/validation_report.txt   problems found in the two CSV files
+    output/validation_report.txt   problems found in the two CSV files 
     output/theoi_audit.csv         one row per version that has a Theoi page
     output/theoi_cache/            downloaded Theoi pages (so we only fetch each page once)
 """
@@ -456,3 +456,5 @@ def main():
 
 if __name__ == "__main__":
     main()
+
+
