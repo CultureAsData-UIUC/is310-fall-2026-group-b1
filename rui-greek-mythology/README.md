@@ -237,6 +237,6 @@ For the next stage, I would consider adjusting the function codebook because som
 
 ## 12. AI use statement
 
-I used Claude mainly for polishing, coding and checking errors. Including organizing the data that I collected into `myth_audit.py`, `verify_loci.py`, I ran both scripts and compared their output with the pages and passages. Also, I used AI to polish my writing for the README and the data essay. Since some of the output it gave me was inaccurate and basic, I made sure my idea and command were specific. Since my topic requires reflective and comprehensive content, I made sure that I checked and verified every output that AI gave me and decided which was relevant based on my knowledge through the project and which needed further research. 
+I used Claude mainly for polishing, coding and checking errors. Including organizing the data that I collected into `myth_audit.py`, `verify_loci.py`, I ran both scripts and compared their output with the pages and passages. Also, I used AI to polish my writing for the README and the data essay, mainly for grammar checks. Since some of the output it gave me was inaccurate and basic, I made sure my idea and command were specific. Since my topic requires reflective and comprehensive content, I made sure that I checked and verified every output that AI gave me and decided which was relevant based on my knowledge through the project and which needed further research. 
 
 
