@@ -14,7 +14,7 @@ I built a dataset of 72 versions of 50 punishment myths, each tied to one ancien
 
 ## Creating the Custom Dataset
 
-Narrowing my Milestone 1 topic, and separating evidence from interpretation, produced two design decisions.
+Narrowing my Milestone 1 topic and separating evidence from interpretation produced two design decisions.
 
 First, **one row is one version of a myth in one source**, not one myth. Niobe in Homer's *Iliad* and Niobe in Ovid's *Metamorphoses* are different rows, because they are doing different things. Buxton argues that Greek myths have to be read through the settings in which they were told, such as the household, the festival and the theatre.[^buxton] My `narrative_frame` field turns that argument into a column: is the story told by the poet, sung by a chorus, summarised in a handbook, or used by a character to persuade someone?
 
