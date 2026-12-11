@@ -1,15 +1,8 @@
-﻿---
-title: "How Popular are Certain Fairytales?"
-subtitle: "A study of five fairy-tale traditions and their modern book adaptations"
-author: "Anika"
-date: "2026-12-11"
-group: "B1"
-format:
-  html:
-    toc: true
-    code-fold: true
----
+# Reimagining Familiar Stories: Modern Fairy-Tale Retellings as Cultural Data
 
+*A study of five fairy-tale traditions and their modern book adaptations*
+
+**Author:** Anika | **Course:** IS 310 | **Date:** December 11, 2026 | **Group:** B1
 ## Introduction
 
 Fairy tales are often treated as familiar stories with established characters, plots, and lessons. However, these stories do not remain unchanged. Authors continue to reinterpret them by changing their settings, characters, conflicts, and messages. Some adaptations preserve recognizable plots, while others use a familiar character or idea to create an entirely different story. These changes raise an important question: **How do modern book retellings of highly visible and less visible fairy tales differ in themes, character changes, settings, and interpretations of their original stories?**
@@ -100,7 +93,7 @@ Ultimately, fairy tales are not fixed stories. They are part of an ongoing cultu
 
 ## Reproducibility and Reuse
 
-- **Group repository:** [Culture As Data UIUC â€” IS 310 Fall 2026, Group B1](https://github.com/CultureAsData-UIUC/is310-fall-2026-group-b1)
+- **Group repository:** [Culture As Data UIUC — IS 310 Fall 2026, Group B1](https://github.com/CultureAsData-UIUC/is310-fall-2026-group-b1)
 - **Individual project folder:** [anika-fairytales](https://github.com/CultureAsData-UIUC/is310-fall-2026-group-b1/tree/main/anika-fairytales)
 - **Custom dataset:** [fairytale_dataset.csv](data/fairytale_dataset.csv)
 - **Notebook and code:** [Analysis folder](analysis/) and [scripts folder](scripts/)
@@ -116,9 +109,4 @@ Joosen, Vanessa. *Critical and Creative Perspectives on Fairy Tales: An Intertex
 
 Parsons, Mackenzie A. *Once Upon a Time, Again: Exploring the Function of Fairy Tale Retellings*. Master's thesis, Brigham Young University, 2023.
 
-Tatar, Maria. "Why Fairy Tales Matter: The Performative and the Transformative." *Western Folklore* 69, no. 1 (2010): 55â€“64.
-
-
-
-
-
+Tatar, Maria. "Why Fairy Tales Matter: The Performative and the Transformative." *Western Folklore* 69, no. 1 (2010): 55–64.
