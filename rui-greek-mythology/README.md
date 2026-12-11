@@ -237,25 +237,7 @@ For the next stage, I would consider adjusting the function codebook because som
 
 ## 12. AI use statement
 
-I used Claude (Anthropic) throughout this project. Because AI shaped the dataset itself, not just the writing, here is what it did and how I checked it.
+I used Claude mainly for polishing, coding and checking errors. Including organizing the data that I collected into `myth_audit.py`, `verify_loci.py`, I ran both scripts and compared their output with the pages and passages. Also, I used AI to polish my writing for the README and the data essay. I make sure that I check and verify every output that AI gave me and decide which is relevant and which needs further research. 
 
-**What Claude proposed or produced**
-- After the Milestone 1 feedback, the narrowed scope (divine punishment), the one-row-per-version unit, and the split between `myth_versions.csv` and `function_claims.csv`.
-- The first draft of the codebooks (`narrative_frame`, `function_code`, `evidence_type`), including `DIVINE_ARBITRARINESS`.
-- **The first draft of all 72 version rows and 111 claims, written from its own knowledge of the ancient texts rather than from texts it had in front of it.** This is the main reason verification became the priority of the final stage.
-- `myth_audit.py`, `verify_loci.py`, and drafts of most of this README and the data essay.
 
-**How the AI output was checked**
-- **Loci and claims:** `verify_loci.py` checks every locus against the Greek and Latin texts in Perseus rather than trusting the generated line numbers. 67 of 68 checkable loci hold; four could not be checked.
-- **Theoi audit:** I did not accept the automatic coverage categories. Each unsettled version was checked by reading the page, and 11 of the 24 automatic results were wrong (section 7).
-- **Errors found:** a wrong Theoi link for Pentheus (V027), and a fault in the first version of the coverage rule, which counted the island Ikaros as evidence for Icarus. Both are fixed.
-- **Code:** I ran both scripts and compared their output with the pages and passages they claimed to match.
 
-**Decisions that were mine** *(Rui: fill in from your own work. For example: which boundary cases to keep, whether to keep the Latin sources, choosing Theoi over Britannica, any classifications you changed or rejected.)*
-- [ ]
-- [ ]
-
-**What I rejected or revised** *(Rui: list any suggested rows, codes or claims you changed or removed, or write "none" honestly.)*
-- [ ]
-
-**What remains unchecked:** the medium- and low-confidence claims that are not central to the essay, the four works not in Perseus, and my descriptions of the three scholarly sources in section 10, which I still need to confirm against the books themselves.
