@@ -1,7 +1,13 @@
 ---
 title: "From Folklore to Data: Exploring Supernatural Motifs in The Arabian Nights"
+subtitle: "Narrative events, motif classification, and cultural context"
 author: "Vanisha Narasimhan"
-format: html
+date: "2026-12-12"
+group: "B1"
+format:
+  html:
+    toc: true
+    code-fold: true
 ---
 
 ## Introduction
@@ -10,7 +16,7 @@ Folklore is an important way that stories, beliefs, and traditions are passed do
 
 I narrowed my project to selected narrative events in Andrew Lang's English adaptation of *The Arabian Nights*. My research question became: How can folklore be transformed into structured data for comparative analysis while preserving narrative context, cultural meaning, and interpretive uncertainty? To explore this question, I created a dataset of 60 events and compared a smaller sample with an existing folklore motif catalogue. My main argument is that structured categories make patterns easier to study, but those patterns need to be interpreted alongside the original narrative and the decisions that produced the data.
 
-## Custom dataset: Sources and methodology
+## Creating the Custom Dataset
 
 My primary source is Andrew Lang's 1898 edition of *The Arabian Nights Entertainments*, available through Project Gutenberg. The dataset documents this English adaptation, which follows a translation pathway through Antoine Galland's French edition. It does not represent an original oral performance or every version of the collection. Paulo Lemos Horta (2017) examines the contributions of storytellers and collaborators whose roles were often overlooked in the history of the *Arabian Nights*. His work helps explain why identifying an edition and its translation history matters. A published version is the result of decisions made by multiple people, not a direct record of an entire culture.
 
@@ -18,11 +24,11 @@ I used a narrative event as the unit of analysis. Each row represents an action 
 
 The original dataset contained 20 columns, including the event summary, motif, actor type, supernatural role, edition information, and source reference. The revised dataset contains 25 columns. I retained the original event identifiers and detailed classifications while adding broader categories, event order, and notes about uncertainty. The source references use HTML line locators rather than printed page numbers. They are useful starting points, but they may change when the text is displayed differently. The revised file also distinguishes earlier verification claims from the status of the current review. Independent passage verification remains unfinished.
 
-## Revising the categories and analyzing the data
+### Revising the categories and analyzing the data
 
 One challenge was deciding how detailed the motif categories should be. The original dataset contained 45 distinct motif labels across only 60 events. Although these labels captured differences between actions, many appeared only once. This made it difficult to identify larger patterns. Following instructor feedback, I retained the detailed labels as `specific_motif` and added a `broad_motif` field. The accompanying codebook maps the 45 specific labels to eight broader categories.
 
-The Python notebook uses pandas to inspect the dataset, count categories, check record identifiers, and compare the story sections. It also uses matplotlib to create visualizations. The revised classification produced the following distribution.
+The [Python notebook](notebooks/analyze.ipynb) uses pandas to inspect the dataset, count categories, check record identifiers, and compare the story sections. It also uses matplotlib to create visualizations. The revised classification produced the following distribution.
 
 | Broad motif | Events |
 |---|---:|
@@ -35,23 +41,23 @@ The Python notebook uses pandas to inspect the dataset, count categories, check 
 | Ordinary narrative context | 5 |
 | Help or protection | 4 |
 
-![Distribution of broad motifs across the 60 selected events.](broad_motifs.png)
+![Distribution of broad motifs across the 60 selected events.](images/broad_motifs.png)
 
 Mercy, bargaining, and transformation account for 31 of the 60 events. This was interesting because the project initially focused on supernatural beings, but many of the selected actions involve negotiation and relationships between characters. However, these results depend on the codebook. For example, JN019 describes the genius granting a delay. It is classified as mercy, although it could also be understood as part of a bargain. Assigning one primary category makes counting easier but does not remove this ambiguity.
 
 Another important revision involved the field `jinn_explicit`. Its original definition described the primary actor rather than everyone involved in an event. The revised dataset separates `primary_actor_is_jinn` from `jinn_present`. Twelve events identify the genius as the primary actor, while the provisional presence coding identifies 21 events as yes, 32 as no, and seven as uncertain. For example, JN018 describes a human merchant requesting additional time from the genius. The merchant is the primary actor, but the genius participates in the encounter. This shows how an unclear field definition can change the interpretation of a count.
 
-![Order of broad motifs within each named story section.](motif_sequence.png)
+![Order of broad motifs within each named story section.](images/motif_sequence.png)
 
 The sequence visualization provides another way to examine the data. Instead of treating every event as unrelated, it displays the order of categories within each section. Martin Paul Eve (2019) demonstrates how computational methods can support detailed analysis of a single literary work, including differences between editions. This approach is relevant to my project because the purpose of the notebook is not to replace reading the stories. It is to identify patterns that can guide a return to specific passages.
 
-## Audit of existing folklore data
+## Auditing Existing Culture as Data
 
 For the existing-data audit, I used the public English motif list from Yuri Berezkin and Eugene Duvakin's analytical catalogue of folklore and mythological motifs. The catalogue organizes recurring patterns across narrative traditions. I also examined the separate Folklore Database interface, which provides English translations and additional metadata. Its translation warnings and restricted access to individual narratives limit what I can establish from the public descriptions alone.
 
-My audit compares 15 deliberately selected events with candidate catalogue motifs. The sample includes different kinds of actions, such as transformation, bargaining, deception, and ordinary travel. The comparison records event identifiers, search cues, catalogue identifiers, paraphrased descriptions, match labels, and explanations. An exact match means that the event fits a central element of the catalogue motif. A partial match indicates a meaningful similarity with an important difference. Ambiguous means the available evidence is insufficient, while absent means that the bounded review did not establish a defensible match. These labels were assigned manually rather than generated automatically by the notebook.
+My audit compares 15 deliberately selected events with candidate catalogue motifs. The sample includes different kinds of actions, such as transformation, bargaining, deception, and ordinary travel. The [audit dataset](data/folklore_audit.csv) records event identifiers, search cues, catalogue identifiers, paraphrased descriptions, match labels, and explanations. An exact match means that the event fits a central element of the catalogue motif. A partial match indicates a meaningful similarity with an important difference. Ambiguous means the available evidence is insufficient, while absent means that the bounded review did not establish a defensible match. These labels were assigned manually rather than generated automatically by the notebook.
 
-![Results of the comparison of 15 selected events with public catalogue descriptions.](audit_comparison.png)
+![Results of the comparison of 15 selected events with public catalogue descriptions.](images/audit_comparison.png)
 
 The audit produced four exact matches, five partial matches, two ambiguous matches, and four cases where no match was established. Eleven of the 15 events therefore did not receive an exact label. This is not a measure of the catalogue's overall accuracy or coverage because the sample was small and deliberately selected.
 
@@ -61,17 +67,33 @@ A different example is JN018, where the merchant asks for a year of grace. The c
 
 Hans-Jörg Uther (2024) explains in his revised international folktale catalogue introduction that classification systems have historical and geographic limits. His discussion provides useful context for this audit: a catalogue is a research tool shaped by its scope and selection rules, rather than a complete representation of every narrative tradition. My comparison does not determine which system is correct. Instead, it shows that each system preserves different aspects of a story.
 
-## Synthesis, limitations, and reuse
+## What the Datasets Reveal Together
 
 The most important lesson from this project is that creating cultural data involves interpretation at every stage. Decisions about where an event begins, which character is central, and how a motif should be classified all affect the results. The broader categories make the dataset easier to analyze, but they also reduce some of the distinctions captured by the original labels. Keeping both fields makes these decisions visible.
 
 This connects to my group's principle of preserving cultural context. I intentionally left the `cultural_meaning` field empty because I did not have an attributed scholarly interpretation for each event. A researcher-defined motif should not be presented as a belief shared by an entire community. The catalogue also cannot establish cultural equivalence simply because two stories share a similar pattern.
 
+## Limits, Ethics, and Uncertainty
+
 The project has several limitations. It uses one English adaptation, the story sections contain unequal numbers of events, and some inherited supernatural role labels need further review. The original passages still need independent checking, and the audit does not compare complete catalogue narratives or verify the English descriptions against Russian originals. The notebooks check structural consistency and summarize classifications, but they cannot establish literary or historical accuracy.
 
-For future reuse, readers should retain the event identifiers, edition information, source references, codebook, and uncertainty notes. The data and notebooks are intended to be available through the [group GitHub repository](https://github.com/CultureAsData-UIUC/is310-fall-2026-group-b1/tree/main). The repository license should govern reuse of the original coding, and users should check the rights of external sources separately. Future work could compare a second documented edition or add attributed interpretations for a small number of events. Overall, this project taught me that computation is most useful when it helps readers ask better questions about stories rather than treating the data as a replacement for them.
+AI assistance was used to propose the revised motif groupings, presence labels, audit comparisons, and essay draft. The notebooks check the structure and consistency of these proposed classifications, but they do not independently verify the literary passages or establish that a match is correct. The classifications and first-person reflection still require my review before submission.
 
-## References
+## Conclusion
+
+For future reuse, readers should retain the event identifiers, edition information, source references, codebook, and uncertainty notes. Future work could compare a second documented edition or add attributed interpretations for a small number of events. Overall, this project taught me that computation is most useful when it helps readers ask better questions about stories rather than treating the data as a replacement for them.
+
+## Reproducibility and Reuse
+
+- **Group repository:** [IS310 Fall 2026, Group B1](https://github.com/CultureAsData-UIUC/is310-fall-2026-group-b1/tree/main)
+- **Custom dataset:** [supernatural_folklore.csv](data/supernatural_folklore.csv) and [motif codebook](data/motif_codebook.csv)
+- **Audit dataset:** [folklore_audit.csv](data/folklore_audit.csv)
+- **Notebook and code:** [Custom analysis](notebooks/analyze.ipynb) and [audit analysis](notebooks/audit.ipynb)
+- **Documentation:** [README](README.md), [dataset documentation](documentation/dataset_documentation.md), and [audit documentation](documentation/audit_documentation.md)
+- **License and reuse conditions:** The group repository license governs original project materials once confirmed. No separate license is asserted for external sources. Retain attribution, edition information, event identifiers, and uncertainty notes; do not treat the categories as culturally attributed meanings.
+- **Suggested citation:** Narasimhan, Vanisha. 2026. “From Folklore to Data: Exploring Supernatural Motifs in The Arabian Nights.” IS310: Culture as Data, Group B1, University of Illinois Urbana-Champaign. Data essay and accompanying datasets.
+
+## Works Cited
 
 Berezkin, Yuri, and Eugene Duvakin. *Thematic Classification and Distribution of Folklore and Mythological Motifs by Area: Analytical Catalogue*. [Public English motif list](https://www.ruthenia.ru/folklore/berezkin/eng.html).
 
