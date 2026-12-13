@@ -26,6 +26,8 @@ open_library_data = response.json()
 with open("open_library_data.json", "w", encoding="utf-8") as file:
     json.dump(open_library_data, file, indent = 4)
 
+print(open_library_data.get("numFound"))
+
 
 #for book in response.get("docs", []):
     #editon_cover = book.get("docs",  {}).get("edition", {}).get("docs", {}).get("cover")
