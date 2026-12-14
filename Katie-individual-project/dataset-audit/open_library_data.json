@@ -1002,6 +1002,33 @@
         },
         {
             "author_name": [
+                "\u038c\u03bc\u03b7\u03c1\u03bf\u03c2",
+                "Andrew Lang",
+                "S. H. Butcher",
+                "S. H. Butcher",
+                "S. H. Butcher",
+                "Samuel Henry Butcher",
+                "Andrew Homer",
+                "Samuel Butcher",
+                "Homer Iliad",
+                "S. H. Butcher"
+            ],
+            "key": "/works/OL24351389W",
+            "title": "The Odyssey of Homer, Done Into English Prose by S.H. Butcher and A. Lang",
+            "editions": {
+                "numFound": 12,
+                "start": 0,
+                "numFoundExact": true,
+                "docs": [
+                    {
+                        "key": "/books/OL51592805M",
+                        "title": "Odyssey"
+                    }
+                ]
+            }
+        },
+        {
+            "author_name": [
                 "\u038c\u03bc\u03b7\u03c1\u03bf\u03c2"
             ],
             "key": "/works/OL29609570W",
@@ -1032,33 +1059,6 @@
                     {
                         "key": "/books/OL54875180M",
                         "title": "Iliad and Odyssey"
-                    }
-                ]
-            }
-        },
-        {
-            "author_name": [
-                "\u038c\u03bc\u03b7\u03c1\u03bf\u03c2",
-                "Andrew Lang",
-                "S. H. Butcher",
-                "S. H. Butcher",
-                "S. H. Butcher",
-                "Samuel Henry Butcher",
-                "Andrew Homer",
-                "Samuel Butcher",
-                "Homer Iliad",
-                "S. H. Butcher"
-            ],
-            "key": "/works/OL24351389W",
-            "title": "The Odyssey of Homer, Done Into English Prose by S.H. Butcher and A. Lang",
-            "editions": {
-                "numFound": 12,
-                "start": 0,
-                "numFoundExact": true,
-                "docs": [
-                    {
-                        "key": "/books/OL51592805M",
-                        "title": "Odyssey"
                     }
                 ]
             }
