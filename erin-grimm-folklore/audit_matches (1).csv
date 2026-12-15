@@ -1,0 +1,51 @@
+khm_number,custom_title,kaggle_title,kaggle_row_id,match_status
+1,The Frog King,THE FROG-PRINCE,11,alternative_title_match
+2,Cat and Mouse in Partnership,CAT AND MOUSE IN PARTNERSHIP,12,normalized_title_match
+3,Mary's Child,,,unmatched
+4,The Story of a Boy Who Went Forth to Learn Fear,THE STORY OF THE YOUTH WHO WENT FORTH TO LEARN WHAT FEAR WAS,58,alternative_title_match
+5,The Wolf and the Seven Young Kids,THE WOLF AND THE SEVEN LITTLE KIDS,37,alternative_title_match
+6,Faithful Johannes,,,unmatched
+7,The Good Bargain,,,unmatched
+8,The Strange Musician,,,unmatched
+9,The Twelve Brothers,,,unmatched
+10,The Pack of Scoundrels,,,unmatched
+11,Little Brother and Little Sister,,,unmatched
+12,Rapunzel,RAPUNZEL,15,normalized_title_match
+13,The Three Little Men in the Woods,,,unmatched
+14,The Three Spinning Women,,,unmatched
+15,Hansel and Gretel,HANSEL AND GRETEL,18,normalized_title_match
+16,The Three Snake-Leaves,,,unmatched
+17,The White Snake,THE WHITE SNAKE,36,normalized_title_match
+18,"Straw, Coal, and Bean","THE STRAW, THE COAL, AND THE BEAN",5,alternative_title_match
+19,The Fisherman and His Wife,THE FISHERMAN AND HIS WIFE,9,normalized_title_match
+20,The Brave Little Tailor,THE VALIANT LITTLE TAILOR,17,alternative_title_match
+21,Cinderella,ASHPUTTEL,35,alternative_title_match
+22,The Riddle,,,unmatched
+23,"The Mouse, the Bird, and the Sausage","THE MOUSE, THE BIRD, AND THE SAUSAGE",19,normalized_title_match
+24,Frau Holle,MOTHER HOLLE,20,alternative_title_match
+25,The Seven Ravens,THE SEVEN RAVENS,55,normalized_title_match
+26,Little Red Cap,LITTLE RED-CAP [LITTLE RED RIDING HOOD],21; 22,segmentation_issue
+27,The Bremen Town Musicians,THE TRAVELLING MUSICIANS,3,alternative_title_match
+28,The Singing Bone,,,unmatched
+29,The Devil with the Three Golden Hairs,,,unmatched
+30,Little Louse and Little Flea,,,unmatched
+31,The Girl without Hands,,,unmatched
+32,Clever Hans,CLEVER HANS,42,normalized_title_match
+33,The Three Languages,THE THREE LANGUAGES,43,normalized_title_match
+34,Clever Elsie,CLEVER ELSIE,33,normalized_title_match
+35,The Tailor in Heaven,,,unmatched
+36,"Table-Be-Set, Gold-Donkey, and Cudgel-out-of-the-Sack",,,unmatched
+37,Thumbthick,TOM THUMB,24,alternative_title_match
+38,Mrs. Fox's Wedding,THE WEDDING OF MRS FOX,56,alternative_title_match
+39,The Elves,THE ELVES AND THE SHOEMAKER,39,partial_match
+40,The Robber Bridegroom,THE ROBBER BRIDEGROOM,23,normalized_title_match
+41,Herr Korbes,,,unmatched
+42,The Godfather,,,unmatched
+43,Frau Trude,,,unmatched
+44,Godfather Death,,,unmatched
+45,Thumbling's Travels,,,unmatched
+46,Fitcher's Bird,,,unmatched
+47,The Juniper Tree,THE JUNIPER-TREE,40,normalized_title_match
+48,Old Sultan,OLD SULTAN,4,normalized_title_match
+49,The Six Swans,,,unmatched
+50,Little Brier-Rose,BRIAR ROSE,6,alternative_title_match
