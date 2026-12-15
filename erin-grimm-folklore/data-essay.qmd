@@ -1,0 +1,41 @@
+
+---
+title: "Constructing German Folklore"
+subtitle: "Cultural Identity and the Limitations of Cultural Data"
+author: "Erin Chon"
+date: "2026-12-14"
+group: "B1"
+format:
+  html:
+    toc: true
+    code-fold: true
+---
+
+## Introduction
+
+
+## Creating the Custom Dataset
+
+
+## Auditing Existing Culture as Data
+
+
+## What the Datasets Reveal Together
+
+
+## Limits, Ethics, and Uncertainty
+
+
+## Conclusion
+
+
+## Reproducibility and Reuse
+
+- **Group repository:**
+- **Custom dataset:**
+- **Notebook and code:**
+- **Documentation:**
+- **License and reuse conditions:**
+- **Suggested citation:**
+
+## Works Cited
