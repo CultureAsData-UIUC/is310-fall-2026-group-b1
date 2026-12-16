@@ -14,7 +14,9 @@ The project also includes Python scripts for dataset
 creation and validation, documentation, an audit plan,
 and a reflection.
 
-[View Erin's Milestone 2 Project](erin-grimm-folklore/README.md)
+- [Final Data Essay](./erin-grimm-folklore/data-essay.md)
+- [Final Custom Dataset](./erin-grimm-folklore/grimm_folklore_final.csv)
+- [Project Documentation](./erin-grimm-folklore/README.md)
 
 ### Rui Yang — Greek Myths of Divine Punishment in Greek and Roman Sources
 
