@@ -1,4 +1,4 @@
-## Milestone 2: Individual Datasets and Audit Plans
+## Milestone 4: Final Project Submission
 
 ### Erin Chon — German Folklore and National Identity
 
