@@ -33,3 +33,21 @@ stories, especially those about mortals, harder to find
 
 - [Final data essay](rui-greek-mythology/data-essay.md)
 - [Dataset, code and documentation](rui-greek-mythology/README.md)
+
+
+## License and Reuse Guidelines
+
+- Cite the original creators when reusing datasets,
+  documentation, or research findings.
+- Preserve source citations, historical context, and
+  documented uncertainties.
+- Clearly identify any modifications made to the data.
+- Avoid presenting uncertain cultural classifications
+  as definitive historical facts.
+- Respect the original copyright and licensing conditions
+  of third-party cultural materials.
+- Consult individual project documentation before
+  reusing specific datasets.
+
+See our [Repository License](LICENSE.md) for further details.
+
