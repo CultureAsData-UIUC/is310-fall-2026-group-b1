@@ -206,7 +206,7 @@ AI tool: OpenAI, ChatGPT, Fall 2026.
 
 ## Project Files
 
-- [Final Data Essay](data-essay.qmd)
+- [Final Data Essay](data-essay.md)
 - [Final Custom Dataset](grimm_folklore_final.csv)
 - [Original Custom Dataset](grimm_folklore_dataset.csv)
 - [Dataset Construction Notebook](Grimm_Folklore_Dataset.ipynb)
