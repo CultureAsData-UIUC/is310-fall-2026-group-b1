@@ -12,11 +12,14 @@ url = "https://openlibrary.org"
 
 search_params = {
     "q": "Iliad, Odyssey",
-    "fields": "key, title, author_name, editions,",
-    "format": "json"
+    "fields": "key,title,author_name,editions",
+    "format": "json",
+    "page": 1,
+    "limit": 50
 }
 
-search_response = requests.get(url + "/search.json", params=search_params, headers=HEADERS)
+search_response = requests.get(url + "/search.json", params=search_params, headers=HEADERS, timeout=60)
+print(search_response.url)
 if search_response.status_code != 200:
     raise RuntimeError(f"Search API request failed: {search_response.status_code}")
 print(search_response.text)
@@ -49,7 +52,12 @@ for ol_string in olids:
     image_response = requests.get(image_url + ol_string + "-S.jpg", headers=HEADERS)
     if image_response.status_code != 200:
         raise RuntimeError(f"Image API request failed: {image_response.status_code}")
-    print(image_response.text)
+print(image_response.text)
+
+open_library_covers = image_response.json()
+
+with open("open_library_covers.json", "w", encoding="utf-8") as file:
+    json.dump(open_library_covers, file, indent = 4)
 
 #for key in work_key_list, edition_key_list:
 #    split_keys = key.split(key)
