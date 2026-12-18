@@ -151,7 +151,7 @@ for work_key in work_key_list:
                 "source_works": [] if is_edition else [source_work],
                 # One edition can have several covers. Save URLs, not images.
                 "covers": [{"cover_id": cover_id,
-                            "cover_image": f"https://covers.openlibrary.org/b/id/{cover_id}-L.jpg?default=false"}
+                            "cover_image": f"https://covers.openlibrary.org/b/id/{cover_id}-S.jpg?default=false"}
                            for cover_id in edition.get("covers", [])
                            if type(cover_id) is int and cover_id > 0],
             }
