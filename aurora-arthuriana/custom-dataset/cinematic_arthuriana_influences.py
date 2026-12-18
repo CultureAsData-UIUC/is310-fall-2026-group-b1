@@ -18,7 +18,6 @@ relationship types:
  - Inspiration = cyan
  - Continuation (i.e. same series) = black
 
-
 '''
 
 # Nodes
