@@ -1,4 +1,4 @@
-claim_id,version_id,function_code,claim,evidence_type,evidence_locus,interpreter,confidence,contested,alternative_reading
+claim id,version id,function code,claim,evidence type,evidence locus,interpreter,confidence,contested,alternative reading
 C001,V001,ETIOLOGY,Explains why humans burn bones for the gods and keep the meat,explicit_in_text,Theogony 556–557,source text,high,no,
 C002,V001,ETIOLOGY,The Mekone story sets up the basic order of Greek animal sacrifice,scholarly,Vernant in Detienne and Vernant 1989,Vernant 1989,high,no,
 C003,V001,MORTAL_LIMITS,Teaches that no one can outwit Zeus,explicit_in_text,Theogony 613–616,source text,high,no,

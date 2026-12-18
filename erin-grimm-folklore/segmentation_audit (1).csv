@@ -1,0 +1,2 @@
+khm_number,title,original_row_ids,corrected_row_id,original_word_count,corrected_word_count,words_recovered,percentage_increase,issue,reference
+26,Little Red Cap,21; 22,21,1086,1378,292,26.89,Additional episode separated into another row,https://www.gutenberg.org/ebooks/2591

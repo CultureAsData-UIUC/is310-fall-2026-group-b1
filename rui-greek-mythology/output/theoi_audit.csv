@@ -1,4 +1,4 @@
-version_id,myth,source,theoi_page,author_cited,work_cited,locus_match,myth_mentions,cited_as
+version id,myth,source,theoi page,author cited,work cited,locus match,myth mentions,cited as
 V001,Prometheus,"Hesiod, Theogony 507–616",Titan/TitanPrometheus.html,yes,yes,yes,425," | 507 | 507, | 511"
 V002,Prometheus,"Hesiod, Works and Days 42–58",Titan/TitanPrometheus.html,yes,yes,yes,425, | 42
 V003,Prometheus,"[Aeschylus], Prometheus Bound whole play (esp. 1–87)",Titan/TitanPrometheus.html,yes,yes,no,425, | 1 | 106 | 115 | 168 | 18 | 200 | 211 | 228 | 249 | 257 | 309 | 399 | 439 | 441 | 482 | 511 | 545 | 555 | 612 | 622 | 
@@ -17,7 +17,7 @@ V021,Polyphemus,"Homer, Odyssey 9.105–566",Gigante/GigantePolyphemos.html,yes,
 V024,Actaeon,"Euripides, Bacchae 337–340",Olympios/ArtemisWrath.html,yes,yes,no,29,"230, 340"
 V025,Actaeon,"Ovid, Metamorphoses 3.138–252",Olympios/ArtemisWrath.html,yes,yes,yes,29, | 3. 138 | 6. 146
 V026,Actaeon,"Apollodorus, Library 3.4.4",Olympios/ArtemisWrath.html,yes,yes,yes,29, | 1. 22 | 1. 25 | 1. 53 | 3. 30 | 3. 46
-V027,Pentheus,"Euripides, Bacchae whole play (esp. 1–63)",Olympios/DionysosWrath.html,yes,no,n/a,12,
+V027,Pentheus,"Euripides, Bacchae whole play (esp. 1–63)",Olympios/DionysosWrath2.html,yes,yes,no,135," | , | . | 1275 | 215 | 23 | 25 | 345 | 435 | 615 | 780 | 990"
 V028,Lycurgus,"Homer, Iliad 6.130–140",Heros/Lykourgos.html,yes,yes,yes,37," | 6. 129 | 6.129,"
 V029,Bellerophon,"Homer, Iliad 6.155–205",Heros/Bellerophontes.html,yes,yes,yes,113," | 16. 327 | 6. 144 | 6.154 | 6.154,"
 V030,Bellerophon,"Pindar, Isthmian 7 43–48",Heros/Bellerophontes.html,yes,yes,yes,113,. 44

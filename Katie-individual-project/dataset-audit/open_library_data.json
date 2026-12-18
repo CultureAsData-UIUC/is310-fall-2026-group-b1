@@ -1,0 +1,914 @@
+{
+    "numFound": 425,
+    "start": 0,
+    "numFoundExact": true,
+    "num_found": 425,
+    "documentation_url": "https://openlibrary.org/dev/docs/api/search",
+    "q": "Iliad, Odyssey",
+    "offset": null,
+    "docs": [
+        {
+            "author_name": [
+                "\u1f4d\u03bc\u03b7\u03c1\u03bf\u03c2"
+            ],
+            "key": "/works/OL61982W",
+            "title": "\u1f48\u03b4\u03cd\u03c3\u03c3\u03b5\u03b9\u03b1",
+            "editions": {
+                "numFound": 1068,
+                "start": 0,
+                "numFoundExact": true,
+                "docs": [
+                    {
+                        "key": "/books/OL17965931M",
+                        "title": "The Iliad"
+                    }
+                ]
+            }
+        },
+        {
+            "author_name": [
+                "\u1f4d\u03bc\u03b7\u03c1\u03bf\u03c2"
+            ],
+            "key": "/works/OL61981W",
+            "title": "\u1f38\u03bb\u03b9\u03ac\u03c2",
+            "editions": {
+                "numFound": 1084,
+                "start": 0,
+                "numFoundExact": true,
+                "docs": [
+                    {
+                        "key": "/books/OL23305853M",
+                        "title": "The Iliad and Odyssey of Homer."
+                    }
+                ]
+            }
+        },
+        {
+            "author_name": [
+                "\u038c\u03bc\u03b7\u03c1\u03bf\u03c2"
+            ],
+            "key": "/works/OL15103313W",
+            "title": "Iliad and Odyssey boxed set",
+            "editions": {
+                "numFound": 1,
+                "start": 0,
+                "numFoundExact": true,
+                "docs": [
+                    {
+                        "key": "/books/OL7362347M",
+                        "title": "Iliad and Odyssey boxed set"
+                    }
+                ]
+            }
+        },
+        {
+            "author_name": [
+                "Marcia Williams"
+            ],
+            "key": "/works/OL551246W",
+            "title": "The Iliad and the Odyssey",
+            "editions": {
+                "numFound": 2,
+                "start": 0,
+                "numFoundExact": true,
+                "docs": [
+                    {
+                        "key": "/books/OL9504277M",
+                        "title": "Iliad and the Odyssey"
+                    }
+                ]
+            }
+        },
+        {
+            "author_name": [
+                "Robert Fagles"
+            ],
+            "key": "/works/OL17509269W",
+            "title": "Aeneid Odyssey Iliad",
+            "editions": {
+                "numFound": 1,
+                "start": 0,
+                "numFoundExact": true,
+                "docs": [
+                    {
+                        "key": "/books/OL26097529M",
+                        "title": "Aeneid Odyssey Iliad"
+                    }
+                ]
+            }
+        },
+        {
+            "author_name": [
+                "Homer"
+            ],
+            "key": "/works/OL45172226W",
+            "title": "Iliad Odyssey",
+            "editions": {
+                "numFound": 1,
+                "start": 0,
+                "numFoundExact": true,
+                "docs": [
+                    {
+                        "key": "/books/OL61595303M",
+                        "title": "Iliad Odyssey"
+                    }
+                ]
+            }
+        },
+        {
+            "author_name": [
+                "Hy\u014fn-se Yi"
+            ],
+            "key": "/works/OL37225927W",
+            "title": "\uc77c\ub9ac\uc544\ub4dc\uc624\ub527\uc138\uc774",
+            "editions": {
+                "numFound": 1,
+                "start": 0,
+                "numFoundExact": true,
+                "docs": [
+                    {
+                        "key": "/books/OL50187024M",
+                        "title": "\uc77c\ub9ac\uc544\ub4dc\uc624\ub527\uc138\uc774"
+                    }
+                ]
+            }
+        },
+        {
+            "author_name": [
+                "Core Knowledge Foundation"
+            ],
+            "key": "/works/OL36725505W",
+            "title": "CKLA G6 U3 the Iliad, Odyssey, and Other Greek Stories",
+            "editions": {
+                "numFound": 4,
+                "start": 0,
+                "numFoundExact": true,
+                "docs": [
+                    {
+                        "key": "/books/OL49605760M",
+                        "title": "CKLA G6 U3 the Iliad, Odyssey, and Other Greek Stories"
+                    }
+                ]
+            }
+        },
+        {
+            "author_name": [
+                "W. Lucas Collins",
+                "Homer Odyssey English"
+            ],
+            "key": "/works/OL12818091W",
+            "title": "Homer",
+            "editions": {
+                "numFound": 29,
+                "start": 0,
+                "numFoundExact": true,
+                "docs": [
+                    {
+                        "key": "/books/OL25455249M",
+                        "title": "Homer"
+                    }
+                ]
+            }
+        },
+        {
+            "author_name": [
+                "Henry Dunbar"
+            ],
+            "key": "/works/OL4606316W",
+            "title": "A complete concordance to the Odyssey and Hymns of Homer",
+            "editions": {
+                "numFound": 10,
+                "start": 0,
+                "numFoundExact": true,
+                "docs": [
+                    {
+                        "key": "/books/OL23377042M",
+                        "title": "A complete concordance to the Odyssey and Hymns of Homer."
+                    }
+                ]
+            }
+        },
+        {
+            "author_name": [
+                "\u1f4d\u03bc\u03b7\u03c1\u03bf\u03c2"
+            ],
+            "key": "/works/OL61971W",
+            "title": "Opera",
+            "editions": {
+                "numFound": 29,
+                "start": 0,
+                "numFoundExact": true,
+                "docs": [
+                    {
+                        "key": "/books/OL36029378M",
+                        "title": "Iliad and the Odyssey"
+                    }
+                ]
+            }
+        },
+        {
+            "author_name": [
+                "Hy\u014fn-se Yi"
+            ],
+            "key": "/works/OL42201937W",
+            "title": "\uc77c\ub9ac\uc544\ub4dc\uc624\ub527\uc138\uc774 II",
+            "editions": {
+                "numFound": 1,
+                "start": 0,
+                "numFoundExact": true,
+                "docs": [
+                    {
+                        "key": "/books/OL57252451M",
+                        "title": "\uc77c\ub9ac\uc544\ub4dc\uc624\ub527\uc138\uc774 II"
+                    }
+                ]
+            }
+        },
+        {
+            "author_name": [
+                "Stella Lagakos"
+            ],
+            "key": "/works/OL31060721W",
+            "title": "Student Copy of Iliad, Odyssey",
+            "editions": {
+                "numFound": 1,
+                "start": 0,
+                "numFoundExact": true,
+                "docs": [
+                    {
+                        "key": "/books/OL42656762M",
+                        "title": "Student Copy of Iliad, Odyssey"
+                    }
+                ]
+            }
+        },
+        {
+            "key": "/works/OL24397575W",
+            "title": "Classical Myth & Iliad&odyssey Pkg",
+            "editions": {
+                "numFound": 1,
+                "start": 0,
+                "numFoundExact": true,
+                "docs": [
+                    {
+                        "key": "/books/OL32311713M",
+                        "title": "Classical Myth & Iliad&odyssey Pkg"
+                    }
+                ]
+            }
+        },
+        {
+            "author_name": [
+                "Alfred John Church"
+            ],
+            "key": "/works/OL5215811W",
+            "title": "The Odyssey of Homer",
+            "editions": {
+                "numFound": 43,
+                "start": 0,
+                "numFoundExact": true,
+                "docs": [
+                    {
+                        "key": "/books/OL25311246M",
+                        "title": "The story of the Odyssey"
+                    }
+                ]
+            }
+        },
+        {
+            "author_name": [
+                "\u1f4d\u03bc\u03b7\u03c1\u03bf\u03c2"
+            ],
+            "key": "/works/OL40355225W",
+            "title": "Iliad and the Odyssey",
+            "editions": {
+                "numFound": 24,
+                "start": 0,
+                "numFoundExact": true,
+                "docs": [
+                    {
+                        "key": "/books/OL24348129M",
+                        "title": "The Iliad and Odyssey"
+                    }
+                ]
+            }
+        },
+        {
+            "author_name": [
+                "Henry Dunbar"
+            ],
+            "key": "/works/OL4606315W",
+            "title": "A complete concordance to the Odyssey and Hymns of Homer, to which is added a concordance to the parallel passages in the Iliad, Odyssey, and Hymns",
+            "editions": {
+                "numFound": 2,
+                "start": 0,
+                "numFoundExact": true,
+                "docs": [
+                    {
+                        "key": "/books/OL7096188M",
+                        "title": "A complete concordance to the Odyssey and Hymns of Homer, to which is added a concordance to the parallel passages in the Iliad, Odyssey, and Hymns."
+                    }
+                ]
+            }
+        },
+        {
+            "author_name": [
+                "\u038c\u03bc\u03b7\u03c1\u03bf\u03c2"
+            ],
+            "key": "/works/OL20123697W",
+            "title": "The Iliad & the Odyssey",
+            "editions": {
+                "numFound": 2,
+                "start": 0,
+                "numFoundExact": true,
+                "docs": [
+                    {
+                        "key": "/books/OL27380233M",
+                        "title": "The Iliad & The Odyssey"
+                    }
+                ]
+            }
+        },
+        {
+            "author_name": [
+                "W. Lucas Collins"
+            ],
+            "key": "/works/OL7705531W",
+            "title": "Homer",
+            "editions": {
+                "numFound": 5,
+                "start": 0,
+                "numFoundExact": true,
+                "docs": [
+                    {
+                        "key": "/books/OL7061882M",
+                        "title": "Homer."
+                    }
+                ]
+            }
+        },
+        {
+            "author_name": [
+                "Alfred John Church"
+            ],
+            "key": "/works/OL5215798W",
+            "title": "The children's Iliad",
+            "editions": {
+                "numFound": 30,
+                "start": 0,
+                "numFoundExact": true,
+                "docs": [
+                    {
+                        "key": "/books/OL6988594M",
+                        "title": "The Iliad for boys and girls"
+                    }
+                ]
+            }
+        },
+        {
+            "author_name": [
+                "John Osander"
+            ],
+            "key": "/works/OL9860860W",
+            "title": "Call Me Kick!",
+            "editions": {
+                "numFound": 1,
+                "start": 0,
+                "numFoundExact": true,
+                "docs": [
+                    {
+                        "key": "/books/OL12308750M",
+                        "title": "Call Me Kick!"
+                    }
+                ]
+            }
+        },
+        {
+            "author_name": [
+                "\u038c\u03bc\u03b7\u03c1\u03bf\u03c2"
+            ],
+            "key": "/works/OL15103425W",
+            "title": "Odyssey, The/Iliad, The boxed set",
+            "editions": {
+                "numFound": 2,
+                "start": 0,
+                "numFoundExact": true,
+                "docs": [
+                    {
+                        "key": "/books/OL7642496M",
+                        "title": "Odyssey, The/Iliad, The boxed set (Penguin Classics)"
+                    }
+                ]
+            }
+        },
+        {
+            "author_name": [
+                "\u038c\u03bc\u03b7\u03c1\u03bf\u03c2"
+            ],
+            "key": "/works/OL40502317W",
+            "title": "Iliad and the Odyssey",
+            "editions": {
+                "numFound": 9,
+                "start": 0,
+                "numFoundExact": true,
+                "docs": [
+                    {
+                        "key": "/books/OL55410490M",
+                        "title": "Iliad and the Odyssey"
+                    }
+                ]
+            }
+        },
+        {
+            "author_name": [
+                "\u038c\u03bc\u03b7\u03c1\u03bf\u03c2"
+            ],
+            "key": "/works/OL32330258W",
+            "title": "Iliad",
+            "editions": {
+                "numFound": 5,
+                "start": 0,
+                "numFoundExact": true,
+                "docs": [
+                    {
+                        "key": "/books/OL44192544M",
+                        "title": "Iliad"
+                    }
+                ]
+            }
+        },
+        {
+            "author_name": [
+                "Alberto Manguel"
+            ],
+            "key": "/works/OL42558W",
+            "title": "Homer's the Iliad and the Odyssey",
+            "editions": {
+                "numFound": 4,
+                "start": 0,
+                "numFoundExact": true,
+                "docs": [
+                    {
+                        "key": "/books/OL21297774M",
+                        "title": "Homer's The Iliad and The Odyssey"
+                    }
+                ]
+            }
+        },
+        {
+            "author_name": [
+                "\u038c\u03bc\u03b7\u03c1\u03bf\u03c2"
+            ],
+            "key": "/works/OL41169208W",
+            "title": "Iliad and the Odyssey",
+            "editions": {
+                "numFound": 8,
+                "start": 0,
+                "numFoundExact": true,
+                "docs": [
+                    {
+                        "key": "/books/OL56566857M",
+                        "title": "Iliad and the Odyssey"
+                    }
+                ]
+            }
+        },
+        {
+            "author_name": [
+                "Jane (Werner) Watson"
+            ],
+            "key": "/works/OL15215115W",
+            "title": "The Iliad and the Odyssey",
+            "editions": {
+                "numFound": 4,
+                "start": 0,
+                "numFoundExact": true,
+                "docs": [
+                    {
+                        "key": "/books/OL20937587M",
+                        "title": "The Iliad and The Odyssey..."
+                    }
+                ]
+            }
+        },
+        {
+            "author_name": [
+                "\u038c\u03bc\u03b7\u03c1\u03bf\u03c2"
+            ],
+            "key": "/works/OL21405105W",
+            "title": "The Iliad And Odyssey",
+            "editions": {
+                "numFound": 2,
+                "start": 0,
+                "numFoundExact": true,
+                "docs": [
+                    {
+                        "key": "/books/OL29665181M",
+                        "title": "Iliad and Odyssey"
+                    }
+                ]
+            }
+        },
+        {
+            "author_name": [
+                "\u038c\u03bc\u03b7\u03c1\u03bf\u03c2"
+            ],
+            "key": "/works/OL17913752W",
+            "title": "The Iliad and the Odyssey",
+            "editions": {
+                "numFound": 1,
+                "start": 0,
+                "numFoundExact": true,
+                "docs": [
+                    {
+                        "key": "/books/OL26488644M",
+                        "title": "The Iliad and the Odyssey"
+                    }
+                ]
+            }
+        },
+        {
+            "author_name": [
+                "Iman Wilkens"
+            ],
+            "key": "/works/OL11425581W",
+            "title": "Where Troy once stood",
+            "editions": {
+                "numFound": 4,
+                "start": 0,
+                "numFoundExact": true,
+                "docs": [
+                    {
+                        "key": "/books/OL61173796M",
+                        "title": "Where Troy once stood :"
+                    }
+                ]
+            }
+        },
+        {
+            "author_name": [
+                "Richard Claverhouse Jebb"
+            ],
+            "key": "/works/OL6584649W",
+            "title": "Homer",
+            "editions": {
+                "numFound": 4,
+                "start": 0,
+                "numFoundExact": true,
+                "docs": [
+                    {
+                        "key": "/books/OL5617740M",
+                        "title": "Homer; an introduction to the Iliad and the Odyssey."
+                    }
+                ]
+            }
+        },
+        {
+            "author_name": [
+                "\u038c\u03bc\u03b7\u03c1\u03bf\u03c2",
+                "Samuel Butler"
+            ],
+            "key": "/works/OL28572505W",
+            "title": "Iliad & the Odyssey",
+            "editions": {
+                "numFound": 5,
+                "start": 0,
+                "numFoundExact": true,
+                "docs": [
+                    {
+                        "key": "/books/OL40029956M",
+                        "title": "Iliad & the Odyssey"
+                    }
+                ]
+            }
+        },
+        {
+            "author_name": [
+                "Albert Galloway Keller"
+            ],
+            "key": "/works/OL1181913W",
+            "title": "Homeric society",
+            "editions": {
+                "numFound": 6,
+                "start": 0,
+                "numFoundExact": true,
+                "docs": [
+                    {
+                        "key": "/books/OL13518486M",
+                        "title": "Homeric society"
+                    }
+                ]
+            }
+        },
+        {
+            "author_name": [
+                "Samuel Butler",
+                "\u038c\u03bc\u03b7\u03c1\u03bf\u03c2"
+            ],
+            "key": "/works/OL36171022W",
+            "title": "Iliad and the Odyssey",
+            "editions": {
+                "numFound": 4,
+                "start": 0,
+                "numFoundExact": true,
+                "docs": [
+                    {
+                        "key": "/books/OL49069164M",
+                        "title": "Iliad and the Odyssey"
+                    }
+                ]
+            }
+        },
+        {
+            "author_name": [
+                "\u038c\u03bc\u03b7\u03c1\u03bf\u03c2"
+            ],
+            "key": "/works/OL34154762W",
+            "title": "Iliad and Odyssey",
+            "editions": {
+                "numFound": 4,
+                "start": 0,
+                "numFoundExact": true,
+                "docs": [
+                    {
+                        "key": "/books/OL46270719M",
+                        "title": "Iliad and Odyssey"
+                    }
+                ]
+            }
+        },
+        {
+            "author_name": [
+                "Iman Jacob Wilkens"
+            ],
+            "key": "/works/OL15709251W",
+            "title": "Where Troy Once Stood",
+            "editions": {
+                "numFound": 2,
+                "start": 0,
+                "numFoundExact": true,
+                "docs": [
+                    {
+                        "key": "/books/OL12806806M",
+                        "title": "Where Troy Once Stood"
+                    }
+                ]
+            }
+        },
+        {
+            "author_name": [
+                "Alfred John Church"
+            ],
+            "key": "/works/OL5215822W",
+            "title": "The Iliad and the Odyssey of Homer",
+            "editions": {
+                "numFound": 7,
+                "start": 0,
+                "numFoundExact": true,
+                "docs": [
+                    {
+                        "key": "/books/OL5918398M",
+                        "title": "The Iliad and the Odyssey of Homer"
+                    }
+                ]
+            }
+        },
+        {
+            "author_name": [
+                "\u038c\u03bc\u03b7\u03c1\u03bf\u03c2"
+            ],
+            "key": "/works/OL27072285W",
+            "title": "Iliad and the Odyssey",
+            "editions": {
+                "numFound": 2,
+                "start": 0,
+                "numFoundExact": true,
+                "docs": [
+                    {
+                        "key": "/books/OL36713906M",
+                        "title": "Iliad and the Odyssey"
+                    }
+                ]
+            }
+        },
+        {
+            "author_name": [
+                "\u1f4d\u03bc\u03b7\u03c1\u03bf\u03c2",
+                "Samuel Butler"
+            ],
+            "key": "/works/OL19787860W",
+            "title": "The Iliad & The Odyssey",
+            "editions": {
+                "numFound": 2,
+                "start": 0,
+                "numFoundExact": true,
+                "docs": [
+                    {
+                        "key": "/books/OL63730062M",
+                        "title": "The Iliad & The Odyssey"
+                    }
+                ]
+            }
+        },
+        {
+            "author_name": [
+                "G. Chandon"
+            ],
+            "key": "/works/OL7043880W",
+            "title": "Stories from the Iliad and Odyssey",
+            "editions": {
+                "numFound": 2,
+                "start": 0,
+                "numFoundExact": true,
+                "docs": [
+                    {
+                        "key": "/books/OL17345622M",
+                        "title": "Stories from the Iliad and Odyssey."
+                    }
+                ]
+            }
+        },
+        {
+            "author_name": [
+                "Theodore Alois Buckley",
+                "Samuel Butler",
+                "\u038c\u03bc\u03b7\u03c1\u03bf\u03c2"
+            ],
+            "key": "/works/OL27540127W",
+            "title": "Iliad and the Odyssey",
+            "editions": {
+                "numFound": 5,
+                "start": 0,
+                "numFoundExact": true,
+                "docs": [
+                    {
+                        "key": "/books/OL37656290M",
+                        "title": "Iliad and the Odyssey"
+                    }
+                ]
+            }
+        },
+        {
+            "author_name": [
+                "Karen Bornemann Spies"
+            ],
+            "key": "/works/OL1883157W",
+            "title": "The Iliad and the Odyssey in Greek mythology",
+            "editions": {
+                "numFound": 1,
+                "start": 0,
+                "numFoundExact": true,
+                "docs": [
+                    {
+                        "key": "/books/OL3940084M",
+                        "title": "The Iliad and the Odyssey in Greek mythology"
+                    }
+                ]
+            }
+        },
+        {
+            "author_name": [
+                "Andrea Catanzaro"
+            ],
+            "key": "/works/OL25753875W",
+            "title": "Politics Through the Iliad and the Odyssey",
+            "editions": {
+                "numFound": 6,
+                "start": 0,
+                "numFoundExact": true,
+                "docs": [
+                    {
+                        "key": "/books/OL34660281M",
+                        "title": "Politics Through the Iliad and the Odyssey"
+                    }
+                ]
+            }
+        },
+        {
+            "author_name": [
+                "\u038c\u03bc\u03b7\u03c1\u03bf\u03c2"
+            ],
+            "key": "/works/OL40148407W",
+            "title": "Iliad and the Odyssey",
+            "editions": {
+                "numFound": 4,
+                "start": 0,
+                "numFoundExact": true,
+                "docs": [
+                    {
+                        "key": "/books/OL55002708M",
+                        "title": "Iliad and the Odyssey"
+                    }
+                ]
+            }
+        },
+        {
+            "author_name": [
+                "\u038c\u03bc\u03b7\u03c1\u03bf\u03c2"
+            ],
+            "key": "/works/OL33492145W",
+            "title": "The Iliad of Homer and The Odyssey",
+            "editions": {
+                "numFound": 1,
+                "start": 0,
+                "numFoundExact": true,
+                "docs": [
+                    {
+                        "key": "/books/OL45413526M",
+                        "title": "The Iliad of Homer and The Odyssey"
+                    }
+                ]
+            }
+        },
+        {
+            "author_name": [
+                "Samuel Butler",
+                "Samuel Butler",
+                "Samuel Bysshe Butler"
+            ],
+            "key": "/works/OL22360W",
+            "title": "The authoress of the Odyssey",
+            "editions": {
+                "numFound": 38,
+                "start": 0,
+                "numFoundExact": true,
+                "docs": [
+                    {
+                        "key": "/books/OL27897658M",
+                        "title": "The authoress of the Odyssey"
+                    }
+                ]
+            }
+        },
+        {
+            "author_name": [
+                "Richard Claverhouse Jebb"
+            ],
+            "key": "/works/OL6584656W",
+            "title": "Homer",
+            "editions": {
+                "numFound": 7,
+                "start": 0,
+                "numFoundExact": true,
+                "docs": [
+                    {
+                        "key": "/books/OL6942973M",
+                        "title": "Homer"
+                    }
+                ]
+            }
+        },
+        {
+            "author_name": [
+                "\u038c\u03bc\u03b7\u03c1\u03bf\u03c2",
+                "Anthony Heald"
+            ],
+            "key": "/works/OL20808863W",
+            "title": "Iliad & Odyssey",
+            "editions": {
+                "numFound": 2,
+                "start": 0,
+                "numFoundExact": true,
+                "docs": [
+                    {
+                        "key": "/books/OL28170678M",
+                        "title": "Iliad & Odyssey"
+                    }
+                ]
+            }
+        },
+        {
+            "author_name": [
+                "Karen Bornemann Spies"
+            ],
+            "key": "/works/OL20336060W",
+            "title": "Mythology of the Iliad and the Odyssey",
+            "editions": {
+                "numFound": 5,
+                "start": 0,
+                "numFoundExact": true,
+                "docs": [
+                    {
+                        "key": "/books/OL46107041M",
+                        "title": "Mythology of the Iliad and the Odyssey"
+                    }
+                ]
+            }
+        },
+        {
+            "key": "/works/OL32943964W",
+            "title": "The Iliad and the Odyssey",
+            "editions": {
+                "numFound": 1,
+                "start": 0,
+                "numFoundExact": true,
+                "docs": [
+                    {
+                        "key": "/books/OL44792694M",
+                        "title": "The Iliad and the Odyssey"
+                    }
+                ]
+            }
+        }
+    ]
+}

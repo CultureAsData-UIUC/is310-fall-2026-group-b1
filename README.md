@@ -1,4 +1,4 @@
-## Milestone 2: Individual Datasets and Audit Plans
+## Milestone 4: Final Project Submission
 
 ### Erin Chon — German Folklore and National Identity
 
@@ -14,20 +14,40 @@ The project also includes Python scripts for dataset
 creation and validation, documentation, an audit plan,
 and a reflection.
 
-[View Erin's Milestone 2 Project](erin-grimm-folklore/README.md)
+- [Final Data Essay](./erin-grimm-folklore/data-essay.md)
+- [Final Custom Dataset](./erin-grimm-folklore/grimm_folklore_final.csv)
+- [Project Documentation](./erin-grimm-folklore/README.md)
 
-### Rui Yang — Greek Myths as Teaching Tools
+### Rui Yang — Greek Myths of Divine Punishment in Greek and Roman Sources
 
 My project examines how ancient authors used myths of divine
 punishment, and whether a story teaches the same lesson each
 time it is retold.
 
-The initial custom dataset contains 72 versions of 50 myths, where
-each row is one myth as told in one ancient source, plus 111 function
-claims recorded separately with their evidence.
+The custom dataset contains 72 versions of 50 myths, where each
+row is one myth as told in one ancient source, plus 111 function
+claims recorded separately with their evidence. The loci are
+checked against the Greek and Latin texts in Perseus, and the
+audit asks how Theoi.com's god-centred structure makes some
+stories, especially those about mortals, harder to find
 
-The project also includes a Python script for validating the data
-and auditing it against Theoi.com, documentation, an audit plan,
-and a reflection.
+- [Final data essay](rui-greek-mythology/data-essay.md)
+- [Dataset, code and documentation](rui-greek-mythology/README.md)
 
-[View Rui's Milestone 2 Project](rui-greek-mythology/README.md)
+
+## License and Reuse Guidelines
+
+- Cite the original creators when reusing datasets,
+  documentation, or research findings.
+- Preserve source citations, historical context, and
+  documented uncertainties.
+- Clearly identify any modifications made to the data.
+- Avoid presenting uncertain cultural classifications
+  as definitive historical facts.
+- Respect the original copyright and licensing conditions
+  of third-party cultural materials.
+- Consult individual project documentation before
+  reusing specific datasets.
+
+See our [Repository License](LICENSE.md) for further details.
+
