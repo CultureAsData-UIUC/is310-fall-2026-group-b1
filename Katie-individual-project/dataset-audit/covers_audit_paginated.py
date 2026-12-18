@@ -1,5 +1,6 @@
 # Import libraries for pauses, JSON files, and API requests.
 import time
+import os
 import json
 import requests
 
@@ -7,6 +8,11 @@ HEADERS = {"User-Agent": "is310-course/1.0 (https://khsieh314.github.io; katieh9
 url = "https://openlibrary.org"
 limit = 20
 query = "Iliad, Odyssey"
+cover_size = "S"  # Keep URLs and relative paths; images are downloaded separately.
+# Keep every language here. Filter the saved data in the notebook instead.
+# For local images, run prepare_bulk_cover_manifest.py then download_bulk_covers.py.
+# CoverID URLs avoid the documented ISBN/OCLC/LCCN-specific rate limit.
+# The pause below is for metadata requests, not a bulk image-download workaround.
 output_file = "open_library_covers_paginated.json"
 raw_file = "open_library_editions_raw.jsonl"
 
@@ -134,27 +140,53 @@ for work_key in work_key_list:
         for edition in editions:
             key = edition["key"]
             source_work = {"work_id": work_key, "work_title": work.get("title")}
+            # Refresh metadata from saved raw pages as well as new API responses.
+            # Authors are ID references, not necessarily names or translators.
+            # Contributions are free text; contributors can have explicit roles.
+            # Keep those fields separate from publishers and from one another.
+            # Empty ISBNs/languages stay empty: do not guess from the work or title.
+            cover_ids = list(dict.fromkeys(cover_id for cover_id in (edition.get("covers") or [])
+                                           if type(cover_id) is int and cover_id > 0))
+            # Relative paths travel with the project when Katie clones/downloads it.
+            # This checks file presence, not image validity or the catalog match.
+            covers = []
+            for cover_id in cover_ids:
+                local_path = f"covers/{cover_id}-{cover_size}.jpg"
+                covers.append({
+                    "cover_id": cover_id,
+                    "cover_image": f"https://covers.openlibrary.org/b/id/{cover_id}-{cover_size}.jpg?default=false",
+                    "local_image_path": local_path,
+                    "local_image_available": os.path.isfile(local_path),
+                })
+            metadata = {
+                "title": edition.get("title"),
+                "publish_date": edition.get("publish_date"),
+                "publishers": edition.get("publishers") or [],
+                "authors": edition.get("authors") or [],
+                "by_statement": edition.get("by_statement"),
+                "contributions": edition.get("contributions") or [],
+                "contributors": edition.get("contributors") or [],
+                "languages": [language["key"] for language in (edition.get("languages") or [])
+                              if language.get("key")],
+                "isbn_10": edition.get("isbn_10") or [],
+                "isbn_13": edition.get("isbn_13") or [],
+                "physical_format": edition.get("physical_format"),
+                "linked_work_ids": [w["key"] for w in (edition.get("works") or [])],
+                # Several distinct covers per edition are valid.
+                "covers": covers,
+            }
             if key in seen_editions:
                 record = seen_editions[key]
+                record.update(metadata)
                 if not is_edition and work_key not in [w["work_id"] for w in record["source_works"]]:
                     record["source_works"].append(source_work)
                 continue
             record = {
                 "edition_id": key,
                 "edition_url": url + key,
-                "title": edition.get("title"),
-                "publish_date": edition.get("publish_date"),
-                "publishers": edition.get("publishers", []),
-                "isbn_13": edition.get("isbn_13", []),
-                "by_statement": edition.get("by_statement"),
-                "linked_work_ids": [w["key"] for w in edition.get("works", [])],
                 "source_works": [] if is_edition else [source_work],
-                # One edition can have several covers. Save URLs, not images.
-                "covers": [{"cover_id": cover_id,
-                            "cover_image": f"https://covers.openlibrary.org/b/id/{cover_id}-S.jpg?default=false"}
-                           for cover_id in edition.get("covers", [])
-                           if type(cover_id) is int and cover_id > 0],
             }
+            record.update(metadata)
             records.append(record)
             seen_editions[key] = record
 
@@ -176,3 +208,13 @@ output["collection"]["collection_complete"] = not output.get("unresolved_keys")
 with open(output_file, "w", encoding="utf-8") as file:
     json.dump(output, file, indent=4, ensure_ascii=False)
 print(f"Saved {len(records)} unique editions to {output_file}", flush=True)
+
+# Report missingness rather than treating incomplete catalog records as failures.
+for field in ["authors", "contributions", "contributors", "languages"]:
+    print(f"{field}: {sum(bool(record.get(field)) for record in records)} / {len(records)} editions")
+print(f"ISBN (10 or 13): {sum(bool(r.get('isbn_10') or r.get('isbn_13')) for r in records)} / {len(records)} editions")
+print(f"Editions with listed covers: {sum(bool(r['covers']) for r in records)} / {len(records)}")
+print(f"Unique listed CoverIDs: {len({c['cover_id'] for r in records for c in r['covers']})}")
+print(f"Unique covers found locally: {len({c['cover_id'] for r in records for c in r['covers'] if c.get('local_image_available')})}")
+print("Local availability reflects this run. The notebook checks paths again when displaying images.")
+print("Cover URLs are catalog references, not verified images. Use the bulk scripts for local files.")
