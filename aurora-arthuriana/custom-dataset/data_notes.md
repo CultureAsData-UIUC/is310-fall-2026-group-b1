@@ -1,6 +1,59 @@
+### Specific relationships
+ - *Prince Valiant* 1954
+     - based on Hal Foster's Sunday comic strip titled *Prince Valiant* (Aronstein, p. 73)
+         - based on the story of Valient (any particular version??)
+     - "*Valiant* casts its McCarthy-era narrative in a **Perceval*-style tale" (Aronstein, p. 73) -- has a "*Perceval* motif" (Aronstein, p. 74)
+ - *Prince Valiant* 1997
+     - also based on Hal Foster's comics (Wikipedia)
+ - *Parsifal* 1904
+     - based on opera of same name by Richard Wagner (Wikipedia)
+         - a German opera; "the work is freely based on the 13th-century Middle High German chivalric romance Parzival of the Minnesänger Wolfram von Eschenbach and the Old French chivalric romance Perceval ou le Conte du Graal by the 12th-century trouvère Chrétien de Troyes, recounting different accounts of the story of the Arthurian knight Parzival (Percival) and his spiritual quest for the Holy Grail." (Wikipedia)
+ - *The Evil Forest* 1951
+     - Spanish film, also based on Wagner *Parsifal* opera (Wikipedia)
+ - *Parsifal* 1982
+     - West-German/French film, also also based on Wagner opera (Wikipedia)
+ - *Parzival* 1979
+     - Adapted from Wolfram von Eschenbach's medieval text as he's listed as the writer of the film on [imdb](https://www.imdb.com/title/tt7383634/fullcredits/?ref_=tt_cst_sm) as of 12/18/2026
+ - *To Parsifal*
+     - inspired by, NOT adapted from Wagner's opera (Harty (1999), p. 18)
+ - *Perceval le gallois*
+     - adapted from Chretian de Troyes' medieval text (Harty (1999), p. 24)
+ - *Parsifal* 1912
+     - adapted from Wagner's opera (Harty (1999), p. 8)
+ - Disney's *The Sword in the Stone* 1963
+     - adapted from T.H. White's novel of the same name (opening credits), which is the first in his *Once and Future King* series
+         - based on Thomas Malory's *Le Morte D'Arthur* (Wikipedia)
+ - *Camelot* 1967
+     - adapted from Broadway musical of the same name (Wikipedia)
+         - adapted from T.H. White's *The Ill-made Knight* and *The Candle in the Wind*, which are the 3rd and 4th novels in the *Once and Future King* series (Wikipedia)
+ - *A Connecticut Yankee in King Arthur's Court* 1920
+     - adapted from Twain's novel of the same name (Harty (1999), p. 10)
+     - adapted into a Broadway musical by Richard Rodgers and Lorenz Hart, which was later updated in a 1943 revival (Harty (1999), p. 10)
+ - *A Connecticut Yankee* 1931
+     - remake of the 1920 silent film (Harty (1999), p. 10)
+ - *A Connecticut Yankee in King Arthur's Court* 1949 (title from [imdb](https://www.imdb.com/title/tt0041259/?ref_=nv_sr_srsg_1_tt_8_nm_0_in_0_q_a%20connecticut%20yankee) on 12/18/2026)
+     - adapted from Twain's novel (Harty (1999), p. 11)
+ - *A Connecticut Yankee* 1955 (title from [imdb](https://www.imdb.com/title/tt0321754/?ref_=nv_sr_srsg_7_tt_8_nm_0_in_0_q_1954%20connecticut%20yankee) on 12/18/2026)
+     - adapted from Twain's novel (Harty (1999), p. 11)
+     - inspired by 1943 revival of the Broadway musical by Richard Rodgers and Lorenz Hart (Harty (1999), p. 11)
+ - *A Connecticut Yankee in King Arthur's Court* 1970 (title from [imdb](https://www.imdb.com/title/tt0756637/?ref_=nv_sr_srsg_5_tt_8_nm_0_in_0_q_1954%20connecticut%20yankee) on 12/18/2026)
+     - adapted from Twain novel (Harty (1999), p. 12)
+ - *Unidentified Flying Oddball* 1979
+     - inspired by Twain's novel (Harty (1999), p. 12)
+ - *The New Adventures of a Connecticut Yankee in King Arthur's Court* 1987
+     - inspired by Twain's novel (Harty (1999), p. 12)
+ - *A Connecticut Yankee in King Arthur's Court* 1989 (title from [imdb](https://www.imdb.com/title/tt0097104/?ref_=nv_sr_srsg_3_tt_8_nm_0_in_0_q_1954%20connecticut%20yankee) on 12/18/2026)
+     - inspired by Twain's novel (Harty (1999), p. 12)
+ - *A Kid in King Arthur's Court* 1995
+     - inspired by Twain's novel (Harty (1999), pp. 12-13)
+ - *A Young Connecticut Yankee in King Arthur's Court* 1995
+     - inspired by Twain's novel (Harty (1999), p. 13)
+ - *A Knight in Camelot* 
+     - inspired by Twain's novel (Harty (1999), p. 13)
+
 ### Research tidbits
-Aronstein:
-- "By the time of th Anglo-Norman conquest of Wales, Arthur was firmly established in both chronicle and legend as a Welsh hero-king, who led a resistance against foreign invasion" p. 31
+Susan Aronstein's *Hollywood Knights*:
+- "By the time of the Anglo-Norman conquest of Wales, Arthur was firmly established in both chronicle and legend as a Welsh hero-king, who led a resistance against foreign invasion" p. 31
 - "[geoffrey of monmouth's history of the kings of britain] provides much of what was to become the standard outline of Arthur's story: Merlin's actions as a magician and prophet, Arthur's irregular begetting, the subduing of the kingdom, Arthur's wars on the continent, his marriage to Guenevere, Mordred's treachery, the King's mortal wound, and his retreat to the Island of Avalon." p. 31
 - "These romances, beginning with the works of Chretian de Troyes--*Cliges*, *Yvain*, *Eric at Enid*, *Lancelot*, and *Perceval*--sought to rehabilitate the passing aristocratic order by integrating its values into the new centralized monarchy [...] these tales not only depict the 'good old days' as a time when individual knights found their worth as members of Arthur's court, but they also argue that Arthur's glory invariably depends upon his knights." p. 33
 - chretian de troyes' style (other than *Perceval*) = 
@@ -11,7 +64,6 @@ Aronstein:
     - "that identity, while technically in the 'service' of the king, is actually vital to the monarch's political survival." p. 33
     - "women must function only as a signifier of masculine achievement"
 - Grail romances = "ideal aristocratic masculinity is increasingly defines as something in opposition to political power and privileged over it. [...] spiritual or moral prowess trumps physical prowess and the quest for 'true' knighthood signals the end of the political court." p. 34
-- 
 - quote from Lary May: in D.W. Griffith's films, "Men cannot deviate from the work ethic or indulge in what are percieved as immigrant vices, lest they forsake the goals of progress passed on by (the nation's) father" p. 57
 - Griffith's "Progressive Doctrine" seen in *The Grail* (1915) and *The Kights of the Square Table* (1917) "presented a chivalric version of his central narrative of democratic possibility and the American virtues of homogeneity, hard work, and self-improvement" --- established "the outline of what was to become Hollywood's trademark take on the legend" p. 57
 - by the 30s and 40s, there was less idealization of medieval times and more of Twain-style "valorization of a technological and civilized modernity over a backward and barbaric Middle Ages" a la *A Connecticut Yankee in King Arthur's Court* p. 58
@@ -21,34 +73,39 @@ Aronstein:
 - "In the early 1950s, market, technology, and idealogy converged to encourage Hollywood to adapt Arthurian legend to the 'Hollywood formula,' producing a series of films that, with one eye on HUAC, focused on Camelot and its knights as proto-American ideal and that, in the tradition of American medievalism, used the medieval past to make an argument about the nation's present." p. 65
     - HUAC = we hate communism organization keeping Hollywood from producing anything deemed "communist"
     - seen in *The Adventures of Sir Galahad* (1949-1950), MGM's *Ivanhoe* (1952), MGM's first cinemascope feature *The Knights of the Round Table* (1952) [based on Malory's *Morte D'Arthur*], Fox's *Prince Valiant* (1954), and Warwick-Colombia's *The Black Knight* (1954)
-        - "Idealogically, the Arthurian stories presented in all three of these films [the last three of the above list] revise their sources (*Knights* and *Valiant*) or write a new Arthurian narrative (in *The Black Knight*) to adapt Arthurian legend to both the unwritten rules of the Hollywood formula--'an emphasis on the individual,' the argument 'that anyone can aspire to success,' and 'a them-us identification process where good equals us ... and conflict is resolved through the use of righteous force, with our American values winning out'--and the written rules of the production code--particularly those governing adultery and illicit sex" p. 65
+         - "Idealogically, the Arthurian stories presented in all three of these films [the last three of the above list] revise their sources (*Knights* and *Valiant*) or write a new Arthurian narrative (in *The Black Knight*) to adapt Arthurian legend to both the unwritten rules of the Hollywood formula--'an emphasis on the individual,' the argument 'that anyone can aspire to success,' and 'a them-us identification process where good equals us ... and conflict is resolved through the use of righteous force, with our American values winning out'--and the written rules of the production code--particularly those governing adultery and illicit sex" p. 65
          - though, Aronstein says *The Knights of the Round Table* came out in 1952, everything (and I mean *everything*) online says it came out in 1953 or 1954, except for one [Variety article](https://variety.com/1952/film/reviews/knights-of-the-round-table-1200417470/) I found that is labeled as an "Extract of a review from 1953" even though it clearly says at the top of the page that it is from "Dec 31, 1952 11:00pm PT" ?????
 - 1950s cold war america themes injected into arthuriana at this point:
     - "America as the new promised land" p. 65
     - "the valorization of medieval violence as the 'midwife to national greatness'" p. 65
     - "the use of chivalric training to construct subjects who conform to ideals of obedience, duty, and public service" p. 65
     - the enemy within (aka communism) -- this one was actually already in arthurian legend
-- 
 
-### Specific relationships
- - *The Knights of the Round Table* 195?
-     - based on Malary's *Morte D'Arthur*
- - *Prince Valiant* 1954
-     - based on Hal Foster's Sunday comic strip titled *Prince Valiant* (Aronstein, p. 73)
-         - based on the story of Valient (any particular version??)
-     - "*Valiant* casts its McCarthy-era narrative in a **Perceval*-style tale" (Aronstein, p. 73) -- has a "*Perceval* motif" (Aronstein, p. 74)
- - *Prince Valiant* 1997
-     - also based on Hal Foster's comics (Wikipedia)
- - *Parsival* 1904
-     - based on opera of same name by Richard Wagner (Wikipedia)
-         - a German opera; "the work is freely based on the 13th-century Middle High German chivalric romance Parzival of the Minnesänger Wolfram von Eschenbach and the Old French chivalric romance Perceval ou le Conte du Graal by the 12th-century trouvère Chrétien de Troyes, recounting different accounts of the story of the Arthurian knight Parzival (Percival) and his spiritual quest for the Holy Grail." (Wikipedia)
- - *The Evil Forest* 1951
-     - Spanish film, also based on Wagner *Parsival* opera (Wikipedia)
- - *Parsival* 1982
-     - West-German/French film, also also based on Wagner opera (Wikipedia)
- - Disney's *The Sword in the Stone* 1963
-     - adapted from T.H. White's novel of the same name (opening credits), which is the first in his *Once and Future King* series
-         - based on Thomas Malory's *Le Morte D'Arthur* (Wikipedia)
- - *Camelot* 1967
-     - adapted from Broadway musical of the same name (Wikipedia)
-         - adapted from T.H. White's *The Ill-made Knight* and *The Candle in the Wind*, which are the 3rd and 4th novels in the *Once and Future King* series (Wikipedia)
+Kevin J. Harty's essay "Lights! Camelot! Action!" from *King Arthur on Film: New Essays on Arthurian Cinema* edited by Kevin J. Harty (1999):
+ - "The oldest surviving example of Arthurian cinema dates from 1904, when Thomas Edison commissioned Edwin S. Porter to bring a version of Wagner's *Parsifal* to teh screen." p. 6
+ - Adapting operas continued to be a trend, including Mario Caserini's 1912 adaptation of Wagner's *Parsifal*, p. 8
+ - "Arthurian cinema took a comic literary turn in 1920 with Emmett J. Flynn's production of *A Connecticut Yankee in King Arthur's Court*, the first of many screen adaptations of Twain's novel." p. 10
+     - his version established multiple trends for how film's adapted Twain's novel, namely turning it's plot into something of a romantic comedy and adding "contemporary touches" p. 10
+     - "The film's plot was adapted by Richard Rodgers and Lorenz Hart into a Broadway musical, *A Connecticut Yankee* [...] Flynn's film also inspired a talking remake in 1931 directed by David Butler and released under the title *A Connecticut Yankee*" p. 10
+         - The musical was "revived in a slightly updated form on Broadway in 1943." p. 10
+ - "In 1949, Paramount released a third film of Twain's novel directed by Tay Garnett and starring Bing Crosby in the title role. The film, romantic comedy now turned into a musical as well, was not based on the Rodgers and Hart Broadway show because of problems with copyright" p. 11
+ - "Garnett's film was followed by several adaptations of Twain for television" p. 11
+     - 1955 version for NBC whose "more immediate source was the 1943 revival of the Rodgers and Hart Broadway musical" p. 11
+     - 1970 animated Australian version, p. 12
+ - "Russ Mayberry's 1979 film for Disney, *Unidentified Flying Oddball* [...] turns the Yankee into reluctant astronaut Tom Trimble" p. 12
+ - A Russian version, "*The New Adventures of a Connecticut Yankee in King Arthur's Court*, directed by Viktor Gre (1987), makes Lancelot the hero. Hank Morgan is here an American Air Force pilot who crashes his plane in a desert and awakens in the world of Arthur" p. 12
+ - child versions
+     - 1989 version for NBC with the Yankee figure as a young girl from the 1980s, p. 12
+     - 1995 Disney's *A Kid in King Arthur's Court* with the Yankee figure as a young baseball-playing boy, pp. 12-13
+     - 1995 *A Young Connecticut Yankee in King Arthur's Court* with the Yankee as an  electric guitar playing teen boy, p. 13
+ - "still another film version of Twain's novel, *A Knight in Camelot*, a production for ABC's *The Wonderful World of Disney*, aired. Here a physicist from West Cornwall, Connecticut, Vivien Morgan (Whoopi Goldberg), finds herself transported back to Arthur's Camelot." p. 13
+ - Bruce Baillie's *To Parsifal* from the 1960s is "Inspired" by Wagner's opera, p. 18
+     - The director said "It is a tribute ... to the hero and to the opera, although it is not an attempt to reproduce or 'cover' the opera itself" p. 18
+ - "Disney's 1963 film *The Sword in the Stone*. Loosely based on the first book of T.H. White's *The Once and Future King*" p. 19
+ - "White's *The Once and Future King* was also the source for the next example of Arthurian cinema, Joshua Logan's 1967 film version of the Broadway musical *Camelot*" pp. 20-21
+ - "Clearly, the most authentically medieval Arthurian film remains Eric Rohmer's *Perceval le gallois* (1978). [...] Unlike many previous examples of Arthurian film, Rohmer's *Perceval* carefully follows a medieval text, Chretian de Troyes' twelfth-century poem *Le Conte du graal*, in its treatment of the story of Perceval." p. 24
+ - "Wolfram [von Eschenbach] obviously knew Chretian [de Troyes], but dismissed *Le Conte du graal* [Chretian's version of the Perceval grail quest] for doing injustice to the story of the Grail." p. 25
+
+Keven J. Harty's essay "Cinema Arthuriana" from *A History of Arthurian Scholarship* edited by Norris J. Lacy (2006):
+ - "Twain's novel is arguably the text most frequently turned to by filmmakers and screenwriters in search of Arthurian plot lines." p. 256
+ - Richard Blank's *Parzival* and Hans-Jurgen Syberberg's 1982 *Parsifal* "take decidedly different approaches" to the same figure, "approaches that echo the different sources they used, Wolfram and Wagner." p. 256
