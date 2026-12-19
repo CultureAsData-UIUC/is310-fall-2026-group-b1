@@ -34,6 +34,17 @@ stories, especially those about mortals, harder to find
 - [Final data essay](rui-greek-mythology/data-essay.md)
 - [Dataset, code and documentation](rui-greek-mythology/README.md)
 
+### Katherine Hsieh - The Story that Launched a Thousand Covers
+My project looks at the Covers of both the Iliad and Odyssey over 
+time to look for interesting patterns or trends. 
+
+My custom dataset consists of 55 different books, a mix of the 
+Iliad and Odyssey, and some metadata about their publish year, cover image, 
+translators, and more. That data was displayed using Altair in a format so
+people can interact with the books and actually see how they have changed over time.
+
+- [Final data essay](Katie-individual-project/data-essay.md)
+- [Dataset, code, and documentation](Katie-individual-projec/custom-dataset)
 
 ## License and Reuse Guidelines
 

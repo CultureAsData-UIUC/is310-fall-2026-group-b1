@@ -123,7 +123,7 @@ book_covers = [
         "cover_type": "Hardcover",
         "source": "https://www.amazon.sg/Iliad-Homer/dp/1324001801/ref=sr_1_2?crid=33R3T2GPG8MDR&dib=eyJ2IjoiMSJ9.6usxE3TGp7Ne-YE_RT7h5mUGFNWfh6farigk5fQ0DBeM6MbVZvn8Uj_PlItxQna-LeXTzRXk1Plh7AJE3p4NtgXudXQNRy-smlCQyZnHHt_CMzUvPlLLrwu9A1ihe1Nw_OrWE8pkRHzbeehOVEzWD24qBqqjCfYzl6-i7yuMGxTyXnASV0FxNBCsDY0jqXbEKvbjbgGnfJ5I2U2wwv5u9cjDgHxH1nm_5Gs35CAzZHk4LqM5pF1AhsEQodYa6N85rAkXv7r1NdM6VRovAC89c82FEJoghjHh9Ux7oID2Qbs.UzN6Na9MJuwTwoozApKOSI3s1fSxlFy-ux4xjT3FgmQ&dib_tag=se&keywords=iliad&qid=1792677155&sprefix=ili%2Caps%2C639&sr=8-2",
         "theme": "gold, figure, simple",
-        "observations": "A figure in red is on half the cover, likely winged Nike or Athena, with gold on teh other half",
+        "observations": "A figure in red is on half the cover, likely winged Nike or Athena, with gold on the other half",
     },    
     {
         "title": "Iliad",
