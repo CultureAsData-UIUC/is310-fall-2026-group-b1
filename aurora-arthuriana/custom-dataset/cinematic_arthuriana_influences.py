@@ -115,4 +115,4 @@ dot.edge("A Connecticut Yankee in King Arthur's Court by Mark Twain", "A Young C
 dot.edge("A Connecticut Yankee in King Arthur's Court by Mark Twain", "A Knight in Camelot", color='cyan')
 
 # Render
-dot.render(view=True)
+dot.render
